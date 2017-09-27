@@ -40,7 +40,7 @@ Hereditary successor to the King, but young and considered too inexperienced to 
 Brother to the King, with a strong claim but few resources and very little popularity. The Duke must build alliances within the court, and to that he needs money he does not have. Use the power of your high rank before it becomes meaningless in the face of regicide or revolution.
 
 ### --- The Aristocrat
-*-redacted-*
+Steeped in culture and ancient tradition, low nobility with a high opinion of themselves. The Aristocrat is a popular socialite whose voice carries weight with the other nobles, but without the unique characteristics that make them a born leader. Still, succession can be a popularity contest too.
 
 ### --- The Merchant
 Wealthy from questionable trade deals and the back-breaking labor of his peasants. The Merchant has everything but a strong claim or political capital, which makes them a natural ally to those in the court who have everything except money. But as the nation modernizes, so changes the market.
