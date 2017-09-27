@@ -49,6 +49,7 @@ Each player chooses a character. These characters are influential leaders of a p
 
 ## Rulebook Breakdown
 * [[Leaders]]
+* [[Map Tiles]]
 * [[Titles]]
 * [[Laws and Traditions]]
 * [[Rule Books]]
@@ -57,7 +58,6 @@ Each player chooses a character. These characters are influential leaders of a p
 * [[Figures]]
 * [[Boards]]
 * [[Economic Pipelines]]
-* [[Map Tiles]]
 * [[Upkeep]]
 * [[Feedback Mechanisms]]
 
