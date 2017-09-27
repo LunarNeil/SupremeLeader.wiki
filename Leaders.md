@@ -43,15 +43,35 @@ Brother to the King, with a strong claim but few resources and very little popul
 *-redacted-*
 
 ### --- The Merchant
-### --- The General
-### --- The Spymaster
+Wealthy from questionable trade deals and the back-breaking labor of his peasants. The Merchant has everything but a strong claim or political capital, which makes them a natural ally to those in the court who have everything except money. But as the nation modernizes, so changes the market.
+
 ### --- The Priest
+Rich from tithes, and powerful by tradition. The Priest is educated and commands great authority in the public sphere, but not even culture stands still forever. Hated by the nobles for his easy access to the King, the Priest wants to lead a revolution of a different kind.
+
+### --- The General
+Respected as a hero of the Long War, and a favorite of the King, but an outsider to the politics of the court. The General is no stranger to strong leadership, but the strengths of the general will worry everyone in the court. The favor of the King can be so fickle sometimes.
+
+### --- The Spymaster
+The power behind the throne. The Spymaster has a low station but great authority, and is universally hated by everyone else at the table. They are a great ally to the King, for their power depends upon the power of the state, and the favor of those that lead it.
+
 ### --- The Engineer
+Builder of tomorrow, whatever that tomorrow may bring. The Engineer is an industrialist seeking to modernize the nation, and raise great clanking factories across the land to stamp out progress on assembly lines. Visionary businessman, and potential architect of a smoky dystopia.
+
 ### --- The Banker
+Gold masters all men in the end. The Banker is wealthy and cultured, with friends at court and contacts abroad, but their trade is considered distasteful by the common public. Overcome the opinion of the rabble, and exceed the expectations of your betters, and you will be golden.
+
 ### --- The Revolutionary
+Leader of a union of the working folk, with no coin, class, or allies to speak of. The Revolutionary fights not for themselves alone, but for their people, and against all the rest that stand in their way. Revolutions can be messy things however. Light fires and you risk getting burned.
 
 ### == Expansion Leadership
 Expansion Leaders are only available by purchasing expansion content.
 
 ### --- The Thief
+Black markets move goods no matter how complicated the politics get, and provide services that everyone needs. The Thief is a member of the criminal underground and has unique barriers to power, but a violent leader with lax ethics and deep pockets is far from the longest shot in a battle for the crown.
+
+The Thief forms the core for the **Den of Thieves** expansion, which expands the black market, introduces smuggling and contraband mechanics, and gives players a middle-man to conduct their dirty business.
+
 ### --- The Hero
+In a Long War that never ends, sometimes the people need an ideal to look up to. The Hero is a fighter who has popularity and ambition, but working class roots that complicate any path to power. But how much of this Hero is legend and how much is reality has yet to be determined.
+
+The Hero forms the core of the "Western Front" expansion, which re-opens the Long War and introduces war economics and simple battlefield controls, as well as expanding on the propaganda mechanics.
