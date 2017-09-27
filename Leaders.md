@@ -33,8 +33,8 @@ Leaders are displayed in order of social rank. For full Leader description, look
 * The Banker
 * The Revolutionary
 
-#### --- The Heir
-#### --- The Duke
+### --- The Heir
+### --- The Duke
 
 ### == Expansion Leaders
 Expansion Leaders are only available by purchasing expansion content.
