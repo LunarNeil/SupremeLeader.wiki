@@ -19,7 +19,7 @@ Not included in this list are passive Non-Player Characters such as the King and
 
 For information on Non-Player Characters and automated Leaders that take action via an Automata deck, please consult the [[Rogue Actors]] category.
 
-### == Central Leaders
+### == **Central Leaders**
 Leaders are displayed in order of social rank. For full Leader description, look below.
 
 * The Heir
