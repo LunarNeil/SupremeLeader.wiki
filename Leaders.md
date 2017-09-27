@@ -33,11 +33,25 @@ Leaders are displayed in order of social rank. For full Leader description, look
 * The Banker
 * The Revolutionary
 
-#### --- **The Heir**
+### --- The Heir
+Hereditary successor to the King, but young and considered too inexperienced to rule yet. The Heir must build a reputation for strength or wisdom and defend the King as long as possible, or risk being sidelined as other powerful and ambitious nobles scramble for the power.
+
 ### --- The Duke
+Brother to the King, with a strong claim but few resources and very little popularity. The Duke must build alliances within the court, and to that he needs money he does not have. Use the power of your high rank before it becomes meaningless in the face of regicide or revolution.
+
+### --- The Aristocrat
+*-redacted-*
+
+### --- The Merchant
+### --- The General
+### --- The Spymaster
+### --- The Priest
+### --- The Engineer
+### --- The Banker
+### --- The Revolutionary
 
 ### == Expansion Leadership
 Expansion Leaders are only available by purchasing expansion content.
 
-* The Thief
-* The Hero
+### --- The Thief
+### --- The Hero
