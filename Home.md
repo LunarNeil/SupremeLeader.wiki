@@ -1,47 +1,51 @@
 Welcome to the SupremeLeader wiki!
 
+_"For the Greatest Good."_
+
 ## Game Overview
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
 
-In Delve Deeper, you and your friends play influential lords and leaders of a Dwarf Kingdom at war with a cursed mountain. The King has gone mad and embarked on a quest to slay the source of evil deep below the mountain, and summoned all his nobles to aid the war effort. Nobles vote to allocate resources, enact policies, and pay workers to meet the demands of your King and handle crises as they arise.
+In SUPREME LEADER, you and your friends play influential leaders of a fictional semi-industrialized Eastern-Bloc inspired nation that has been and continues to be politically hostile to neighboring countries.
 
-Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters. These characters also vote, and will vote according to their preferences, but players can sway their votes or even buy their loyalty to form alliances.
+The nation is ruled by powerful and erratic King, who is advised by his several Royal Councils. These councils, staffed by members of the nobility, vote to allocate resources, hire workers, or enact policies to meet the demands of their King and to handle crises as they arise.
 
-The goal of the game is to win, and you win by being the King when the evil at the center of the mountain is destroyed, or completing the special victory conditions contained on a secret destiny card drawn at the beginning of the game.
+Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards. These characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
+
+The goal of the game is to win, and you win by eliminating all rivals to become the supreme leader of the nation, or by completing the special victory conditions contained on your secret Destiny card drawn at the beginning of the game.
 
 Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
 
-The game is played over the course of rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Action** phase, when the tasks for the day are scored and laborers and nobles retire for the evening, and the **Mountain** phase, when tiles are placed, the forces of darkness act, and combat is resolved.
+The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Action** phase, when the tasks for the day are scored, and the **Upkeep** phase, when enemies of the state take actions that push the nation closer to disaster. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
 
-During the **Planning** phase the players prepare actions to be resolved during the **Action** phase. In addition to their personal actions, nobles must cooperate to allocate resources, staff appointments, and fill necessary labor pools so that state business can proceed the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players to address their concerns is inevitable. To ease this, the Kingdom has established series of Royal Councils with authority to oversee segments of royal policy, giving small groups of players voting rights over their council's portfolio of funds, resources, and labor assets. Councils will receive dispatches, hear proposals, discuss options, and then submit a policy to be voted on during the **Action** phase or reconvene to discuss the matter tomorrow.
+During the **Planning** phase the players prepare actions to be resolved during the **Action** phase. Starting with the King, and proceeding by rank, the Councils propose policies to address state matters. In addition to specific Council matters, the general assembly of nobles must cooperate to allocate resources, staff appointments, and fill labor pools so that King has his demands met and the state does not suffer from any active crisis. However, crown resources are limited, so competition between Councils and among nobles in general is inevitable, and players may need to choose, or be compelled by the crown, to use their personal assets to solve a problem for the good of the nation.
 
-When the timer rings, the **Action** phase ends and no more actions can be planned, and the round continues to the **Action** phase.
+When the timer rings, the **Planning** phase ends and no more policies may be submitted, and the round continues to the **Action** phase.
 
-Starting with the King and continuing by rank, each leader resolves the actions of the Work phase. Laborers are removed from jobs, generating resources in exchange for payment, and moved to lodgings for the night. Nobles complete their assignments for the day, moving the task closer to completion. Completed tasks are scored and returned to their card pile, and all resolved crises are discarded. Make adjustments to the Unrest and Loyalty trackers. 
+Draw a card from the Event deck and reveal it. There are three types of Event cards: dispatches, crises, and resolutions.
 
-When all upkeep tasks have been finished the **Action** phase is over and the **Mountain** phase begins.
+Dispatches immediately modify the state of the board. Read the text of the dispatch, resolve the effect text at the bottom, and then discard the report.
 
-Draw a card from the Event deck and reveal it. Check the top of the Event Card and resolve the Darkness Phase effects as listed. If there are other Event cards in play, resolve those next in draw order.
+Crises introduce a new challenge. Usually a disaster is a special counter that must be completed before a certain time, or else the nation suffers terrible consequences.
 
-There are three types of Event cards: reports, crises, and portents.
+Resolutions advance the plot line of the scenario, permanently altering the state of the game and adding new mechanics and effects for the players to contend with.
 
-Reports immediately modify the state of the board. Read the text of the dispatch, resolve the effect text at the bottom, and then discard the report.
+When you reveal a new Event Card on the **Action Phase**, check the top of the Event Card and resolve effects as listed. If there are other Event cards in play, resolve those next in draw order. When all Event effects are resolved, allocate labor and leadership to all ongoing policies, tasks, and positions. Players may allocate additional personal resources to make up for shortfalls, respond to new crises, or assist an ongoing effort.
 
-Crises introduce a new challenge. Usually a crisis creates a special encounter that must be completed before a certain time, or else the Kingdom suffers terrible consequences.
+When all **Action** phase allocations have been finished the **Upkeep** phase begins.
 
-Portents permanently increase the power of the cursed mountain and add passive effects for the players to contend with. Events, monsters, or even player activities can trigger the effect of a portent.
+Resolve all active tasks and ongoing effects from the **Action** phase now. Score production for the day and remove laborers from jobs, while adding their wages to the Labor Wage pool. Allocate workers to lodgings for the night, deduct lodging costs. Score worker Misery at every step as indicated.
 
-When all the Event card Darkness effects have been resolved, that's a round. Start the timer and begin the next Work phase.
+Nobles assigned to staff assignments retire for the day, moving the task closer to completion as indicated by the value of their stat line. Any completed tasks are scored and returned to their card pile, and all resolved crises are discarded. Make any adjustments to the Unrest and Loyalty trackers, as well as your personal power ranking, and when all housekeeping tasks are finished, that's a round. Advance the timetable and start the timer to begin a new Work phase.
 
-If at any time the center of the mountain is reached and the evil there defeated, the (current) King wins the game!
+If a player is able to secure enough power to proclaim themselves the Supreme Leader at the end of the **Upkeep** phase, they win the game!
 
-But beware, if at any time you need to draw another Event card, but cannot, all players lose. And if monsters ever successfully topple the Citadel, the game is over, and all players lose. If rioting workers topple the Citadel then all players lose as well, except if one of those players controls the Worker faction Leader, in which case that player wins!
+But beware, if at any time you need to draw another Event card, but cannot, all players lose. You also lose if enemies of the state, like foreign invaders or rioting workers, ever topple the Citadel, except if you are the Worker faction Leader, in which case you win!
 
-Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards require something that delays their victory long enough for other players to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
+Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
 So to recap:
 
-Each player chooses a character. These characters are influential leaders of a Kingdom of Dwarves, ruled by a Mad King at war with a cursed mountain. Play is conducted over a series of timed turns. Each turn will have a Work Phase, an Upkeep Phase, and a Darkness Phase. You win if you are King when the center of the mountain is reached and the evil there is destroyed, or if you complete the special conditions of your secret destiny card, and you lose if the Citadel is destroyed.
+Each player chooses a character. These characters are influential leaders of a pre-industrial nation struggling to modernize under an erratic King. Play is conducted over a series of timed turns. Each turn will have a Planning phase, an Action Phase, and an Upkeep Phase. You win if you become the supreme leader, or if you complete the special conditions of your secret Destiny card, and you lose if the Citadel is destroyed.
 
 ## Rulebook Breakdown
 * [[Factions]]
