@@ -33,7 +33,7 @@ Leaders are displayed in order of social rank. For full Leader description, look
 * The Banker
 * The Revolutionary
 
-## --- The Heir
+### The Heir
 Hereditary successor to the King, but young and considered too inexperienced to rule yet. The Heir must build a reputation for strength or wisdom and defend the King as long as possible, or risk being sidelined as other powerful and ambitious nobles scramble for the power.
 
 ### --- The Duke
