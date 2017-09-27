@@ -19,7 +19,7 @@ Not included in this list are passive Non-Player Characters such as the King and
 
 For information on Non-Player Characters and automated Leaders that take action via an Automata deck, please consult the [[Rogue Actors]] category.
 
-### Central Leaders
+### -- Central Leaders
 Leaders are displayed in order of social rank. For full Leader description, look below.
 
 * The Heir
@@ -33,6 +33,11 @@ Leaders are displayed in order of social rank. For full Leader description, look
 * The Banker
 * The Revolutionary
 
-### Expansion Leaders
+#### The Heir
+#### The Duke
+
+### -- Expansion Leaders
+Expansion Leaders are only available by purchasing expansion content.
+
 * The Thief
 * The Hero
