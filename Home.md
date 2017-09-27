@@ -1,0 +1,194 @@
+Welcome to the SupremeLeader wiki!
+
+## Game Overview
+SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
+
+In Delve Deeper, you and your friends play influential lords and leaders of a Dwarf Kingdom at war with a cursed mountain. The King has gone mad and embarked on a quest to slay the source of evil deep below the mountain, and summoned all his nobles to aid the war effort. Nobles vote to allocate resources, enact policies, and pay workers to meet the demands of your King and handle crises as they arise.
+
+Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters. These characters also vote, and will vote according to their preferences, but players can sway their votes or even buy their loyalty to form alliances.
+
+The goal of the game is to win, and you win by being the King when the evil at the center of the mountain is destroyed, or completing the special victory conditions contained on a secret destiny card drawn at the beginning of the game.
+
+Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
+
+The game is played over the course of rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Action** phase, when the tasks for the day are scored and laborers and nobles retire for the evening, and the **Mountain** phase, when tiles are placed, the forces of darkness act, and combat is resolved.
+
+During the **Planning** phase the players prepare actions to be resolved during the **Action** phase. In addition to their personal actions, nobles must cooperate to allocate resources, staff appointments, and fill necessary labor pools so that state business can proceed the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players to address their concerns is inevitable. To ease this, the Kingdom has established series of Royal Councils with authority to oversee segments of royal policy, giving small groups of players voting rights over their council's portfolio of funds, resources, and labor assets. Councils will receive dispatches, hear proposals, discuss options, and then submit a policy to be voted on during the **Action** phase or reconvene to discuss the matter tomorrow.
+
+When the timer rings, the **Action** phase ends and no more actions can be planned, and the round continues to the **Action** phase.
+
+Starting with the King and continuing by rank, each leader resolves the actions of the Work phase. Laborers are removed from jobs, generating resources in exchange for payment, and moved to lodgings for the night. Nobles complete their assignments for the day, moving the task closer to completion. Completed tasks are scored and returned to their card pile, and all resolved crises are discarded. Make adjustments to the Unrest and Loyalty trackers. 
+
+When all upkeep tasks have been finished the **Action** phase is over and the **Mountain** phase begins.
+
+Draw a card from the Event deck and reveal it. Check the top of the Event Card and resolve the Darkness Phase effects as listed. If there are other Event cards in play, resolve those next in draw order.
+
+There are three types of Event cards: reports, crises, and portents.
+
+Reports immediately modify the state of the board. Read the text of the dispatch, resolve the effect text at the bottom, and then discard the report.
+
+Crises introduce a new challenge. Usually a crisis creates a special encounter that must be completed before a certain time, or else the Kingdom suffers terrible consequences.
+
+Portents permanently increase the power of the cursed mountain and add passive effects for the players to contend with. Events, monsters, or even player activities can trigger the effect of a portent.
+
+When all the Event card Darkness effects have been resolved, that's a round. Start the timer and begin the next Work phase.
+
+If at any time the center of the mountain is reached and the evil there defeated, the (current) King wins the game!
+
+But beware, if at any time you need to draw another Event card, but cannot, all players lose. And if monsters ever successfully topple the Citadel, the game is over, and all players lose. If rioting workers topple the Citadel then all players lose as well, except if one of those players controls the Worker faction Leader, in which case that player wins!
+
+Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards require something that delays their victory long enough for other players to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
+
+So to recap:
+
+Each player chooses a character. These characters are influential leaders of a Kingdom of Dwarves, ruled by a Mad King at war with a cursed mountain. Play is conducted over a series of timed turns. Each turn will have a Work Phase, an Upkeep Phase, and a Darkness Phase. You win if you are King when the center of the mountain is reached and the evil there is destroyed, or if you complete the special conditions of your secret destiny card, and you lose if the Citadel is destroyed.
+
+## Rulebook Breakdown
+* [[Factions]]
+* [[Titles]]
+* [[Laws and Traditions]]
+* [[Rule Books]]
+* [[Card Decks]]
+* [[Tokens]]
+* [[Figures]]
+* [[Boards]]
+* [[Economic Pipelines]]
+* [[Map Tiles]]
+* [[Upkeep]]
+* [[Feedback Mechanisms]]
+
+## Printable Box Breakdown
+* [[Factions: Leader Minis]]
+* [[Factions: Leader Cards]]
+* [[Factions: Commoner Cards]]
+* [[Factions: Action Cards]]
+* [[Factions: Event Cards]] -- Character-specific Special Events
+* [[Factions: Influence Cards]] -- Shared pile of Secret Influences and Roles
+* [[Factions: Setup Sheet]]
+* [[Factions: Crest Token]]
+* [[Factions: Construction Tiles]]
+* [[Dooms: Monster Minis]]
+* [[Dooms: Monster Cards]]
+* [[Dooms: Attack Cards]]
+* [[Dooms: Curse Cards]]
+* [[Dooms: Setup Sheet]]
+* [[Dooms: Monster Lair Tiles]]
+* [[Rules: Expedition Contract]]
+* [[Rules: Legal System]]
+* [[Rules: Traditions]]
+* [[Rules: Appointments]]
+* [[Rules: Deeds]]
+* [[Rules: Reference Document]]
+* [[Action Decks: Royal Deck (king)]]
+* [[Action Decks: Iron Deck (war)]]
+* [[Action Decks: Tradition Deck (priest)]]
+* [[Action Decks: Intrigue Deck (chanc)]]
+* [[Action Decks: Wealth Deck (banker)]]
+* [[Action Decks: Industry Deck (merch)]]
+* [[Action Decks: Labor Deck (revo)]]
+* [[Action Decks: Bandit Deck (thief)]]
+* [[Action Decks: Dark Deck (mountain)]]
+* [[Bits: Worker Minis]]
+* [[Bits: Gold Coins]]
+* [[Bits: Tokens]]
+* [[Bits: Resource - Wood]]
+* [[Bits: Resource - Iron]]
+* [[Bits: Resource - Booze]]
+* [[Bits: Resource - Steel]]
+* [[Map Tiles: Upper City]]
+* [[Map Tiles: Lower City]]
+* [[Map Tiles: Mine]]
+* [[Map Tiles: Cavern]]
+
+## Feature Checklist
+* Worker Morale
+* Powerful central authority (King) has all the portfolios and vast powers.
+* Portfolios must be transferable.
+* Divide up the populace into Factional Interest groups.
+* Many state actors capable of vying for power.
+* Players can win if their goals are repeatedly successful.
+* Competition between autocratic and democratic impulses.
+* Small areas of authority that grow by power transfer.
+* Creation of a bureaucratic state.
+* State functions are not automated, must be actively maintained.
+* Gold and resources are not automatically generated, must be created.
+* Resources to create positive outcomes are limited.
+* Positive outcomes required to avoid threats and maintain power.
+* Assignment of individuals to positions of importance.
+* Internal and external threats keep state unbalanced.
+* Build a game board from the center using Catan tiles.
+* Gold greases all the wheels.
+* Wealth generation comes from conquest or mining.
+* Destroy security in the workplace.
+* Economic redesign allows for wealth redistribution.
+* Financialization of the Economy.
+* Board created by tile placement.
+* Board shows the Game State.
+* Meeples placed on board like worker placement.
+* Upkeep Phase that mulches money and checks status of workers and systems. Meeples on squares may level up, get paid, transform, or rebel. Rules dictating the placement of workers create a simulation of pressures on society.
+* Politicians/Leaders/Representatives whose votes can be purchased or influenced by money. Possibly a limited number of seats, which must be won, and that is where the influence of money comes in. Some politicians will be easy to pay off, some will be harder. Some will be more popular, some less. Some have strong views, some will have weaker views. Some will have a higher amount of loyalty, some less. This will naturally lead to the senate being filled primarily by those who are most advantageous to the people in power, or the people who have the money capable of getting them elected.
+* Meeples that identify class and affiliation. For example, the labor class is one group, but made up of two groups: Hammers and Pickaxed. So things that effect the labor class will effect both, but there's room to break up their solidarity. In addition to the generic members of each class are unique models that represent one of the important characters--the ones paired with AI cards that help to dictate their actions. These characters can be taken as player characters, and may be affiliated with a class or a faction, or they may be totally independent in some rare cases. Some are leaders of their factions and can swing opinion in the favor of those who maintain their loyalty.
+* 1- Laborers with Hammers
+* 2- Laborers with Pickaxes
+* 3- Warrior Elite
+* 4- Capitalists
+* 5- Noble House of Gold (Greys)
+* 6- Noble House of Stone (Hastings)
+* 7- Noble House of Iron (King's House)
+* Faction breakdown: House of Iron - King, Heir, Warlord. House of Stone - Sage. House of Gold - Chancellor. Capitalists - Merchant, Banker. Warrior Elite - Warlord. Laborers - Revolutionary.
+* Free Laborers go where they can find work, not where placed. Workers that have been contracted as employees are placed. Upkeep phase frees all labor to return to their camps. Employees return to their player's hand and free labor heads to the tavern or the shanty town.
+* Majority of meeples are going to be variants of generic labor classes that work and produce goods on a day to day basis. Goods and products generally flow upwards. Money allows for the purchase and manipulation of societal power, which is essential for becoming the leader of the state and winning the game. Because these different mechanisms depend on each other, the result is a complex machine with simple inputs and outputs but a convoluted path between. This makes it easier to create complex situations that have complicated solutions, can take some time to do, and have unexpected consequences. Complexity, in this sense, is valuable. Having things check the "state of the game" as a way to create verbose results is good.
+* Worker Meeples move into workplaces depending upon several AI-driven factors and simple preference-sorting behaviors.
+* Three Phases per Day. Workers are paid in Gold and Toil. Certain ratio of Toil to Resource required to produce resources. Modernization can reduce Toiling. Toil depresses workers, which is good for reducing their mobility and activity.
+* Rings that identify the ones in charge of the Dwarves as well as the Goblins? Maybe even rings for each of the Houses? It might make sense to have a special signet ring for each of the factions, but some other object that denotes seniority within the faction might make sense. The workers and the warriors basically just serve the state, though in different ways, and the capitalists serve themselves, so those factions may have nominal leadership but not a unique factional authority.
+* Conquered Goblin Horde becomes a colonized people?
+* Timed turns with a day/night cycle, though indoors, so mostly a workday cycle.
+* Misery Meter that measures the total aggregate misery and anger of the workforce. Also a Toil/Stability Gauge which measures if the workforce receives a "shock" that creates a sudden increase or decrease in misery, which lowers stability.
+* Combat Results Table that actually is a Labor Results Table. Two vectors are "Number of Workers" and "Production Quota" with the intersection saying how much Toil is generated and if any events need to be rolled. This is not a very pretty system, but allows for a flexible labor v toil relationship that still gives a graduated series of output levels to be hit. May end up being too clunky, but not a bad place to start.
+* Start with erodible democratic institutions like a Senate and a Council.
+* Iron, Blood, Gold, Fire, Honor -- the attributes
+* Possible resource list: Iron (ore) - Coal (fuel) - Wood (fuel) - Steel (worked) - Gold (treasure) - Gear (made) - Food (mainteance) - Whiskey (booze) - Time (of course).
+
+## Principles of the Concentration of Wealth and Power
+* Reduce Democracy
+* Shape Ideology
+* Redesign the Economy
+* Shift the Burden
+* Attack Solidarity
+* Run the Regulators
+* Engineer Elections
+* Keep the Rabble in line
+* Manufacture Consent
+* Marginalize the Population
+* Increase Military Spending
+
+## Characters
+
+#### The King -- (#0 the Kings) -- dead, plot, not a player character
+The King is Dead, long live... someone? Instead of reclaiming his lands, the land has claimed another king. The heir is still a child, and however clever they may be, they are no warrior. If the kingdom is to be reclaimed, it will be on the backs of other leaders. So someone will need to lead people to victory, and if you do... will you just hand it over to the kid?
+
+#### The Duke -- (#1 the Aristocrats) -- *The Book of War* : military, combat
+The Duke is akin to Dain Ironfoot in this situation. They are a military commander, skilled warrior, experienced autocrat, and in possession of invaluable royal lineage that gives them an obvious path to the throne. They have portfolio to manage the military and combat component of the game, which makes them dangerous to cross. They lack in diplomatic skills and suffer from outsider status, making it much harder for them to grant the kind of favors that advance an agenda. This means that violence is the real currency that the Duke trades in. This is a strong hand, but it makes it impossible to ignore the Duke as the first and foremost enemy to every other player, and alliances will certainly limit their power.
+
+#### The Heir -- (#1 the Aristocrats) -- *The Storybook* : diplomacy, monster AI, story progression
+The Heir is a child of the King, as yet untested as a warrior, commander, or politician. If they are in the game then they came at the King's request, and are now entirely isolated, with little they can control or command. They have a tiny portfolio limited to controlling the pace of progress toward the dragon fight, which gives them the flexibility to control the "story" of the game in a broad sense. What they accomplish day to day is due to their natural diplomatic gifts, a pool of goodwill, and the contracts and traditions which grant the Heir wide latitude over the affairs of the dead King. This combination of rules-lite job and high personal flexibility makes them a very active "role" to play. For the Heir to be effective will require them to make friends and isolate enemies in Diplomatic fashion, and to pursue their heroic destiny as the dragon-slayer without ending up as a tragic footnote. If they are being played, the game will have a stronger feel of story than if they were left at home.
+
+#### The Bastard-- (#1 the Aristocrats) -- *The Book of Secrets* : mountain events, curses, dark secrets
+Unlike the original, this one's not a bastard son. He's just a bastard. Based on Sir William Cecil the spymaster, this fellow is an intelligent diplomat and pragmatic political hatchet-man of the old King. The King entrusted him with his secrets and security, but without his main charge, he's free to be more brazenly self interested. He also controls the portfolio of random mountain events, secret passages, and dungeon quirks, which allows him to always have an idea about what's going to happen next. But to win as the Bastard requires you to be a _magnificent_ bastard as well, with cleverness and a long game, and a ruinous ally. The spymaster also allocates the curses at the beginning of the game rather than later on, giving them dirt on all the other players. Whenever the Bastard is in the game, there's suddenly an element of mystery and skullduggery.
+
+#### The Sellsword -- (#2 Generals) -- *The Map* : exploration
+The Sellsword is the leader of a small mercenary band, styled after a small party of adventurers. Their job is to fight and explore, and little else. They also make a lot of money and cause problems by looting important treasures, but they're great at keeping the monsters at bay. The Duke would prefer that everyone rely on him for their safety, but the Sellswords just do this for fun. Their portfolio concerns the tile placement mechanic of expanding the mountain territory, and this gives them a lot of latitude in creating dungeon environments that suit their collection of skills. They also bump into a lot of other player portfolios. While the Duke controls the warfare portfolio, the Sellswords are combat units themselves, and can operate independently of the military. Though the Bastard controls the secrets portfolio, the Sellswords can disarm traps and break through puzzles to get treasure on their own. Though the Heir controls the story pacing, the Sellswords can breach areas and stir up trouble before the group is ready.
+
+#### The Sage -- (#3 the Bureaucrats) -- *The Great Codex* : tradition, laws, and the court
+The Sage is another adviser to the dead King and the brains behind the trekking part of the expedition. They may have been an adventurer in their youth, but now they are a bureaucrat, not a warrior, and so their portfolio of contracts and tradition is mostly an annoyance to others. This changes if the Sage can get some support and establish a Court of Laws. The Sage does not come from a noble family, though they are highly educated, so their path to the throne runs only through good governance and steady stewardship. This makes them paradoxically dangerous to the rough-riding aristocracy and beneficial to the common classes, and they may be seen as a "best choice" leadership option by pragmatists. They are a natural ally to the heir. When the Sage is in the game, rules will have more enforcement and the game will certainly slow down a little, but ideally they can help speed up all other phases of play and do all the referencing themselves.
+
+#### The Banker -- (#4 the Oligarchs) -- *The Vault* : economics, treasures
+The Banker is a representative of a bank, which is the primary stakeholder in the expedition. This banker may or may not be the actual bank leader themselves. There is a vast amount of treasure to re-collect, document, value, and invest properly. This is easy for the Banker, given their portfolio over the economic systems. When the game starts, everyone owes the Banker vast sums of money. Their presence here is to insure their initial investment, as well as to locate some specific treasures of value, but if they play their cards right they could be getting a position as treasurer once the kingdom is reclaimed. The Banker is not a warrior or a bureaucrat, though their abilities (which revolve around moving and multiplying capital) are certainly administrative in flavor. They control the small card deck of treasures, which makes the Sellsword and the Banker linked in an interesting way. This fellow is half Medici, half Jurassic Park lawyer, and just a bit of Scrooge. Unlike the Merchant their actions don't generate a lot of legitimacy, and they also are of natural low birth, which makes their path to the crown obviously lined with gold. Nonetheless, they are immensely powerful because of their grip on the purse-strings of everyone in the expedition. They would be a terrifying mafia leader if they had any kind of natural enforcers. Woe on the game that lets the bankers buy muscle.
+
+#### The Merchant -- (#4 the Oligarchs) -- *The Ledger* : infrastructure, craftsmen, equipment creation
+The Merchant is also a representative, and is more broadly understandable as a kind of middle class guild of craftsmen and proto-industrialists. The Merchant turbo-charge infrastructure growth and if things go well for them they end up very wealthy, but they have neither class nor cash at the start. They're not part of the proletariat for long though: the merchant is a brutal leg-breaking gangster and arch capitalist with a focus on strong economy and rampant deregulation. Their activities generate some legitimacy, so they are encouraged to act. They will force other players to sell town property to them, smash their way through the working classes, and tear down laws that get in their way. Once they're rolling they are a rival to the Banker in terms of economy generation, but also benefit the whole expedition through their item creation. This makes them valuable, but soon they start looking like the de-facto leader of the expedition just waiting for a chance to hold an "election" they can buy. They have a natural inclination toward boom and bust over the game, with a huge risk/reward payoff that encourages gambling... usually ending with them crushed below the weight of debt and swallowed by the bank. The Merchant's infrastructure and equipment portfolio is pretty focused on civic growth, so they tend to slap down town pieces rapidly.
+
+#### The Revolutionary -- (#5 the Revolutionaries) -- *The Manifesto* : workers, civic disasters, morale
+The Revolutionary is the leader of a labor movement with grand political aspirations. They start out as a tough but otherwise unremarkable member of the conscripted footmen and are obligated to do what the nobility and the labor bosses say until they can break the shackles of their servitude. This happens when the town phase begins and conscripts become laborers, allowing the Revolutionary to join the labor pool and spend their idle time converting followers to their causes. The Revolutionary gains strength as inequality grows and worker morale drops, allowing them to gain access to new powers to command the labor force and compel the other players to grant additional worker protections. These protections improve morale, which hurts the progress towards revolution, but do grant increasing legitimacy to the Revolutionary. Eventually they become an actual player at the table. Their path to victory is long and arduous, and their portfolio of civic disasters makes them an unwelcome face at the table, as they can only win if they help steer the status quo into complete oblivion and secure a popular uprising--which is normally a failure state for the rest of the players.
+
+[[Text Dump for Game Overview]]
