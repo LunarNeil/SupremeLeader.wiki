@@ -39,11 +39,11 @@ Hereditary successor to the King, but young and considered too inexperienced to 
 ### --- The Duke
 Brother to the King, with a strong claim but few resources and very little popularity. The Duke must build alliances within the court, and to that he needs money he does not have. Use the power of your high rank before it becomes meaningless in the face of regicide or revolution.
 
+### --- The Merchant
+Rural nobility made wealthy from questionable trade deals and the back-breaking labor of his peasants. The Merchant has everything but a strong claim or political capital, which makes them a natural ally, or victim, to those in the court who have everything except money.
+
 ### --- The Aristocrat
 Steeped in culture and ancient tradition, low nobility with a high opinion of themselves. The Aristocrat is a popular socialite whose voice carries weight with the other nobles, but without the unique characteristics that make them a born leader. Still, succession can be a popularity contest too.
-
-### --- The Merchant
-Wealthy from questionable trade deals and the back-breaking labor of his peasants. The Merchant has everything but a strong claim or political capital, which makes them a natural ally to those in the court who have everything except money. But as the nation modernizes, so changes the market.
 
 ### --- The Priest
 Rich from tithes, and powerful by tradition. The Priest is educated and commands great authority in the public sphere, but not even culture stands still forever. Hated by the nobles for his easy access to the King, the Priest wants to lead a revolution of a different kind.
