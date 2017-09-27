@@ -33,7 +33,7 @@ Leaders are displayed in order of social rank. For full Leader description, look
 * The Banker
 * The Revolutionary
 
-### --- _The Heir_
+#### --- _The Heir_
 ### --- The Duke
 
 ### == Expansion Leadership
