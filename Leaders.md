@@ -19,7 +19,7 @@ Not included in this list are passive Non-Player Characters such as the King and
 
 For information on Non-Player Characters and automated Leaders that take action via an Automata deck, please consult the [[Rogue Actors]] category.
 
-### == Central Leadership
+## Central Leadership
 Leaders are displayed in order of social rank. For full Leader description, look below.
 
 * The Heir
@@ -63,7 +63,7 @@ Gold masters all men in the end. The Banker is wealthy and cultured, with friend
 ### --- The Revolutionary
 Leader of a union of the working folk, with no coin, class, or allies to speak of. The Revolutionary fights not for themselves alone, but for their people, and against all the rest that stand in their way. Revolutions can be messy things however. Light fires and you risk getting burned.
 
-### == Expansion Leadership
+## Expansion Leadership
 Expansion Leaders are only available by purchasing expansion content.
 
 ### --- The Thief
