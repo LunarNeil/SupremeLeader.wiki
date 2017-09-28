@@ -47,11 +47,13 @@ So to recap:
 
 Each player chooses a character. These characters are influential leaders of a pre-industrial nation struggling to modernize under an erratic King. Play is conducted over a series of timed turns. Each turn will have a Planning phase, an Action Phase, and an Upkeep Phase. You win if you become the supreme leader, or if you complete the special conditions of your secret Destiny card, and you lose if the Citadel is destroyed.
 
-## Rulebook Breakdown
+## Gameplay Breakdown
 * [[Leaders]]
 * [[Map Tiles]]
 * [[Titles and Appointments]]
 * [[Culture]]
+
+## Planning Documentation
 * [[Rule Books]]
 * [[Card Decks]]
 * [[Tokens]]
