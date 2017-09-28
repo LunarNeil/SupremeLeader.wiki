@@ -8,15 +8,17 @@ Economies generate profit for their owner, which offsets the cost of operation a
 
 Here is a short breakdown of the major resources:
 
-## Currency
+## Primary Resources
+
+### --- Currency
 The primary resource is money, which unsurprisingly is used as a rate of exchange between all other resources, and can be traded for intangible benefits like votes or loyalty, which makes it always useful.
 
 Money comes as coinage and as paper money. The value of coinage is fixed typically fixed, stabilized by international currency markets, and is the only form of legal tender at the beginning of the game. If a law or policy establishes the printing of paper money then value of that scrip is set by the domestic market.
 
-## Iron and Steel
+### --- Iron and Steel
 The resource used for the largest number of actual tasks is iron and it's refined industrial product, steel. Iron is extracted from mines as a raw material and either utilized to construct machinery at a foundry, or refined into steel. 
 
 Steel is consumed to place most infrastructure buildings, as well as their upgrades. Steel is also important for any form of military construction, and many industries require steel to provide their material or social benefits.
 
-## Coal
+### --- Coal
 The primary fuel resource is coal, so the production of coal is essential to drive the iron and steel industries, as well as the industries that rely upon them, such as rail transport, which consumes both steel and coal. Mechanization efforts increase productivity but rely on coal as well, as the mechanized engines require local or central power. Electricity also depends upon coal.
