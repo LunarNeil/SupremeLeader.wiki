@@ -50,7 +50,7 @@ Each player chooses a character. These characters are influential leaders of a p
 ## Rulebook Breakdown
 * [[Leaders]]
 * [[Map Tiles]]
-* [[Titles]]
+* [[Titles and Appointments]]
 * [[Laws and Traditions]]
 * [[Rule Books]]
 * [[Card Decks]]
