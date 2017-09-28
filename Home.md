@@ -51,7 +51,7 @@ Each player chooses a character. These characters are influential leaders of a p
 * [[Leaders]]
 * [[Map Tiles]]
 * [[Titles and Appointments]]
-* [[Laws and Traditions]]
+* [[Culture]]
 * [[Rule Books]]
 * [[Card Decks]]
 * [[Tokens]]
