@@ -1,4 +1,4 @@
-The Nation is a fictional Eastern-Bloc inspired country. SUPREME LEADER uses a modular map and tile placement mechanics to vary the map of The Nation, which can impact the kind of resources and crises that the players will encounter. Players can follow the map creation guidelines contained in the Scenario Setup instructions, or they can design their own map using whatever tiles they desire.
+The Nation is a fictional Eastern-Bloc inspired country. SUPREME LEADER uses a modular map and tile placement mechanics to vary the map of The Nation. These tiles represent territories, which contain cities, infrastructure, or resources. Territories must be placed in such a way that contiguous features connect. Players can follow the map creation guidelines contained in the Scenario Setup instructions, or they can design their own map using whatever tiles they desire.
 
 When mapping The Nation, start with the Capitol City and work outwards, placing territories first, then and establishing national borders until the desired map size has been reached. 
 
