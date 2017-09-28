@@ -22,3 +22,9 @@ Steel is consumed to place most infrastructure buildings, as well as their upgra
 
 ### --- Coal
 The primary fuel resource is coal, so the production of coal is essential to drive the iron and steel industries, as well as the industries that rely upon them, such as rail transport, which consumes both steel and coal. Mechanization efforts increase productivity but rely on coal as well, as the mechanized engines require local or central power. Electricity also depends upon coal.
+
+### --- Lands
+The major way to generate resources, including money, is to own land and be able to exploit it. Lands can be purchased from the King and traded or sold on the open market. Some lands may be tied to titles, in which case they are called estates, and operate the same as other lands but have additional requirements before they can be traded or sold.
+
+### --- Non-Resources
+Some things are actually more like services than resources, meaning that there's an upkeep cost but the only concern is if demand exceeds supply. Things that work this way are electricity, food, and housing. All that is required is to keep adequate supply of these non-resources and insure that they can reach the areas that demand them.
