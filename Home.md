@@ -11,9 +11,9 @@ The nation is ruled by powerful and erratic King, who is advised by his several 
 
 Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards. These characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
 
-The goal of the game is to win, and you win by eliminating all rivals to become the supreme leader of the nation, or by completing the special victory conditions contained on your secret Destiny card drawn at the beginning of the game.
+The goal of the game is to win, and you win by becoming the supreme leader of the nation, or by completing the special victory conditions contained on your secret Destiny card drawn at the beginning of the game.
 
-Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
+Each player controls one Leader with stats and unique special abilities, some passive and others usable as an action.
 
 The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Action** phase, when the tasks for the day are scored, and the **Upkeep** phase, when enemies of the state take actions that push the nation closer to disaster. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
 
@@ -33,13 +33,13 @@ When you reveal a new Event Card on the **Action Phase**, check the top of the E
 
 When all **Action** phase allocations have been finished the **Upkeep** phase begins.
 
-Resolve all active tasks and ongoing effects from the **Action** phase now. Score production for the day and remove laborers from jobs, while adding their wages to the Labor Wage pool. Allocate workers to lodgings for the night, deduct lodging costs. Score worker Misery at every step as indicated.
+Resolve all active tasks and ongoing effects from the **Action** phase now. Score production for the day and remove laborers from jobs, while adding their wages to the Labor Wage pool. Allocate workers to lodgings for the night, deduct lodging costs. Score worker Misery at every step as indicated, raising or lowering the risk of worker revolt.
 
 Nobles assigned to staff assignments retire for the day, moving the task closer to completion as indicated by the value of their stat line. Any completed tasks are scored and returned to their card pile, and all resolved crises are discarded. Make any adjustments to the Unrest and Loyalty trackers, as well as your personal power ranking, and when all housekeeping tasks are finished, that's a round. Advance the timetable and start the timer to begin a new Work phase.
 
 If a player is able to secure enough power to proclaim themselves the Supreme Leader at the end of the **Upkeep** phase, they win the game!
 
-But beware, if at any time you need to draw another Event card, but cannot, all players lose. You also lose if enemies of the state, like foreign invaders or rioting workers, ever topple the Citadel, except if you are the Worker faction Leader, in which case you win!
+But beware, if at any time you need to draw another Event card, but cannot, all players lose. You also lose if enemies of the state, like foreign invaders, ever topple the Citadel.
 
 Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
