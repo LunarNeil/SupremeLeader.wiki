@@ -37,15 +37,13 @@ Resolve all active tasks and ongoing effects from the **Action** phase now. Scor
 
 Nobles assigned to staff assignments retire for the day, moving the task closer to completion as indicated by the value of their stat line. Any completed tasks are scored and returned to their card pile, and all resolved crises are discarded. Make any adjustments to the Unrest and Loyalty trackers, as well as your personal power ranking, and when all housekeeping tasks are finished, that's a round. Advance the timetable and start the timer to begin a new Work phase.
 
-If a player is able to secure enough power to proclaim themselves the Supreme Leader at the end of the **Upkeep** phase, they win the game!
-
-But beware, if at any time you need to draw another Event card, but cannot, all players lose. You also lose if enemies of the state, like foreign invaders, ever topple the Citadel.
+If a player is able to secure enough power to proclaim themselves the Supreme Leader at the end of the **Upkeep** phase, they win the game! But beware, if at any time you need to draw another Event card, but cannot, all players lose.
 
 Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
 So to recap:
 
-Each player chooses a character. These characters are influential leaders of a industrializing nation struggling through modernizing reforms under an erratic King. Play is conducted over a series of timed turns. Each turn will have a Planning phase, an Action Phase, and an Upkeep Phase. You win if you become the supreme leader, or if you complete the special conditions of your secret Destiny card, and you lose if the Citadel is destroyed.
+Each player chooses a character. These characters are influential leaders of a Industrial Age nation struggling under an erratic King. Play is conducted over a series of timed turns. Each turn will have a Planning phase, an Action Phase, and an Upkeep Phase. You win if you become the supreme leader, or if you complete the special conditions of your secret Destiny card.
 
 ## Gameplay Breakdown
 * [[Winning the Game]]
