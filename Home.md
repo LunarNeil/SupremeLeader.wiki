@@ -57,7 +57,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Leaders: Secret Missions]]
 * [[Leaders: Action Cards]]
 * [[Leaders: Commoner Cards]]
-* [[Leaders: Event Cards]] -- Character-specific Special Events
+* [[Leaders: Event Cards]]
 * [[Leaders: Setup Sheet]]
 * [[Leaders: Crest Token]]
 * [[Leaders: Construction Tiles]]
