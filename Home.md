@@ -53,16 +53,6 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Resource Management]]
 * [[Titles and Appointments]]
 
-## Planning Documentation
-* [[Rule Books]]
-* [[Card Decks]]
-* [[Tokens]]
-* [[Figures]]
-* [[Boards]]
-* [[Economic Pipelines]]
-* [[Upkeep]]
-* [[Feedback Mechanisms]]
-
 ## Printable Box Breakdown
 * [[Leaders: Secret Missions]]
 * [[Leaders: Action Cards]]
