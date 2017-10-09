@@ -50,6 +50,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Map Tiles]]
 * [[Culture]]
 * [[Leaders]]
+* [[Economy]]
 * [[Resource Management]]
 * [[Titles and Appointments]]
 
