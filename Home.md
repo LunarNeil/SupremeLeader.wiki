@@ -7,15 +7,15 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics,
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional semi-industrialized Eastern-Bloc inspired nation that has been and continues to be politically hostile to neighboring countries.
 
-The nation is ruled by powerful and erratic King, who is advised by his several Royal Councils. These councils, staffed by members of the nobility, vote to allocate resources, hire workers, or enact policies to meet the demands of their King and to handle crises as they arise.
+The nation is ruled by an all-powerful and erratic King, who is advised by his several Royal Councils. These councils, staffed by members of the nobility and granted the privilege to carry out the King's business, vote to allocate resources, hire workers, or enact policies to meet the demands of their King and to handle crises as they arise.
 
 Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards. These characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
 
-The goal of the game is to win, and you win by becoming the supreme leader of the nation, or by completing the special victory conditions contained on your secret Destiny card drawn at the beginning of the game.
+The goal of the game is to win, and you win by replacing the king as member of a winning coalition, or by completing your secret special victory condition and becoming Supreme Leader yourself.
 
-Each player controls one Leader with stats and unique special abilities, some passive and others usable as an action.
+Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities.
 
-The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Action** phase, when the tasks for the day are scored, and the **Upkeep** phase, when enemies of the state take actions that push the nation closer to disaster. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
+The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
 
 During the **Planning** phase the players prepare actions to be resolved during the **Action** phase. Starting with the King, and proceeding by rank, the Councils propose policies to address state matters. In addition to specific Council matters, the general assembly of nobles must cooperate to allocate resources, staff appointments, and fill labor pools so that King has his demands met and the state does not suffer from any active crisis. However, crown resources are limited, so competition between Councils and among nobles in general is inevitable, and players may need to choose, or be compelled by the crown, to use their personal assets to solve a problem for the good of the nation.
 
