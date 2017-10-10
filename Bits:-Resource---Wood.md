@@ -1,7 +1,7 @@
-**Foreign Trade Value:** 4:1
+Wood is the basic construction material and can also be used as an inefficient fuel.
 
-Wood is a Basic Material Resource harvested from forests using labor.
+## Resource Summary
 
-### Resource Management
+Wood is produced from Forests with a 2:1 Labor cost.
 
-Wood is the basic construction material and can also be used as a fuel.
+Wood may be warehoused and does not suffer upkeep penalties.
