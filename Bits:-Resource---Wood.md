@@ -1,7 +1,3 @@
-Wood is the basic construction material and can also be used as an inefficient fuel.
+Wood is consumed by basic construction projects, such as Cottages and Shops, and can be utilized as fuel.
 
-## Resource Summary
-
-Wood is produced from Forests with a 2:1 Labor cost.
-
-Wood may be warehoused and does not suffer upkeep penalties.
+Wood is primarily an early game resource harvested from Forested tiles using basic labor.
