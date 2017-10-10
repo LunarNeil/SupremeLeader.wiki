@@ -1,6 +1,6 @@
-Wood is a **Basic Material Resource** harvested from *Forests* using labor.
-
 **Foreign Trade Value:** 4:1
+
+Wood is a Basic Material Resource harvested from forests using labor.
 
 ### Resource Management
 
