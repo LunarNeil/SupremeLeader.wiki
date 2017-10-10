@@ -1,6 +1,6 @@
 Welcome to the SupremeLeader wiki!
 
-_"For the Greatest Good."_
+_"Cause no trouble."_
 
 ## _SUPREME LEADER_ Game Overview
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
