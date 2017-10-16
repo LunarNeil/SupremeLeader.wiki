@@ -83,15 +83,12 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Bits: Armor Minis]]
 * [[Bits: Gold Coins]]
 * [[Bits: Paper Scrip]]
-* [[Bits: Resource - Wood]]
 * [[Bits: Resource - Grain]]
-* [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Coal]]
 * [[Bits: Resource - Iron]]
 * [[Bits: Resource - Steel]]
 * [[Bits: Resource - Cement]]
-* [[Bits: Resource - Trade Goods]]
-* [[Bits: Resource - Tea]]
+* [[Bits: Resource - Goods]]
 * [[Bits: Infrastructures - Cottage]]
 * [[Bits: Infrastructures - Shop]]
 * [[Bits: Infrastructures - Tenement]]
@@ -101,6 +98,10 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Map Tiles: Borders]]
 * [[Map Tiles: Territories]]
 * [[Map Tiles: Errata]]
+* [[Bits: Resource - Wood]]
+* [[Bits: Resource - Textiles]]
+* [[Bits: Resource - Tea]]
+
 
 ## Feature Checklist
 * Worker Morale
