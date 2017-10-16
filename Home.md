@@ -89,7 +89,6 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Bits: Resource - Coal]]
 * [[Bits: Resource - Iron]]
 * [[Bits: Resource - Steel]]
-* [[Bits: Resource - Engines]]
 * [[Bits: Resource - Cement]]
 * [[Bits: Resource - Tea]]
 * [[Bits: Infrastructures - Cottage]]
