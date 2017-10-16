@@ -90,6 +90,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Bits: Resource - Iron]]
 * [[Bits: Resource - Steel]]
 * [[Bits: Resource - Cement]]
+* [[Bits: Resource - Trade Goods]]
 * [[Bits: Resource - Tea]]
 * [[Bits: Infrastructures - Cottage]]
 * [[Bits: Infrastructures - Shop]]
