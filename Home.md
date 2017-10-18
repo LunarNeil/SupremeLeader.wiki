@@ -9,11 +9,12 @@ In SUPREME LEADER, you and your friends play influential leaders of a fictional 
 
 The nation is ruled by an all-powerful and erratic King, who is advised by his several Royal Councils. These councils, staffed by members of the nobility and granted the privilege to carry out the King's business, vote to allocate resources, hire workers, or enact policies to meet the demands of their King and to handle crises as they arise.
 
-Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards. These characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
+Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities. 
+Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards.
 
-The goal of the game is to win, and you win by replacing the king as member of a winning coalition, or by completing your secret special victory condition and becoming Supreme Leader yourself.
+These non-player characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
 
-Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities.
+The goal of the game is to win, and you win by becoming Supreme Leader, or part of a coalition that can claim Supreme Power.
 
 The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
 
