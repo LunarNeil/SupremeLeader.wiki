@@ -1,5 +1,10 @@
 _Vertical sliiice!_
 
+### King and Chancellor
+The King is a powerful autocrat, but politically he is propped up by the day to day activities of the brutal Chancellor and his minions. To remove the King the players will need to also remove the Chancellor, which will disrupt a great deal of the existing power structure. Failing to remove the King or the Chancellor may lead to a renewed war or an ascendant Chancellorship, either of which ends the game in a failure for everyone.
+
+The Chancellor acts as a direct antagonist to the players, acting as a lackey to the King and an authoritarian opponent capable of winning the game before the players. When the Chancellor is unleashed from the King it creates a ticking time-bomb until they ascend the throne and have everyone else put under their heel. The players now have a legitimate reason to topple the administration, and a legitimate enemy who wants to topple them back.
+
 ### Game Rules vs National Laws
 The game should be very thin on rules and instead use laws, policies, traditions, events, maps, and player actions to constrain possible player choices. When the rules are written, we need to chop them up and divide them up between those other categories. Like paying to ship goods via a railroad is not a rule, it's something you _have to do_ or else suffer the outrage of rail companies and rail workers. Needing to get popular approval to become the supreme leader is not a rule, it's a _law of government_ that you can violate but risk being thrown in prison for.
 
