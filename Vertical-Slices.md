@@ -14,6 +14,22 @@ The possible moves for each turn should be broad, and players should have a lot 
 ### Asymmetric Player Design
 Each of the leaders should play radically different from each other, making the game feel very different depending on which aspects of the game are "in motion" and which are in the background. Bringing a character from background to foreground shifts the game in that direction, which is probably the best way to generate a brand new set of struggles for the next game around.
 
+### Buying Votes vs Earning Support
+There is a shared market economy for the buying and selling of political favors, but having it be literally an open market would be strange and depressing. Instead, characters will have stats that determine how much money or how many votes they can ante up to encourage people who take their side.
+
+This might work like a little assembly line. Money gets placed on the character card when that character generates wealth. This wealth pool this is the pile from which upkeep demands, such as taxes or luxury, must be paid. Investments and savings also happen in this pool.
+
+If the pool is filled, the remaining wealth spills over to address their desires. Some of these might be pools that pay a set amount each turn and others may be accumulation piles addressing a specific issue. Regardless, money flows outward according to the desires and players can pledge their personal support (transferring votes to that character) in order to collect that pile of money.
+
+This makes each of the leaders similar to a worker placement action square that builds up resources the longer it sits. Players without wealth will feel encouraged to address these demands and tie themselves to backers they may not want, just to make do. Players without votes will feel the frustration of being on the outside, and will use money to wrench the system around and find loyal representatives.
+
+### Support and Voting as a Mechanic
+Much is said about voting as a mechanic, but in general only the nobility will have access to voting rights at the beginning of the game, and even then much business may be restrict voting to members of the specific committees. In these cases votes are simple to calculate. Votes only get complicated when they begin to include support beyond the Court, such as voting for representatives to include in a house of commons, and in those cases a _ballot mechanic_ may be a mini-mechanic worth having.
+
+With that in mind, I think having "pledges" be the court political currency for the actual legislative votes works better than a literal vote count, as it accomplishes much of the same thing with increased flexibility and applicability. Pledges can be fluid or sticky depending on the circumstance, and if votes on a certain matter are limited to members of a committee then a disambiguation between _actual votes_ and _pledges of suppport_ makes it easier to tally the score.
+
+Players may start with a few pledges, and they can assign them as they see fit, and they may gain or lose pledge tokens as the game goes on and influence changes. Pledges could also be used to support hidden agendas or press influence where you have no vote but want to file an "amicus brief" of sorts.
+
 ### Central Intrigue
 The game is not a spy game, but I think having a central intrigue is a good idea. Perhaps having the cards that players choose at the beginning be part of the central intrigue makes sense. If they're all choosing from a central deck, each of them could be some element of a conspiracy or an intrigue or something that you want to hide as long as possible. Revealing it might be a central way to advance your interests. Better than loyalty cards, having these intrigue relationship cards in the mix could give players some interesting mechanics to investigate and cause the game to "stew" for a bit before it becomes clear what everyone is up to.
 
