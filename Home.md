@@ -88,7 +88,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Map Tiles: Errata]]
 * [[Books: Rulebook]]
 * [[Books: Scenario Setup Sheet]]
-* --------------
+--------------
 * [[Bits: Resource - Wood]]
 * [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Tea]]
