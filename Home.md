@@ -1,6 +1,6 @@
 Welcome to the SupremeLeader wiki!
 
-_"Cause no trouble."_
+_"No one rules alone."_
 
 ## _SUPREME LEADER_ Game Overview
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
@@ -59,25 +59,18 @@ Each player chooses a character. These characters are influential leaders of a I
 ## Printable Box Breakdown
 * [[Leaders: Intrigue Cards]]
 * [[Leaders: Action Cards]]
-* [[Leaders: Identity Cards]]
 * [[Leaders: Event Cards]]
 * [[Leaders: King Cards]]
-* [[Leaders: Setup Sheet]]
-* [[Leaders: Crest Token]]
-* [[Leaders: Construction Tiles]]
+* [[Leaders: Commoner Cards]]
 * [[Rules: Laws]]
 * [[Rules: Policies]]
 * [[Rules: Traditions]]
-* [[Rules: Titles]]
-* [[Rules: Postings]]
-* [[Rules: Deeds]]
-* [[Rules: Reference Document]]
-* [[Bits: Leader Minis]]
+* [[Rules: Appointments]]
+* [[Bits: Agent Minis]]
+* [[Bits: Pledge Chits]]
 * [[Bits: Worker Minis]]
-* [[Bits: Transport Minis]]
-* [[Bits: Armor Minis]]
-* [[Bits: Gold Coins]]
-* [[Bits: Paper Scrip]]
+* [[Bits: International Gold Coins]]
+* [[Bits: Domestic Paper Currency]]
 * [[Bits: Resource - Grain]]
 * [[Bits: Resource - Coal]]
 * [[Bits: Resource - Iron]]
@@ -93,10 +86,12 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Map Tiles: Borders]]
 * [[Map Tiles: Territories]]
 * [[Map Tiles: Errata]]
+* [[Books: Rulebook]]
+* [[Books: Scenario Setup Sheet]]
+* --------------
 * [[Bits: Resource - Wood]]
 * [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Tea]]
-
 
 ## Feature Checklist
 * Worker Morale
