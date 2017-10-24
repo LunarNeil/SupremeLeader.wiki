@@ -48,6 +48,7 @@ Each player chooses a character. These characters are influential leaders of a I
 
 ## Gameplay Breakdown
 * [[Vertical Slices]]
+* [[Leader Card Design]]
 * [[Winning the Game]]
 * [[Map Tiles]]
 * [[Culture]]
