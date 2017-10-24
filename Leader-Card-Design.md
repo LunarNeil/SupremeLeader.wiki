@@ -12,3 +12,6 @@ Things that a Leader Card **requires** to function:
 
 ### Driving the Card Automata
 The most important aspect of the card should be a _propensity for power accumulation_.
+
+Power is a complicated concept, but stripped of all the nuance it boils down to the ability to pay people to do things for you. That means that the sources of power are money, supporters, and special leverage. Leaving aside the latter form of power, this means that cards should actively accumulate both money and supporters.
+
