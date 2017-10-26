@@ -36,3 +36,12 @@ It may sound ridiculous, but think about the difference between money and wealth
 This might even represent Swiss Bank Accounts of the leader. Bank accounts and investments would be a good way to reduce the amount of money sitting on the table.
 
 Lastly to consider, money may also just sit on the card. Perhaps when enough money piles up some is spent on luxury, and this may be done no matter what the case. So in this manner money is desired by the card, though much of it is either wasted or stored away. Only by investing in power, in wealth, or in property would a card actually grow their money.
+
+
+### Cardware Logic
+
+Desires are Luxury, Wealth, and Power. These are the three _axes_ to judge the improvements of state. There needs to be some unit of exchange between all three, and Wealth seems to make the most sense, as it is the unit of exchange for everything. But it makes no sense to acquire money and lose power. So the logic should be this:
+
+_Never let your power decrease. When your power is stable, get money. Use your money to satisfy the various desires for more power, more wealth, or more luxury. Repeat._
+
+This allows power to slowly increase as one of the three appetites of the individual, rather than the sole concern.
