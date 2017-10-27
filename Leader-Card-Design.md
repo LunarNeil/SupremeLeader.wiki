@@ -1,6 +1,7 @@
 Things that a Leader Card **requires** to function:
 
 * Leader Name
+* Motivation
 * Total Power Level
 * Money to Asset Conversion
 * Upkeep Demands
@@ -9,6 +10,14 @@ Things that a Leader Card **requires** to function:
 * Special Ability
 * Skills or Traits
 * Special Icons
+
+Here are the different leader card motivations:
+
+* Elites
+* Politicians
+* Capitalists
+* Influentials
+* Sycophants
 
 ### Driving the Card Automata
 The most important aspect of the card should be a _propensity for power accumulation_.
