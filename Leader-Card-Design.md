@@ -20,7 +20,7 @@ Here are the different leader card motivations:
 * Sycophants
 
 ### Driving the Card Automata
-The most important aspect of the card should be a _propensity for power accumulation_.
+The most important aspect of the card should be the _propensity for maintaining power_. Not all cards pursue power the same way or with equal effort, but all cards seek to maintain power when they can.
 
 Power is a complicated concept, but stripped of all the nuance it boils down to the ability to pay people to do things for you. That means that the sources of power are supporters, money, and special leverage. Leaving aside the latter form of power, this means that cards should actively accumulate both _support_ and _money_ .
 
