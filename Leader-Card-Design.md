@@ -18,6 +18,18 @@ Here are the different leader card motivations:
 * Influentials
 * Sycophants
 
+Here are the different leader card soft assets:
+
+* Meeples - Loyalists
+* Meeples - Unionists
+* Meeples - Nationalists
+* Loyalty
+* Agents
+* Influence
+* Wealth
+* Privilege 
+
+
 ## Leader Card Automata
 Leader cards are automated by combining basic upkeep requirements with intelligent responses to game state changes using ideologies, abilities, responsibilities, and motivations to trigger specific actions in specific ways at specific moments of the game.
 
