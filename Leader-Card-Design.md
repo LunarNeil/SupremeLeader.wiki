@@ -37,7 +37,6 @@ Leader cards are automated by combining basic upkeep requirements with intellige
 ### Card Ideologies
 What do these do? Aside from determining which existing faction you fall into, and which base of support you naturally inherit, ideology probably determines your reaction to various events and policy changes. It allows us to steer the leaders into a variety of political parties which, despite much grousing, are still _useful distinctions dammit_ and I refuse to eschew them entirely.
 
-### Card Motivations
 The motivations of each leader detail what soft power assets (Loyalty, Privilege, Wealth, Influence) they want to accumulate. These operate as "attractors" to drive leader actions toward short term rewards that satisfy their desires, and their demands must be met to keep them loyal and happy. Players can offer these as inducements to get them to change sides or form coalitions as well.
 
 By creating simple mechanisms to accumulate these soft power assets, and specific phases of the game where they are used, we can create an easy automation environment for making leaders compete with players and each other.
