@@ -19,6 +19,7 @@ Here are the different leader card motivations:
 * Sycophants
 
 Here are the different leader card soft assets:
+_--ID by card color_
 
 * Meeples - Loyalists
 * Meeples - Unionists
