@@ -7,7 +7,6 @@ Things that a Leader Card **requires** to function:
 * Upkeep Demands
 * Asset Scoring Bonus
 * Loyalty Track
-* Special Ability
 * Skills or Traits
 * Special Icons
 
