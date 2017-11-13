@@ -6,11 +6,15 @@ Additionally, each leader will have outlines on the card where tokens can be pla
 The system of generating actions and responses for non-player characters is referred to as _automata_ for card automation. Leader cards build their _automata_ from the interplay between the rules for power accumulation, the identity alignment of the card, and the method of resolving action icons.
 
 ### Card Identities
-Identity is how a Leader defines themselves within society. These tell you who to value, what to believe, and how to behave. This set of social priorities is called the *Agenda* of that identity. Agendas will usually be a mix of specific political objectives, loose social priorities, and special rules that apply to everyone of that faction.
+Identity is how a Leader aligns themselves with the interests of others within society. These identities share an *Agenda* of political objectives and social priorities.
 
-There are five identity groups in the core game: Royals, Aristocrats, Capitalists, Unionists, and Nationalists. All leaders have some identity, even if it is weakly expressed or loosely held.
+There are five identity groups in the core game: Royals, Traditionalists, Capitalists, Unionists, and Nationalists. All leaders are given an identity, though it is perhaps possible to give a leader a dual identity and allow them to slide between groups as it benefits them.
 
-### Card Keywords
+The purpose of card identity is to give each Leader an attachment to an ideology within the game, and to motivate them to look after the needs of their own group. Not all members of a group share the same class or social status, so it is very possible for major divisions to exist between members of an identity.
+
+### Card Action Icons
+Action Icons signify what actions the Leader card performs or can perform during card interactions.
+
 The use of keyword abilities is helpful to boil down a complex set of behaviors into a single "If/Then" statement that changes the normal rules in some way. The simplest way to handle keywords is by modifying existing behaviors in some way. Keywords can also be icons or other representative dressing. Special abilities, when they exist, may require descriptive text that takes up space on the card. Keywords should be familiar enough that they can be merely inserted to change one thing or another, the way _"Taunt"_ changes a basic creature card into a wall, in a way that a unique special ability does not.
 
 ### Card Responsibilities
