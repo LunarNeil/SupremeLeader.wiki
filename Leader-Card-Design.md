@@ -2,6 +2,14 @@ Leaders are characters in competition for power. Each is represented by a Leader
 
 Additionally, each leader will have outlines on the card where tokens can be placed, and where a number showing their daily upkeep can be displayed. These recommended token placements help keep leader cards organized, as managing the housekeeping on leaders will make up a significant portion of the game.
 
+## The Universe of Interactions
+
+### Intrigue
+
+### Politics
+
+### Economy
+
 ## Leader Card Automata
 The system of generating actions and responses for non-player characters is referred to as _automata_ for card automation. Leader cards build their _automata_ from the interplay between the rules for power accumulation, the identity alignment of the card, and the method of resolving action icons.
 
