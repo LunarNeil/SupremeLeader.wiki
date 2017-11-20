@@ -3,8 +3,12 @@ Leaders are characters in competition for power. Each is represented by a Leader
 Additionally, each leader will have outlines on the card where tokens can be placed, and where a number showing their daily upkeep can be displayed. These recommended token placements help keep leader cards organized, as managing the housekeeping on leaders will make up a significant portion of the game.
 
 ## The Universe of Interactions
+So let's talk about all the ways the cards can interact:
 
 ### Intrigue
+Intrigues are sneaky influence operations with the aim of subverting, assisting, or recruiting another leader through non-diplomatic channels. Automata do not plot intrigues, but the State Power exercised on behalf by the King or Chancellor follows the same rules for pressuring leaders and punishing disloyalty.
+
+Intrigue operations are described by action cards and carried out by Agents. Each player character has access to the basic intrigue blueprints, and some of the player characters have signature intrigues.
 
 ### Politics
 
