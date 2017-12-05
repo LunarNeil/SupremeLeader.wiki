@@ -18,7 +18,7 @@ Many of the player characters are especially ambitious and influential nobles, b
 
 These non-player characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
 
-The goal of the game is to win, and you win by becoming Supreme Leader yourself, or as part of a small coalition that claims Supreme Power.
+The goal of the game is to win, and you win by becoming Supreme Leader yourself, or as part of a small coalition that claims Supreme Power. If nobody can win then the player who has the most power at the end of the game can claim victory.
 
 ## _SUPREME LEADER_ Play Breakdown
 
