@@ -2,12 +2,18 @@ Welcome to the SupremeLeader wiki!
 
 _"No one rules alone."_
 
-## _SUPREME LEADER_ Game Overview (snip play breakdown later)
+## _SUPREME LEADER_ Game Concept
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
 
-In SUPREME LEADER, you and your friends play influential leaders of a fictional semi-industrialized Eastern-Bloc inspired nation that has been and continues to be politically hostile to neighboring countries.
+In SUPREME LEADER, you and your friends play influential leaders of a fictional semi-industrialized Eastern-Bloc inspired nation fast approaching a succession crisis. The King is old and his only heir is too young to rule. Powerful members of the court seem poised to seize power, but this is a new age, and an emerging capitalist class is shifting the balance of power even as the embers of populist revolution threaten to catch and consume everyone. Who will have the foresight, skill, and luck to seize power and become Supreme Leader?
 
-The nation is ruled by an all-powerful and erratic King, who is advised by his several Royal Councils. These councils, staffed by members of the nobility and granted the privilege to carry out the King's business, vote to allocate resources, hire workers, or enact policies to meet the demands of their King and to handle crises as they arise.
+## _SUPREME LEADER_ Game Objective
+Party Game for Strategy Gamers. The purpose is to simulate, in a light way, the struggles of creating good government in an environment that encourages self-interest. This is done by realistically portraying the cycle of concentration of wealth and power and identifying an explicit goal, of winning the game by becoming supreme leader, which runs counter to the implicit goal of saving the nation from many forms of ruin.
+
+Ideally the game plays quickly, with short rounds and a lot of negotiating, and does not take forever to resolve. There should be a clear First and Second act, with the final arc being a Third Act wherein the last power player tries to complete their hold before the nation descends into chaos.
+
+## _SUPREME LEADER_ Game Overview (snip play breakdown later)
+The setting is a nation which has been and continues to be politically hostile to neighboring countries. It is ruled by an all-powerful and erratic King, who is advised by his several old-fashioned Royal Councils. These councils, staffed by members of the nobility and granted the privilege to carry out the King's business, vote to allocate resources, hire workers, or enact policies to meet the demands of their King and to handle crises as they arise.
 
 Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities. 
 Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards.
