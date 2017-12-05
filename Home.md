@@ -13,6 +13,8 @@ Party Game for Strategy Gamers. The purpose is to simulate, in a light way, the 
 Ideally the game plays quickly, with short rounds and a lot of negotiating, and does not take forever to resolve. There should be a clear First and Second act, with the final arc being a Third Act wherein the last power player tries to complete their hold before the nation descends into chaos.
 
 ## _SUPREME LEADER_ Overview
+Following the setup phase and starting with the most experienced _Supreme Leader_ player and continuing clockwise around the room, each player claims one Leader character.
+
 Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities. 
 Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards.
 
