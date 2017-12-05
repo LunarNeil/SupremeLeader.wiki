@@ -12,19 +12,15 @@ Party Game for Strategy Gamers. The purpose is to simulate, in a light way, the 
 
 Ideally the game plays quickly, with short rounds and a lot of negotiating, and does not take forever to resolve. There should be a clear First and Second act, with the final arc being a Third Act wherein the last power player tries to complete their hold before the nation descends into chaos.
 
-## _SUPREME LEADER_ Play Breakdown
-* **Overview:** The nation has been and continues to be politically hostile to neighboring countries, and as time progresses outside events and major world powers will continue to meddle in domestic affairs. The nation is ruled by an all-powerful but erratic and aging King, who is advised by several old-fashioned Royal Councils. These councils, traditionally staffed by members of the nobility, are granted the authority to carry out the King's business. Primarily they vote to allocate resources, distribute workers, or enact policies.
-
-The Councils required to work together to solve problems created by national crises, and to enact the ever-changing policies of the King. Failure can result in a negative national effects and range of punitive responses from whoever leads the nation, as well as a shuffling of leadership and council membership.
-
-Players who are not on a Royal Council can seek to join one, or influence them from the outside, and can also pursue economic and social goals that are relevant to the fate of the nation. Many of the potential characters are not nobles, and therefore are not members of the Court at the beginning of the game, and these economic and social goals are their primary aims until the makeup of the court begins to change. There is no explicit rule that one must join the court, or even to seek to save the nation from moments of crisis. In fact, a player seeking to come to power via popular revolt or military coup may find it most useful to stay outside the Court. Even so, all players are united by common interest. Social leaders need policy victories. Economic leaders need favorable regulations. Political leaders need social support and economic backing. 
-
+## _SUPREME LEADER_ Overview
 Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities. 
 Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards.
 
 These non-player characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
 
-The goal of the game is to win, and you win by becoming Supreme Leader, or part of a coalition that can claim Supreme Power.
+The goal of the game is to win, and you win by becoming Supreme Leader yourself, or as part of a small coalition that claims Supreme Power.
+
+## _SUPREME LEADER_ Play Breakdown
 
 The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
 
