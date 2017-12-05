@@ -7,13 +7,17 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics,
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional semi-industrialized Eastern-Bloc inspired nation fast approaching a succession crisis. The King is old and his only heir is too young to rule. Powerful members of the court seem poised to seize power, but this is a new age, and an emerging capitalist class is shifting the balance of power even as the embers of populist revolution threaten to catch and consume everyone. Who will have the foresight, skill, and luck to seize power and become Supreme Leader?
 
-## _SUPREME LEADER_ Game Objective
+## _SUPREME LEADER_ Objective
 Party Game for Strategy Gamers. The purpose is to simulate, in a light way, the struggles of creating good government in an environment that encourages self-interest. This is done by realistically portraying the cycle of concentration of wealth and power and identifying an explicit goal, of winning the game by becoming supreme leader, which runs counter to the implicit goal of saving the nation from many forms of ruin.
 
 Ideally the game plays quickly, with short rounds and a lot of negotiating, and does not take forever to resolve. There should be a clear First and Second act, with the final arc being a Third Act wherein the last power player tries to complete their hold before the nation descends into chaos.
 
-## _SUPREME LEADER_ Game Overview (snip play breakdown later)
-The setting is a nation which has been and continues to be politically hostile to neighboring countries. It is ruled by an all-powerful and erratic King, who is advised by his several old-fashioned Royal Councils. These councils, staffed by members of the nobility and granted the privilege to carry out the King's business, vote to allocate resources, hire workers, or enact policies to meet the demands of their King and to handle crises as they arise.
+## _SUPREME LEADER_ Play Breakdown
+* **Overview:** The nation has been and continues to be politically hostile to neighboring countries, and as time progresses outside events and major world powers will continue to meddle in domestic affairs. The nation is ruled by an all-powerful but erratic and aging King, who is advised by several old-fashioned Royal Councils. These councils, traditionally staffed by members of the nobility, are granted the authority to carry out the King's business. Primarily they vote to allocate resources, distribute workers, or enact policies.
+
+The Councils required to work together to solve problems created by national crises, and to enact the ever-changing policies of the King. Failure can result in a negative national effects and range of punitive responses from whoever leads the nation, as well as a shuffling of leadership and council membership.
+
+Players who are not on a Royal Council can seek to join one, or influence them from the outside, and can also pursue economic and social goals that are relevant to the fate of the nation. Many of the potential characters are not nobles, and therefore are not members of the Court at the beginning of the game, and these economic and social goals are their primary aims until the makeup of the court begins to change. There is no explicit rule that one must join the court, or even to seek to save the nation from moments of crisis. In fact, a player seeking to come to power via popular revolt or military coup may find it most useful to stay outside the Court. Even so, all players are united by common interest. Social leaders need policy victories. Economic leaders need favorable regulations. Political leaders need social support and economic backing. 
 
 Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities. 
 Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards.
