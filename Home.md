@@ -18,12 +18,32 @@ There should be a clear First and Second act as the game ramps up and society tr
 
 The goal of the game is to win, and you win by becoming Supreme Leader yourself, or as part of a small coalition that claims Supreme Power. If nobody can win then the living Leader with the highest power score wins. In theory there's lots of ways to score up power points, but in practice if you are a disgraced exile then really the only way to score up any power is by having laundered a substantial amount of money to a Swiss bank account.
 
-## _SUPREME LEADER_ Play Overview
+## _SUPREME LEADER_ Play Breakdown
 Following the setup phase and starting with the most experienced _Supreme Leader_ player and continuing clockwise around the room, each player claims one Leader character and collects their starting assets. Additionally, all Leader characters that begin with an appointment make that claim now and take any applicable societal assets into their care.
 
-### -_Play Breakdown_
+When all players have chosen a Leader and collected their appropriate assets, play begins.
 
-The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
+* Start Round
+* Reveal Events
+* Resolve Actions
+* Resolve Economy
+* Resolve Morale
+* King Makes Decrees
+* Council Votes, On Time
+* Scoring
+* Update Gamestate
+* Negotiation, Court
+* Plan Actions
+* Place Agents
+* Place Workers
+* Council Votes, Delayed
+* End Round
+* Three Minute Recess
+* Plot Skullduggery
+* Negotiation, Backroom
+
+
+The game is played over the course of timed rounds, and each round has three phases: the **Event** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
 
 During the **Planning** phase the players prepare actions to be resolved during the **Action** phase. Starting with the King, and proceeding by rank, the Councils propose policies to address state matters. In addition to specific Council matters, the general assembly of nobles must cooperate to allocate resources, staff appointments, and fill labor pools so that King has his demands met and the state does not suffer from any active crisis. However, crown resources are limited, so competition between Councils and among nobles in general is inevitable, and players may need to choose, or be compelled by the crown, to use their personal assets to solve a problem for the good of the nation.
 
