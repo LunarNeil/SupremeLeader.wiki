@@ -23,24 +23,24 @@ Following the setup phase and starting with the most experienced _Supreme Leader
 
 When all players have chosen a Leader and collected their appropriate assets, play begins.
 
-* Start Round
-* Reveal Events
-* Resolve Actions
-* Resolve Economy
-* Resolve Morale
-* King Makes Decrees
-* Council Votes, On Time
-* Scoring
-* Update Gamestate
-* Negotiation, Court
-* Plan Actions
-* Place Agents
-* Place Workers
-* Council Votes, Delayed
-* End Round
+* Event Phase
+* * Reveal Events
+* * Resolve Actions
+* * Resolve Economy
+* * Resolve Morale
+* Court Phase
+* * King Makes Decrees
+* * Council Votes, On Time
+* * Scoring
+* * Negotiation, Court
+* Action Phase
+* * Plan Actions
+* * Place Agents
+* * Place Workers
+* * Council Votes, Delayed
 * Three Minute Recess
-* Plot Skullduggery
-* Negotiation, Backroom
+* * Plot Skullduggery
+* * Negotiation, Backroom
 
 
 The game is played over the course of timed rounds, and each round has three phases: the **Event** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
