@@ -7,7 +7,7 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics,
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional semi-industrialized Eastern-Bloc inspired nation fast approaching a succession crisis. The King is old and his only heir is too young to rule. Powerful members of the court seem poised to seize power, but this is a new age, and an emerging capitalist class is shifting the balance of power even as the embers of populist revolution threaten to catch and consume everyone. Who will have the foresight, skill, and luck to seize power and become Supreme Leader?
 
-### - _Game Objective_
+### -_Game Objective_
 SUPREME LEADER is a Party Game for Strategy Gamers.
 
 The purpose is to simulate, in a light way, the difficulty of fostering good democratic government in an environment that encourages self-interest and dictatorship. This is done by realistically portraying the cycle of concentration of wealth and power and by creating an explicit goal, of winning the game by becoming supreme leader, which runs counter to the implicit goal of saving the nation from many forms of ruin.
@@ -26,7 +26,7 @@ These non-player characters may also serve on councils and vote, and will vote a
 
 The goal of the game is to win, and you win by becoming Supreme Leader yourself, or as part of a small coalition that claims Supreme Power. If nobody can win then the player who has the most power at the end of the game can claim victory.
 
-### Play Breakdown
+### -_Play Breakdown_
 
 The game is played over the course of timed rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
 
