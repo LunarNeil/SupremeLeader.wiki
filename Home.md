@@ -16,15 +16,10 @@ Ideally the game plays quickly, with short rounds and a lot of negotiating, and 
 
 There should be a clear First and Second act as the game ramps up and society transitions from an NPC-led nation to a nation of powerful player characters, before leading to a Third Act wherein the last power player tries to complete their coup before the nation implodes.
 
+The goal of the game is to win, and you win by becoming Supreme Leader yourself, or as part of a small coalition that claims Supreme Power. If nobody can win then the living Leader with the highest power score wins. In theory there's lots of ways to score up power points, but in practice if you are a disgraced exile then really the only way to score up any power is by having laundered a substantial amount of money to a Swiss bank account.
+
 ## _SUPREME LEADER_ Play Overview
-Following the setup phase and starting with the most experienced _Supreme Leader_ player and continuing clockwise around the room, each player claims one Leader character.
-
-Each player controls one Leader and a small number of executive staff to deploy. Leaders have a special theme and play-style that makes them unique, and each leader has a deck of action cards and their own special abilities. 
-Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters represented by character cards.
-
-These non-player characters may also serve on councils and vote, and will vote according to the preferences listed on their card, but players can sway their votes with rhetoric, appeals, and bribery. Players can even gain the loyalty of these nobles and form political coalitions that vote as a bloc.
-
-The goal of the game is to win, and you win by becoming Supreme Leader yourself, or as part of a small coalition that claims Supreme Power. If nobody can win then the player who has the most power at the end of the game can claim victory.
+Following the setup phase and starting with the most experienced _Supreme Leader_ player and continuing clockwise around the room, each player claims one Leader character and collects their starting assets. Additionally, all Leader characters that begin with an appointment make that claim now and take any applicable societal assets into their care.
 
 ### -_Play Breakdown_
 
