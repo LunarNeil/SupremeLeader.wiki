@@ -7,10 +7,14 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics,
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional semi-industrialized Eastern-Bloc inspired nation fast approaching a succession crisis. The King is old and his only heir is too young to rule. Powerful members of the court seem poised to seize power, but this is a new age, and an emerging capitalist class is shifting the balance of power even as the embers of populist revolution threaten to catch and consume everyone. Who will have the foresight, skill, and luck to seize power and become Supreme Leader?
 
-## _SUPREME LEADER_ Objective
-Party Game for Strategy Gamers. The purpose is to simulate, in a light way, the struggles of creating good government in an environment that encourages self-interest. This is done by realistically portraying the cycle of concentration of wealth and power and identifying an explicit goal, of winning the game by becoming supreme leader, which runs counter to the implicit goal of saving the nation from many forms of ruin.
+## Objective
+SUPREME LEADER is a Party Game for Strategy Gamers.
 
-Ideally the game plays quickly, with short rounds and a lot of negotiating, and does not take forever to resolve. There should be a clear First and Second act, with the final arc being a Third Act wherein the last power player tries to complete their hold before the nation descends into chaos.
+The purpose is to simulate, in a light way, the difficulty of fostering good democratic government in an environment that encourages self-interest and dictatorship. This is done by realistically portraying the cycle of concentration of wealth and power and by creating an explicit goal, of winning the game by becoming supreme leader, which runs counter to the implicit goal of saving the nation from many forms of ruin.
+
+Ideally the game plays quickly, with short rounds and a lot of negotiating, and leads to an escalating state of failure that cannot be predicted in advance. The enjoyment of the game should come from the strategy and negotiation, and the sense of nearly accomplishing the impossible, as well as the dark comedy of seeing the society spiral into chaos and ruin.
+
+There should be a clear First and Second act as the game ramps up and society transitions from an NPC-led nation to a nation of powerful player characters, before leading to a Third Act wherein the last power player tries to complete their coup before the nation implodes.
 
 ## _SUPREME LEADER_ Overview
 Following the setup phase and starting with the most experienced _Supreme Leader_ player and continuing clockwise around the room, each player claims one Leader character.
