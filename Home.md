@@ -23,22 +23,23 @@ Following the setup phase and starting with the most experienced _Supreme Leader
 
 When all players have chosen a Leader and collected their appropriate assets, play begins.
 
-* Event Phase
+* Event Phase (set up the day, and resolve a new event before your actions effect)
 * * Reveal Events
 * * Resolve Actions
 * * Resolve Economy
 * * Resolve Morale
-* Court Phase
+* Court Phase (the court is called to report before they do their other tasks)
 * * King Makes Decrees
 * * Council Votes, On Time
 * * Scoring
 * * Negotiation, Court
-* Action Phase
+* Action Phase (this might actually be happening concurrently to the court phase)
+* * Negotiation, Other
 * * Plan Actions
 * * Place Agents
 * * Place Workers
 * * Council Votes, Delayed
-* Three Minute Recess
+* Three Minute Recess (break at the end of each turn is when dirty deeds happen)
 * * Plot Skullduggery
 * * Negotiation, Backroom
 
