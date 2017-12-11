@@ -16,9 +16,7 @@ Cards obey their motivations, but those motives are also colored by political ag
 
 For example, the Workers and the Aristocrats have rules in their Agenda which changes how Rank is scored. Aristocrats disregard any rank except Title, and thus will neither defer to bureaucrats nor be bribed with mere employment if it does not come with a title. Workers are the opposite, and reject Titles and Peerage.
 
-Wealth is universal, though some forms of wealth can be preferred over others, all other things equal. Ideology is not given special Agenda rules because it would be redundant.
-
-## The Universe of Interactions
+## The Univers
 So let's talk about all the ways the cards can interact:
 
 ### Intrigue
