@@ -2,6 +2,22 @@ Leaders are characters in competition for power. Each is represented by a Leader
 
 Additionally, each leader will have outlines on the card where tokens can be placed, and where a number showing their daily upkeep can be displayed. These recommended token placements help keep leader cards organized, as managing the housekeeping on leaders will make up a significant portion of the game.
 
+## Card Motivations
+Cards take their motivations from their ranks in four different factors: Wealth, Rank, Security, and Ideology.
+
+Ideology is the degree to which the Political Agenda of the leader motivates the card, and Security is how much risk the card is willing to accept. All things being equal, cards will follow their political agenda first and foremost, and will not accept an intolerable degree of risk. These two motivators are thus seen as outward facing "threat assessments" that respond to attacks, either attacks on the safety of the leader or attacks to the agenda of the card faction.
+
+Ideology and Safety can be overcome if the offer is good enough or the card has Wealth and Rank motivators high enough to overcome their ideological or security concerns. Wealth and Rank are the obvious measures of power and success, with Rank often accompanying a position of power or a title of merit. Leaders are drawn toward opportunities for advancement, and so long as their ideology and security concerns are assuaged, will choose to enrich themselves.
+
+Balancing the motivations of each card to encourage them to move one way or another is key to earning their support.
+
+### How Agendas Influence Motivations
+Cards obey their motivations, but those motives are also colored by political agenda. The two motives most effected by Agenda are Rank and Security, as each political faction has their own fears and perceived enemies as well as their own weights for social ranking.
+
+For example, the Workers and the Aristocrats have rules in their Agenda which changes how Rank is scored. Aristocrats disregard any rank except Title, and thus will neither defer to bureaucrats nor be bribed with mere employment if it does not come with a title. Workers are the opposite, and reject Titles and Peerage.
+
+Wealth is universal, though some forms of wealth can be preferred over others, all other things equal. Ideology is not given special Agenda rules because it would be redundant.
+
 ## The Universe of Interactions
 So let's talk about all the ways the cards can interact:
 
