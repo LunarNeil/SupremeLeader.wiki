@@ -2,8 +2,8 @@ Leaders are characters in competition for power. Each is represented by a Leader
 
 Additionally, each leader will have outlines on the card where tokens can be placed, and where a number showing their daily upkeep can be displayed. These recommended token placements help keep leader cards organized, as managing the housekeeping on leaders will make up a significant portion of the game.
 
-## Card Motivations
-Cards take their motivations from their ranks in four different factors: Wealth, Rank, Security, and Ideology.
+## Card Logic Motivators
+Cards use motivator ranking to determine action preference using card logic. The four motives are Wealth, Rank, Security, and Ideology.
 
 Ideology is the degree to which the Political Agenda of the leader motivates the card, and Security is how much risk the card is willing to accept. All things being equal, cards will follow their political agenda first and foremost, and will not accept an intolerable degree of risk. These two motivators are thus seen as outward facing "threat assessments" that respond to attacks, either attacks on the safety of the leader or attacks to the agenda of the card faction.
 
