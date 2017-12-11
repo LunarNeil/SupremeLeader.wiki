@@ -16,6 +16,9 @@ Cards obey their motivations, but those motives are also colored by political ag
 
 For example, the Workers and the Aristocrats have rules in their Agenda which changes how Rank is scored. Aristocrats disregard any rank except Title, and thus will neither defer to bureaucrats nor be bribed with mere employment if it does not come with a title. Workers are the opposite, and reject Titles and Peerage.
 
+## Card Ability Summary
+Cards may have skills, actions, or special abilities in their card summary area.
+
 ## The Univers
 So let's talk about all the ways the cards can interact:
 
