@@ -23,56 +23,23 @@ Following the setup phase and starting with the most experienced _Supreme Leader
 
 When all players have chosen a Leader and collected their appropriate assets, play begins.
 
-* Event Phase (set up the day, and resolve a new event before your actions effect)
-* * Reveal Events
-* * Resolve Actions
-* * Resolve Economy
-* * Resolve Morale
-* Court Phase (the court is called to report before they do their other tasks)
-* * King Makes Decrees
-* * Council Votes, On Time
-* * Scoring
-* * Negotiation, Court
-* Action Phase (this might actually be happening concurrently to the court phase)
-* * Negotiation, Other
-* * Plan Actions
-* * Place Agents
-* * Place Workers
-* * Council Votes, Delayed
-* Three Minute Recess (break at the end of each turn is when dirty deeds happen)
-* * Plot Skullduggery
-* * Negotiation, Backroom
+The game is played over the course of timed rounds, and each round has two phases: the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and not for them to plot with each other, absolutely not.
 
+During the **Event** phase the players must first update all social barometers and check to see if the current levels require an event card draw, action, or population pool change. If so, resolve each social response in numbered order. Update the Nation Map as appropriate. Then proceed to resolve the effects of on-table actions in order of seniority. Actions that are disrupted by new events may fail through no fault of the players, and it is quite a tragedy.
 
-The game is played over the course of timed rounds, and each round has three phases: the **Event** phase, when decisions are made and the laborers and nobles are allocated to open tasks, the **Action** phase, when new tasks are revealed and staffed tasks generate results, and the **Upkeep** phase, when the results of the day are scored and pieces are returned to rest. Work quickly, as any problems not addressed by the end of one day get more difficult to handle in the next.
+Once all event cards have been played, their effects performed, all actions resolved, and all population changes made, start the timer and proceed to the **Action** phase. 
 
-During the **Planning** phase the players prepare actions to be resolved during the **Action** phase. Starting with the King, and proceeding by rank, the Councils propose policies to address state matters. In addition to specific Council matters, the general assembly of nobles must cooperate to allocate resources, staff appointments, and fill labor pools so that King has his demands met and the state does not suffer from any active crisis. However, crown resources are limited, so competition between Councils and among nobles in general is inevitable, and players may need to choose, or be compelled by the crown, to use their personal assets to solve a problem for the good of the nation.
+During the **Action** phase, players must attend council meetings and plan economic and social actions before the timer runs out and the day's business draws to a close. All players on a council must sit attendance on the King as the royal priorities are set, policies voted on, and governmental resources (money, workers, leadership, etc) are allocated to manage any emerging crisis or serve a long-term goal of the nation. Votes are generally conducted early in the day, though a vote can be made to push the vote until the end of the action phase to allow the players to negotiate with one-another, scheme for resources, or strike a deal with those not on the council. Non-council players conduct their business too, except without the excitement of a daily vote.
 
-When the timer rings, the **Planning** phase ends and no more policies may be submitted, and the round continues to the **Action** phase.
+Once the timer runs out, or whenever the players finish planning their actions for the day, the **Action** round ends and the players take a brief recess during which time no skullduggery should be planned.
 
-Draw a card from the Event deck and reveal it. There are three types of Event cards: dispatches, crises, and resolutions.
-
-Dispatches immediately modify the state of the board. Read the text of the dispatch, resolve the effect text at the bottom, and then discard the report.
-
-Crises introduce a new challenge. Usually a disaster is a special counter that must be completed before a certain time, or else the nation suffers terrible consequences.
-
-Resolutions advance the plot line of the scenario, permanently altering the state of the game and adding new mechanics and effects for the players to contend with.
-
-When you reveal a new Event Card on the **Action Phase**, check the top of the Event Card and resolve effects as listed. If there are other Event cards in play, resolve those next in draw order. When all Event effects are resolved, allocate labor and leadership to all ongoing policies, tasks, and positions. Players may allocate additional personal resources to make up for shortfalls, respond to new crises, or assist an ongoing effort.
-
-When all **Action** phase allocations have been finished the **Upkeep** phase begins.
-
-Resolve all active tasks and ongoing effects from the **Action** phase now. Score production for the day and remove laborers from jobs, while adding their wages to the Labor Wage pool. Allocate workers to lodgings for the night, deduct lodging costs. Score worker Misery at every step as indicated, raising or lowering the risk of worker revolt.
-
-Nobles assigned to staff assignments retire for the day, moving the task closer to completion as indicated by the value of their stat line. Any completed tasks are scored and returned to their card pile, and all resolved crises are discarded. Make any adjustments to the Unrest and Loyalty trackers, as well as your personal power ranking, and when all housekeeping tasks are finished, that's a round. Advance the timetable and start the timer to begin a new Work phase.
-
-If a player is able to secure enough power to proclaim themselves the Supreme Leader at the end of the **Upkeep** phase, they win the game! But beware, if at any time you need to draw another Event card, but cannot, all players lose.
+Following the sixty seconds of relaxation, players return to the table and begin the next round. If a player is able to secure enough power to proclaim themselves the Supreme Leader at the beginning of the next turn, they win the game! But beware, if at any time you need to draw another Event card, but cannot, all players lose.
 
 Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
 So to recap:
 
-Each player chooses a character. These characters are influential leaders of a Industrial Age nation struggling under an erratic King. Play is conducted over a series of timed turns. Each turn will have a Planning phase, an Action Phase, and an Upkeep Phase. You win if you become the supreme leader, or if you complete the special conditions of your secret Destiny card.
+Each player chooses a character. These characters are influential leaders of a Industrial Age nation struggling under an erratic King. Play is conducted over a series of timed turns. Each turn will have an Event phase, an Action Phase, and a short recess not to be used for plotting. You win if you become the supreme leader, part of a supreme coalition, or if you complete the special conditions of your secret Destiny card.
 
 ## Gameplay Breakdown
 * [[Vertical Slices]]
@@ -217,3 +184,24 @@ The Merchant is also a representative, and is more broadly understandable as a k
 The Revolutionary is the leader of a labor movement with grand political aspirations. They start out as a tough but otherwise unremarkable member of the conscripted footmen and are obligated to do what the nobility and the labor bosses say until they can break the shackles of their servitude. This happens when the town phase begins and conscripts become laborers, allowing the Revolutionary to join the labor pool and spend their idle time converting followers to their causes. The Revolutionary gains strength as inequality grows and worker morale drops, allowing them to gain access to new powers to command the labor force and compel the other players to grant additional worker protections. These protections improve morale, which hurts the progress towards revolution, but do grant increasing legitimacy to the Revolutionary. Eventually they become an actual player at the table. Their path to victory is long and arduous, and their portfolio of civic disasters makes them an unwelcome face at the table, as they can only win if they help steer the status quo into complete oblivion and secure a popular uprising--which is normally a failure state for the rest of the players.
 
 [[Text Dump for Game Overview]]
+
+
+* Event Phase (set up the day, and resolve a new event before your actions effect)
+* * Check Gauges 
+* * Reveal Events
+* * Resolve Actions
+* * Resolve Economy
+* Court Phase (the court is called to report before they do their other tasks)
+* * King Makes Decrees
+* * Council Votes, On Time
+* * Scoring
+* * Negotiation, Court
+* Action Phase (this might actually be happening concurrently to the court phase)
+* * Negotiation, Other
+* * Plan Actions
+* * Place Agents
+* * Place Workers
+* * Council Votes, Delayed
+* 60 Second Recess (break at the end of each turn is when dirty deeds happen)
+* * Plot Skullduggery
+* * Negotiation, Backroom
