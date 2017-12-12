@@ -13,4 +13,6 @@ Wealth, Rank, and Security are, by comparison, all valuable and motivating in th
 Managing the various motivators of the Leader cards in order to sway their support is a core element of the game, and skillfully manipulating the politics and priorities of the Leaders is the mark of a Supreme Leader.
 
 ## Card Action Icons
-Action Icons signify what actions the Leader card performs or can perform during card interactions. It is also possible that these icons will be keywords.
+Action Icons signify what actions the Leader card performs or can perform during card interactions. Some of these are special rules, such as exceptions to normal card logic, and some of these are skill icons, which mean that leader has the ability to staff certain positions.
+
+It is also possible that these icons will be keywords.
