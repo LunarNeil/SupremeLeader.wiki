@@ -1,4 +1,9 @@
-Leader Cards use simple card logic to automate the actions and intentions of the second string of societal power players. Each card represents an individual leader with their own political identity, motivator scores, and a selection of special action icons.
+Leader Cards use simple card logic to automate the actions and intentions of the second string of societal power players. Here is the rough breakdown of mechanics on each card:
+
+### Card Name and Portrait
+* Color Coded Political Identity (linked to Agenda and Faction)
+* Motivator Scores (weighting of action preference)
+* Action Icons (special abilities and skill signifiers)
 
 ## Card Political Identity
 Leader Cards are color coded by political identity so as to indicate which Agenda the leader follows. Agenda represents the class identity and social priorities of the leader, as detailed on the associated Agenda card.
