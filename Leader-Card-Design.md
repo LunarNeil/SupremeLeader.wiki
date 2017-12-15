@@ -5,6 +5,8 @@ Leader Cards use simple card logic to automate the actions and intentions of the
 * Motivator Scores (weighting of action preference)
 * Action Icons (special abilities and skill signifiers)
 
+Let's look at each of these more in-depth.
+
 ## Card Political Identity
 Leader Cards are color coded by political identity so as to indicate which Agenda the leader follows. Agenda represents the class identity and social priorities of the leader, as detailed on the associated Agenda card.
 
