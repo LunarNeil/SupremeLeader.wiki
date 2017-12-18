@@ -39,6 +39,10 @@ So to recap:
 
 Each player chooses a character. These characters are influential leaders of a Industrial Age nation struggling under an erratic King. Play is conducted over a series of timed turns. Each turn will have an Event phase, an Action Phase, and a short recess not to be used for plotting. You win if you become the supreme leader, part of a supreme coalition, or if you complete the special conditions of your secret Destiny card.
 
+## Player Characters and Leader Cards
+* [[Basic Leader Card Layout]]
+* [[Player Characters]]
+
 ## Gameplay Breakdown
 * [[Leader Card Design]]
 
