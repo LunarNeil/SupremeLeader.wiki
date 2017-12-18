@@ -43,9 +43,6 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Basic Leader Card Layout]]
 * [[Player Characters]]
 
-## Gameplay Breakdown
-* [[Leader Card Design]]
-
 ## Mechanics To-Do Box
 * [[Vertical Slices]]
 * [[Winning the Game]]
