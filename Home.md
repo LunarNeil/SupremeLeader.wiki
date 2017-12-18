@@ -45,7 +45,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Build Map]]
 * [[Choose Characters]]
 * [[Collect Character Assets]]
-* [[Overview: Events]
+* [[Overview: Events]]
 * [[Event Decks]]
 * [[Calendar]]
 * [[Population]]
@@ -54,6 +54,18 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Markets]]
 * [[Loyalty]]
 * [[Agendas]]
+* [[Overview: Action]]
+* [[Government Councils]]
+* [[The King and the Chancellor]]
+* [[The Court]]
+* [[Policies]]
+* [[Funding]]
+* [[Workers]]
+* [[Assignments]]
+* [[Council Votes]]
+* [[?]]
+* [[Personal Actions]]
+
 
 ## Player Characters and Leader Cards
 * [[Basic Leader Card Layout]]
