@@ -53,7 +53,6 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Revolution Tracker]]
 * [[Loyalty Tracker]]
 * [[Financial Markets]]
-* [[Allocation]]
 ### _[[Overview: Council Phase]]_
 * [[Government Councils]]
 * [[The King and the Chancellor]]
@@ -63,12 +62,18 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Workers]]
 * [[Assignments]]
 * [[Council Votes]]
-### _[[Overview: Public Action Phase]]_
+### _[[Overview: Action Phase]]_
 * [[Placing Agents]]
 * [[Making Bids]]
 * [[Buying Assets]]
-### _[[Overview: Covert Action Phase]]_
+### _[[Overview: Intrigue Phase]]_
+* [[Influence Allocation]]
 * [[Buying Loyalty]]
+### _[[Overview: Finale]]_
+* [[Supremacy]]
+* [[Invasion]]
+* [[Revolution]]
+* [[Endgame Scoring]]
 
 ----------------------------
 ----------------------------
