@@ -76,6 +76,7 @@ Each player chooses a character. These characters are influential leaders of a I
 ## Player Characters and Leader Cards
 * [[Basic Leader Card Layout]]
 * [[Player Characters]]
+* [[Playable Character Dump List]]
 
 ## Mechanics To-Do Box
 * [[Vertical Slices]]
@@ -111,6 +112,9 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Bits: Resource - Steel]]
 * [[Bits: Resource - Cement]]
 * [[Bits: Resource - Goods]]
+* [[Bits: Resource - Wood]]
+* [[Bits: Resource - Textiles]]
+* [[Bits: Resource - Tea]]
 * [[Bits: Infrastructures - Cottage]]
 * [[Bits: Infrastructures - Shop]]
 * [[Bits: Infrastructures - Tenement]]
@@ -122,13 +126,9 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Map Tiles: Errata]]
 * [[Books: Rulebook]]
 * [[Books: Scenario Setup Sheet]]
---------------
-* [[Bits: Resource - Wood]]
-* [[Bits: Resource - Textiles]]
-* [[Bits: Resource - Tea]]
 
 ## Feature Checklist
-* Worker Morale
+* Worker Morale via worker class agendas and revolution trackers
 * Powerful central authority (King) has all the portfolios and vast powers.
 * Portfolios must be transferable.
 * Divide up the populace into Factional Interest groups.
@@ -188,5 +188,3 @@ Each player chooses a character. These characters are influential leaders of a I
 * Manufacture Consent
 * Marginalize the Population
 * Increase Military Spending
-
-* [[Playable Character Dump List]]
