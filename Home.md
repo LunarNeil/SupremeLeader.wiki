@@ -63,8 +63,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Workers]]
 * [[Assignments]]
 * [[Council Votes]]
-* [[?]]
-* [[Personal Actions]]
+* [[Public Actions]]
 
 
 ## Player Characters and Leader Cards
