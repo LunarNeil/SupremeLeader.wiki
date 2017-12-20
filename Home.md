@@ -54,6 +54,9 @@ Intrigue
 
 
 ## _SUPREME LEADER_ Play Instructions
+
+### _[[One Sample Turn of *SUPREME LEADER*]]_
+
 ### _[[Overview: Setup]]_
 * [[Game Scenarios]]
 * [[Build Map]]
