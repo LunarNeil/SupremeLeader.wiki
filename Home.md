@@ -66,6 +66,7 @@ Intrigue
 * [[Revolution Tracker]] - Red Cubes on the towns
 * [[Loyalty Tracker]] - ?
 * [[Population Changes]] - ?
+* [[Economy Changes]] - Stock adjustments
 * [[Financial Markets]] - Stock adjustments
 ### _[[Overview: Council Phase]]_
 * [[Government Councils]]
