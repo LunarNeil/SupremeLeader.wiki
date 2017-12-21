@@ -7,15 +7,6 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Ambition, Politics,
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional Eastern-Bloc inspired nation fast approaching a succession crisis. The only heir to the aging King is too young to rule and powerful members of the court seem poised to seize power, but this is a new age, and industrialization is empowering an emerging capitalist class to shift the balance of power, even as the embers of populist revolution smoulder amid the kindling of the oppressed poor. Who among you will have the foresight, skill, and luck to seize power and become Supreme Leader?
 
-### -_Game Objective_
-SUPREME LEADER is a Party Game for Strategy Gamers.
-
-The purpose is to simulate, in a breezy way, the difficulty of fostering good government in an environment that encourages self-interest and power consolidation. The goal of the game is to win, and you win by becoming Supreme Leader, or by having the most power after popular revolution or foreign invasion. The game tackles real world problems and addresses the cycle of concentration of wealth and power without explicitly creating heroes and villains, allowing players to test strategies for victory and work together to create a dictatorship worth living in.
-
-The game is played over a series of short rounds filled with negotiation. Scheming and plotting, which are important to victory, must be done in-between the important and often mandatory tasks to update the game board and solve crises. The society will spiral into ruin without player intervention, but player actions are no guarantee of stability, and the unfolding of events compounds an already hard to predict series of events that inevitably tips the nation towards chaos, much like a game of Pandemic. Life will go on after revolution or invasion, but the game stops when the players are out of power.
-
-The strategy and reward loop repeats over a Three Act structure that gives the game a sense of narrative progression. In the first Act an aging monarch faces a crisis of leadership. In the second Act a grand battle for political power plays out as a new government begins to form. In the third Act the most powerful leaders push for victory, and their desperate rivals do anything they can to stop them. The King does not need to die, and no player needs to succeed in the end, but the event mechanics should be designed to encourage a narrative structure that helps create memorable story moments.
-
 ## _SUPREME LEADER_ Play Breakdown
 First, determine with scenario you are playing, and use the start-up rules to determine your pick order. Each player in order chooses a character and collects their starting assets.
 
