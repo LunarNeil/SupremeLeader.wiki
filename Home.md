@@ -65,21 +65,23 @@ Intrigue
 ### _[[Overview: Event Phase]]_
 * [[Event Decks]]
 * [[Calendar Progression]] - On-map calendar
+* [[Financial Markets]] - Market adjustments 
 * [[Invasion Tracker]] - Tanks on the border
 * [[Revolution Tracker]] - Red Cubes on the towns
-* [[Loyalty Tracker]] - ?
-* [[Population Changes]] - ?
-* [[Economy Changes]] - Stock adjustments
-* [[Financial Markets]] - Stock adjustments
+* [[Action Resolution]] - Various and sundry board updates
 ### _[[Overview: Council Phase]]_
 * [[Government Councils]]
 * [[The King and the Chancellor]]
 * [[The Court]]
+* [[Council Votes]]
 * [[Policies]]
 * [[Funding]]
 * [[Workers]]
 * [[Assignments]]
-* [[Council Votes]]
+* [[Building Coalitions]]
+* [[Loyalty]]
+* [[Influence]]
+* [[Agendas]]
 ### _[[Overview: Action Phase]]_
 * [[Placing Agents]]
 * [[Making Bids]]
