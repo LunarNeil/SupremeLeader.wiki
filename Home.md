@@ -61,8 +61,9 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Agendas]]
 ### _[[Overview: Action Phase]]_
 * [[Placing Agents]]
-* [[Making Bids]]
 * [[Buying Assets]]
+* [[Shares]]
+* [[Loans]]
 ### _[[Overview: Intrigue Phase]]_
 * [[Influence Allocation]]
 * [[Buying Loyalty]]
