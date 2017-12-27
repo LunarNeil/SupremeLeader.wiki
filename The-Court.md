@@ -1,35 +1,37 @@
-The Royal Court is a collection of nobles and notables chosen by the King to assist him, formally or informally, in governmental matters social and political. The Court will often be expanded to include foreign diplomats, scientific or artistic luminaries seeking patronage, entertainers, and young socialites seeking a good marriage.
+The Royal Court is a governmental body of nobles and notables chosen by the King, through his lord Chamberlain, to assist formally or informally in government. In addition to ministers of office, the Court will include most of the high ranking nobility, all foreign diplomats of good standing, scientific or artistic luminaries seeking patronage, entertainers, and the expansive families and social circles of ranking courtiers.
 
-The Court also refers to the place where the King conducts his business. One must remain "at the Court" to be "in the Court" and get the benefits thereof. The King can move the Court whenever he chooses, and will in fact routinely shift the location of the Court depending on the season.
+The Court also refers to the place where the King conducts his business. One must remain "at the Court" to be "in the Court" and get the benefits thereof. The King can move the Court whenever he chooses, and will routinely shift the location of the Court depending on the season.
+
+Despite first appearances, access to the Court is actually very restrictive. Unless one is born to the high nobility, or is a favored person of interest by the King or his inner circle, the only entrance to the Court is through the Chamberlain, whose duties include staffing vacant court positions. Should a courtier make themselves unwanted by the monarch, it is the Chamberlain who has the authority to deny them access to the Court as well.
+
+### Court Appointments
+
+Lord Steward (head of the household, royal adviser, etiquette, communications director)
+Lord Treasurer (taxation and revenue, maintenance of the bank)
+Lord Chamberlain (head of human resources, chief of staff, royal adviser, controls access to sovereign)
+- Diplomacy
+- Defense
+Lord Chancellor (head of the courts, deliverer of justice, enforcer of the laws and rules)
+- National Parliament
+- - Economics
+- - Population
+- - Trade
+- Court of Law
+Head of Church
+Head of the Royal Treasury
+Head of the National Bank
+Head of the Armed Forces
+Head of Civil Service
+Head of Intelligence
+Royal Bodyguard
+Foreign Ambassadors
+
 
 ### The Inner Circle
 
-Within the Royal Court is a smaller select group referred to as "The Inner Circle" made up of the King's favorite advisors. This unofficial advisory panel has great influence and gains privileges by merit of their close attachment to the King.
+Within the Royal Court is a smaller select group referred to as "The Inner Circle" made up of the King's favored advisers. This unofficial advisory panel has great influence over the decisions of the King, and if they can manage to avoid upsetting him, will gain continued favor and privileges. It's not always good advice that keeps one in the inner circle though, sometimes it's just good flattery.
 
-The Inner Circle may be an unofficial, informal advisory board in the world of the game, but the game treats this as an earned position marked by a token. Players who control one of these tokens gain the special privileges of inner circle membership in addition to any other positions, titles, or authorities they have.
+When the King is automated the members of the Inner Circle are marked by a token. Players who control one of these tokens gain the special privileges of inner circle membership in addition to any other positions, titles, or authorities they have.
 
-### Leader Cards
+### Beyond the Court
 
-Leader Cards use simple card logic to automate the actions and intentions of the second string of societal power players. Here is the rough breakdown of mechanics on each card:
-
-### Card Name and Portrait
-* Color Coded Political Identity (linked to Agenda and Faction)
-* Motivator Scores (weighting of action preference)
-* Action Icons (special abilities and skill signifiers)
-
-## Card Political Identity
-Leader Cards are color coded by political identity so as to indicate which Agenda the leader follows. Agenda represents the class identity and social priorities of the leader, as detailed on the associated Agenda card.
-
-## Card Logic Motivators
-Leaders use simple card logic to determine action preference according to four different motivations: Wealth, Rank, Security, and Ideology. Motivators are not exclusive, so Leaders will determine preference based on the total value of each potential choice, including all outside incentives the players introduce.
-
-Ideology Score measures the value the leader places on satisfying Agenda goals, so a Leader with a high Ideology score could be motivated by policy against of self enrichment. In this manner the interplay between Agenda and Ideology creates the basic framework for each Leader to evaluate their choices.
-
-Wealth, Rank, and Security are, by comparison, all valuable and motivating in themselves. Wealth represents money and Rank represents social status, with Security representing the value placed on protecting what you have. Card logic treats threats to rank or wealth the same way it treats threats to person or political agenda, as an attack, so a high Security score can turn a Leader into a bit of a paranoid. Security is the motivator most often given a special rule by Agenda, creating political factions that respond to certain threats more than others, or who treat other factions as mortal enemies.
-
-Managing the various motivators of the Leader cards in order to sway their support is a core element of the game, and skillfully manipulating the politics and priorities of the Leaders is the mark of a Supreme Leader.
-
-## Card Action Icons
-Action Icons signify what actions the Leader card performs or can perform during card interactions. Some of these are special rules, such as exceptions to normal card logic, and some of these are skill icons, which mean that leader has the ability to staff certain positions.
-
-It is also possible that these icons will be keywords.
