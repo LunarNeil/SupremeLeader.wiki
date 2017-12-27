@@ -50,6 +50,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Government Councils]]
 * [[The King and the Chancellor]]
 * [[The Court]]
+* [[Non-Player Characters]]
 * [[Council Votes]]
 * [[Policies]]
 * [[Funding]]
