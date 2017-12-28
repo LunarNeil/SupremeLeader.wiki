@@ -5,38 +5,38 @@ The Court also refers to the place where the King conducts his business. One mus
 Despite first appearances, access to the Court is actually very restrictive. Unless one is born to the high nobility, or is a favored person of interest by the King or his inner circle, the only entrance to the Court is through the Chamberlain, whose duties include staffing vacant court positions. Should a courtier make themselves unwanted by the monarch, it is the Chamberlain who has the authority to deny them access to the Court as well.
 
 ### Court Appointments
-* Lord Steward (head of the household, royal adviser, etiquette, communications director)
+* Lord Steward (head of the household, royal adviser, etiquette, communications director, spymaster?)
 * Lord Treasurer (taxation and revenue, maintenance of the bank)
 * Lord Chamberlain (head of human resources, chief of staff, royal adviser, controls access to sovereign)
 * * Diplomacy
 * * Defense
-* Lord Chancellor (head of the courts, deliverer of justice, enforcer of the laws and rules)
-* *  National Parliament
-* * * Economics
-* * * Population
-* * * Trade
-* * Head of the Court of Law
-* * * Executive of the Court
-* * * Clerk of the Court
-* Head of Church
-* * Executive of the Church
-* * Clerk of the Church
-* Head of the Royal Treasury
-* Head of the National Bank
-* * Executive of the Bank
-* * Clerk of the Bank
-* Head of the Armed Forces
-* * Executive of the Armed Forces
-* * Clerk of the Armed Forces
-* Head of Civil Service
-* * Executive of the Civil Service
-* * Clerk of the Civil Service
-* Head of Intelligence
-* * Executive of Intelligence
-* * Clerk of Intelligence
+* Lord Chancellor (head of the courts, deliverer of justice, internal affairs, enforcer of the laws and rules)
 * Royal Bodyguard
 * * Executive of the Bank
 * * Clerk of the Bank
+
+### Parliamentary Appointments
+*  National Parliament
+* * Economics
+* * Population
+* * Trade
+* Head of the Court of Law
+* * Executive of the Court
+* * Clerk of the Court
+* Head of the Armed Forces
+* * Executive of the Armed Forces
+* * Clerk of the Armed Forces
+* Head of the National Bank
+* * Executive of the Bank
+* * Clerk of the Bank
+
+### Separate Power Structures
+* Head of Church
+* * Executive of the Church
+* * Clerk of the Church
+* Head of Civil Service
+* * Executive of the Civil Service
+* * Clerk of the Civil Service
 * Foreign Ambassadors
 * * Executive of the Bank
 * * Clerk of the Bank
