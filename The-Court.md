@@ -15,15 +15,31 @@ Despite first appearances, access to the Court is actually very restrictive. Unl
 * * * Economics
 * * * Population
 * * * Trade
-* * Court of Law
+* * Head of the Court of Law
+* * * Executive of the Court
+* * * Clerk of the Court
 * Head of Church
+* * Executive of the Church
+* * Clerk of the Church
 * Head of the Royal Treasury
 * Head of the National Bank
+* * Executive of the Bank
+* * Clerk of the Bank
 * Head of the Armed Forces
+* * Executive of the Armed Forces
+* * Clerk of the Armed Forces
 * Head of Civil Service
+* * Executive of the Civil Service
+* * Clerk of the Civil Service
 * Head of Intelligence
+* * Executive of Intelligence
+* * Clerk of Intelligence
 * Royal Bodyguard
+* * Executive of the Bank
+* * Clerk of the Bank
 * Foreign Ambassadors
+* * Executive of the Bank
+* * Clerk of the Bank
 
 ### The Inner Circle
 Within the Royal Court is a smaller select group referred to as "The Inner Circle" made up of the King's favored advisers. This unofficial advisory panel has great influence over the decisions of the King, and if they can manage to avoid upsetting him, will gain continued favor and privileges. It's not always good advice that keeps one in the inner circle though, sometimes it's just good flattery.
