@@ -4,7 +4,30 @@ The Court also refers to the place where the King conducts his business. One mus
 
 Despite first appearances, access to the Court is actually very restrictive. Unless one is born to the high nobility, or is a favored person of interest by the King or his inner circle, the only entrance to the Court is through the Chamberlain, whose duties include staffing vacant court positions. Should a courtier make themselves unwanted by the monarch, it is the Chamberlain who has the authority to deny them access to the Court as well.
 
-### Court Appointments
+### Map of the Court
+* Royal Family - At the top of the pyramid is the royal family itself. Only the King wields any real power, though all of them posses substantial influence and some may even have important titles and appointments. They give the orders.
+
+* High Nobility - Below the Royal family are those nobles whose blood and property rank them high enough to be influential even without title or appointment. These are rulers in their own rights, and a King who ignores their power risks civil war. They push for the protection of the aristocracy in general, and sometimes bring the concerns of the lesser nobles to the King's attention, and generally make sure the King doesn't gain absolute power and render them irrelevant.
+
+* Lord High Castellan - The construction, maintenance, and governance of castles and fortified cities falls to the Lord High Castellan, allowing him to exert considerable sovereign authority over the regional power bases of the high nobility. This can be easily expanded to include concepts such as "homeland security" and command of a standing national defense force, making them an exciting and exotic variation on secretary of state.
+
+* Lord Chamberlain - Controlling access to the King's chambers, and the Court in general, is the Lord Chamberlain. Literally possesses the key to the city, and every door in it. Decides who stays in what room and who sits where, which can control how easy or hard it is to meet who you want. They also have command over the castle's army of servants, which is more potent an advantage than you may imagine.
+
+* Marshal - Organizes and trains the Garrisons and Levies, and has sweeping powers over the organization of the armed forces. Marshals have the Crown's power to oversee the training and appointment of Generals, Commanders, and Captains. National strategic policy is set by the Marshal. Their office also pays the Soldiers and Commanders.
+
+* Lord Chancellor - In charge of the Chancery and the vast paperwork empire of the Court is the Lord Chancellor. The office of the Chancellor creates and enforces court protocol, and their books keeps track of and schedules audiences with the King. It is through the Chancery that laws and proclamations are written, and in this capacity they manage the appointment of Judges and Magistrates.
+
+* Master of Horse - The Master of the Horse is partially honorary, as the nation no longer relies upon the breeding of horses for war, but still has an important role in training and managing the King's messengers, who sometimes still ride horses. The Master of Horse also organizes Royal travel, official and recreational. This makes them a good position for a trusted and loyal friend.
+
+* Lord Steward - Management of the realm falls to the Lord Steward, whose focus on royal lands has extended to the economic stability of the nation as a whole. They also have specific authority in administrating the Royal manors and the actions of all dependent serfs, peasants, tradesmen, and merchants. As a result, royal philanthropic social programs fall under their purview.
+
+* Treasurer - Everything in the nation needs money, and the Treasurer runs the treasury so as to make sure the money keeps coming in. Their main duties are to manage what funds are available for what purposes, and to oversee the collection of taxes. They lack the rank to exercise independent control over the funding of the nation, and for good reason, but they are vital advisers who can suggest how to obtain more funds when money is lacking. They also manage other exchanges, as a dealmaker and a banker might, when authorized to do so.
+
+* Secretary/Seneschal - The private Secretary of the King is a close adviser who decides what is vital enough for the King's attention, and can be empowered to act as his representative when the King is away. This is done as a matter of personal convenience for the King, not explicit power of the position. Close access to the King means that his Secretary has immense power over policy.
+
+The place right above the Lower Echelon would be Courtiers - These are the people who have no official power, but by way of either wealth or being related to someone with wealth or a title are allowed in court. Sometimes, especially talented people and their families were invited to live at court(famous painters, musicians, and other artists were the norm, but also master craftsmen, fencing instructors, etc.). Other times, courtiers were foreigners who would visit and their various hangers-on. Diplomats were common and would require their own servants and assistants to facilitate secure lines of communication back home. Courtiers exercised varying degrees of soft power.
+
+
 * Lord Steward (head of the household, royal adviser, etiquette, communications director, spymaster?)
 * Lord Treasurer (taxation and revenue, maintenance of the bank)
 * Lord Chamberlain (head of human resources, chief of staff, royal adviser, controls access to sovereign)
