@@ -39,6 +39,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Build Map]]
 * [[Choose Characters]]
 * [[Collect Character Assets]]
+* [[Non-Player Characters]]
 ### _[[Overview: Event Phase]]_
 * [[Event Decks]]
 * [[Calendar Progression]] - On-map calendar
@@ -46,12 +47,10 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Invasion Tracker]] - Tanks on the border
 * [[Revolution Tracker]] - Red Cubes on the towns
 * [[Action Resolution]] - Various and sundry board updates
-### _[[Overview: Council Phase]]_
+### _[[Overview: Court Phase]]_
 * [[Royal Councils]]
 * [[The King and the Chancellor]]
 * [[The Court]]
-* [[Non-Player Characters]]
-* [[Council Votes]]
 * [[Policies]]
 * [[Funding]]
 * [[Workers]]
@@ -60,7 +59,7 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Loyalty]]
 * [[Influence]]
 * [[Agendas]]
-### _[[Overview: Action Phase]]_
+### _[[Overview: Nation Phase]]_
 * [[The Parliament]]
 * [[The Military Command]]
 * [[The Boardrooms]]
