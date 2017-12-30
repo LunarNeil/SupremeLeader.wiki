@@ -50,7 +50,6 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Royal Councils]]
 * [[The King and the Chancellor]]
 * [[The Court]]
-* [[The Parliament]]
 * [[Non-Player Characters]]
 * [[Council Votes]]
 * [[Policies]]
@@ -62,11 +61,18 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Influence]]
 * [[Agendas]]
 ### _[[Overview: Action Phase]]_
+* [[The Parliament]]
+* [[The Military Command]]
+* [[The Boardrooms]]
 * [[Placing Agents]]
 * [[Buying Assets]]
 * [[Shares]]
 * [[Loans]]
+* [[Rallies and Protests]]
+* [[Police Actions]]
+* [[Military Movements]]
 ### _[[Overview: Intrigue Phase]]_
+* [[The Party]]
 * [[Influence Allocation]]
 * [[Buying Loyalty]]
 ### _[[Overview: Finale]]_
