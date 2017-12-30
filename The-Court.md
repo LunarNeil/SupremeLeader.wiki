@@ -1,10 +1,13 @@
-The Royal Court is a governmental body of nobles and notables chosen by the King, through his lord Chamberlain, to assist formally or informally in government. In addition to ministers of office, the Court will include most of the high ranking nobility, all foreign diplomats of good standing, scientific or artistic luminaries seeking patronage, entertainers, and the expansive families and social circles of ranking courtiers.
+The Royal Court is a governmental body made up of nobles and notables chosen by the King, through his Lord Chamberlain, to reside and work in close proximity to his Royal person. In addition to those actually appointed to a titled position, the Court includes most of the high ranking nobility, all foreign diplomats of good standing, scientific or artistic luminaries seeking patronage, entertainers, and the swollen ranks of the acceptable low nobility. Life inside the Court is a constant battle for favor, power, influence, and personal gain. But those who never tire of the fight, and never waver in their appearance of loyalty to the seats of power, can find themselves richly rewarded with positions, titles, and under the table favors.
 
-The Court also refers to the place where the King conducts his business. One must remain "at the Court" to be "in the Court" and get the benefits thereof. The King can move the Court whenever he chooses, and will routinely shift the location of the Court depending on the season.
+### The Inner Circle
+Within the Royal Court is a smaller select group referred to as "The Inner Circle" made up of the King's favored advisers. This unofficial advisory panel has great influence over the decisions of the King, and if they can manage to avoid upsetting him, will gain continued favor and privileges. It's not always good advice that keeps one in the inner circle though, sometimes it's just good flattery.
 
-Despite first appearances, access to the Court is actually very restrictive. Unless one is born to the high nobility, or is a favored person of interest by the King or his inner circle, the only entrance to the Court is through the Chamberlain, whose duties include staffing vacant court positions. Should a courtier make themselves unwanted by the monarch, it is the Chamberlain who has the authority to deny them access to the Court as well.
+When the King is automated the members of the Inner Circle are marked by a token. Players who control one of these tokens gain the special privileges of inner circle membership in addition to any other positions, titles, or authorities they have.
 
 ### Map of the Court
+The Court is a complex web of alliances, authorities, privileges, and responsibilities. The path to power within the Court lies with the favor of those above you, especially the King, and the obedience of those you depend upon to do your own duties to the satisfaction of management. This structure is not made simpler by the overlapping responsibilities of each appointment and the fluid nature of Royal favor. The following is a rough hierarchical map of the power structure of the Court, including all the notable positions and ignoring the various clerks and menials that each major appointment requires to fully staff the government.
+
 * Royal Family - At the top of the pyramid is the royal family itself. Only the King wields any real power, though all of them posses substantial influence and some may even have important titles and appointments. They give the orders.
 
 * High Nobility - Below the Royal family are those nobles whose blood and property rank them high enough to be influential even without title or appointment. These are rulers in their own rights, and a King who ignores their power risks civil war. They push for the protection of the aristocracy in general, and sometimes bring the concerns of the lesser nobles to the King's attention, and generally make sure the King doesn't gain absolute power and render them irrelevant.
@@ -35,63 +38,13 @@ Despite first appearances, access to the Court is actually very restrictive. Unl
 
 * Keeper of Arms and Sigils - This is a menial appointment within the Chancery, but notable for it's influence. They record and keep information pertaining to Heraldry and official genealogy, and are the lowest ranking official involved in making determinations of legitimacy--either noble or Royal in nature. They also record the images of devices (coat of arms components) for proper identification and make sure no one uses symbols reserved for the Royal house. Newly created Nobles must register their devices here.
 
-High Servants - A curious Place to be, A high servant is similar to a courtier in that he wields mostly soft power. Unlike a Courtier, they had an official function that placed them in close proximity to those in power. Examples are Cupbearers, Ladies in Waiting, Confessors, Personal Pages and the like. They can expect great treatment from Courtiers who desire access to persons of importance and to be completely ignored by anyone with real power. Despite being servants in the technical sense, many of these positions are usually filled by lower nobles or their relatives.
+* High Servants - These are menial positions which could be handed to commoners, but are often given to lower nobility or their relations because these High Servants are, by their very nature, in the proximity of powerful individuals. That access is precisely what a courtier desires, so a High Servant may be of low rank, but still treated with deference by courtiers and low nobles because High Servants act as an extension of those they serve.
 
-The place right above the Lower Echelon would be Courtiers - These are the people who have no official power, but by way of either wealth or being related to someone with wealth or a title are allowed in court. Sometimes, especially talented people and their families were invited to live at court(famous painters, musicians, and other artists were the norm, but also master craftsmen, fencing instructors, etc.). Other times, courtiers were foreigners who would visit and their various hangers-on. Diplomats were common and would require their own servants and assistants to facilitate secure lines of communication back home. Courtiers exercised varying degrees of soft power.
+* Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
 
-------------------
+### Beyond the Court
+Despite first appearances, access to the Court is actually heavily restricted. The structure of the Court allows the King to control access to power, and it forces the powerful to be dependent upon the favor of the powerful, who themselves are dependent upon the favor of the King. Unless one is born to the nobility, or is a favored person of national interest, the only entrance to the Court at all is as a Court Servant chosen by the Lord Chamberlain. Even these postings are often given to the lower nobility. Anyone already in the court who displeases the leadership can find themselves on the outside of the Court, barred from the most vital hub of personal advancement in the nation. It is not a death sentence, or exile, but it can be an extremely heavy blow.
 
-As a matter of further contribution:
+Given the value for staying in the Court, and the crippling blow it is to be forced out, it is inevitable players will contrive situations to see their rivals pushed out into the cold. Or that they will choose a character who is of low birth but high capability, and find themselves unfairly barred entry to Court by fearful opponents seeking to maximize personal gain within their own small circle of incompetants. They will naturally feel that this is unfair. They are correct. But the structure of the Court does not reward fairness, or require it. What it rewards is power and obedience to power.
 
-Chaplain - Oversees construction and consecration of religious buildings. Administers land held by the church. Appoints Patriarchs to the Synod. Oversees and carries out religious services within court. This position assumes that the state has control over religion(possible in your setting).
-
-Royal Jester - A master of High and Low Comedy. They provide entertainment to the court during many events, sometimes alone, sometimes in the form of short plays. They were legally allowed to criticize anyone openly(though most didn't test this too far). On top of being entertaining, their use was in keeping people appraised of the prevailing political and social situations. It could also be used as a tool to push propaganda within the court by smearing individuals or policy.
-
-
-* Lord Steward (head of the household, royal adviser, etiquette, communications director, spymaster?)
-* Lord Treasurer (taxation and revenue, maintenance of the bank)
-* Lord Chamberlain (head of human resources, chief of staff, royal adviser, controls access to sovereign)
-* * Diplomacy
-* * Defense
-* Lord Chancellor (head of the courts, deliverer of justice, internal affairs, enforcer of the laws and rules)
-* Royal Bodyguard
-* * Executive of the Bank
-* * Clerk of the Bank
-
-### Parliamentary Appointments
-*  National Parliament
-* * Economics
-* * Population
-* * Trade
-* Head of the Court of Law
-* * Executive of the Court
-* * Clerk of the Court
-* Head of the Armed Forces
-* * Executive of the Armed Forces
-* * Clerk of the Armed Forces
-* Head of the National Bank
-* * Executive of the Bank
-* * Clerk of the Bank
-
-### Separate Power Structures
-* Head of Church
-* * Executive of the Church
-* * Clerk of the Church
-* Head of Civil Service
-* * Executive of the Civil Service
-* * Clerk of the Civil Service
-* Foreign Ambassadors
-* * Executive of the Bank
-* * Clerk of the Bank
-
-### The Inner Circle
-Within the Royal Court is a smaller select group referred to as "The Inner Circle" made up of the King's favored advisers. This unofficial advisory panel has great influence over the decisions of the King, and if they can manage to avoid upsetting him, will gain continued favor and privileges. It's not always good advice that keeps one in the inner circle though, sometimes it's just good flattery.
-
-When the King is automated the members of the Inner Circle are marked by a token. Players who control one of these tokens gain the special privileges of inner circle membership in addition to any other positions, titles, or authorities they have.
-
-### Outside the Court
-The structure of the Court allows the King to control access to power, and it forces the powerful to be dependent upon the favor of the King. It is inevitable that a player will be teamed up against by their rivals, slandered dishonestly, thrown from the Court, and see their fortunes diminish as the sovereign's favor turns from them. Or that they will choose a character who is unable to enter Court due to low status, and feel the cold shoulder of indifference from those above them in rank. They will naturally feel that this is unfair. They are correct. But the structure of the Court, that it rewards self-serving loyalty more than ability or honesty, is the whole point of having a Court.
-
-Players who have been ejected from Court, undermined in rank within the Court, or barred entry to the Court, can all still advance their interests using the other hierarchical power structures of the nation. Government extends beyond the court into the civil service and the military, and business and politics offer advancement and wealth to those who can exploit the desires of the people. When one has power, rivals can be undercut, and the Court shuffled. Afterall, the ranking members of the Court are likely interchangeable; they are not there because of ability, and once they are undercut, their loyalty is not worth much. 
-
-Players not willing to continue undercutting each other, and perpetuating the structure of power that keeps the King on top, should remember the governmental powers enjoyed by the courtiers need not always be held within the Court. Players can divest these powers to the Parliament, or give them to the people, or put them in trust of the Military. All it takes is a little revolution.
+That said, there are many places where power can be accumulated. Business has no authority, but it generates a great deal of money, and money buys influence. Political systems, though almost absent at the beginning of the game, could be easily expanded with the support of the low nobility and the wealthy of no rank at all, and would yield an opportunity for popular leaders to gain power. Even the noble-controlled government extends beyond the Royal Court into parliament and the military. All of these are places where power can be concentrated and used to gain entrance to the Court, or shift the balance of power substantially enough that the Court is no longer the exclusive marketplace of power.
