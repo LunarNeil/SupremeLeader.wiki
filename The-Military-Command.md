@@ -1,0 +1,10 @@
+The Armed Forces of the Nation are organized into military districts, and headed by appointed Generals and operating under the authority of the Crown, often with a relative of the King in command of armies. Each military district is has a command and training center at one of the military fortifications, and a General in each of these castles to command their respective armies. This is not a well organized military, but that does explain why it has not been terribly effective.
+
+### Military Command Map
+The following is a map of the military command structure.
+
+* High Nobility - If not the King then a Duke or a ranking, trusted member of the high nobility will lead the army. The goal of this appointment is to keep control of the military, and prevent it from mutiny, not to lead it effectively.
+* Lord High Castellan - Specifically in matters of homeland defense the Lord High Castellan has broad discretionary powers. They also supervise the construction and maintenance of fortifications, which includes training facilities and military installations. This places the Lord High Castellan in the fore of military command, though not in battlefield command.
+* Marshal - The Crown appoints the Marshal to organize and train levies, as well as to oversee the appointment and training of all other senior military officials. The Marshal is not capable of being moved to the field as a battlefield command leader, but their specific role is to oversee warfighting strategy and national defense policy.
+* Generals - The Generals oversee all aspects of military readiness for their district, and can be expected to count more than three regiments under their command. Generals are important for the management and organization of the armed forces, but below the level to set national policy.
+* Colonels - The rank of Colonel is the seniormost field officer rank, making them the highest ranking combat officer in the military. Under their direct command is one entire Regiment, represented by a military meeple, the smallest meaningful unit of military organization used in the game.
