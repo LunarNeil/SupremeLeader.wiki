@@ -47,9 +47,10 @@ Each player chooses a character. These characters are influential leaders of a I
 * [[Revolution Tracker]] - Red Cubes on the towns
 * [[Action Resolution]] - Various and sundry board updates
 ### _[[Overview: Council Phase]]_
-* [[Government Councils]]
+* [[Royal Councils]]
 * [[The King and the Chancellor]]
 * [[The Court]]
+* [[The Parliament]]
 * [[Non-Player Characters]]
 * [[Council Votes]]
 * [[Policies]]
