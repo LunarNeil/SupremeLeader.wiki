@@ -7,11 +7,9 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional industrial-age Eastern-European nation fast approaching a succession crisis. The aging King's only heir is too young to rule and powerful members of the court seem poised to seize control, but an emerging capitalist class threatens to shift the balance of power even as the embers of populist revolution smolder in the kindling of an oppressed peasantry. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
----
-
+### _[[Overview: Setup]]_
 The game uses a board to represent The Nation and track the state of play. Other leaders are represented as cards, and managing their loyalty support is essential to any plot to propel you to supremacy. Each turn will begin with a short upkeep phase where the current board disposition is tallied and new rewards, events, and obstacles are generated. Winning the game requires players to navigate the hierarchies of power, negotiate for favors and influence, and shift the board in your favor.
 
-### _[[Overview: Setup]]_
 * [[Game Scenarios]]
 * [[Build Map]]
 * [[Choose Characters]]
