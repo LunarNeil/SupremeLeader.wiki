@@ -7,9 +7,16 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional industrial-age Eastern-European nation fast approaching a succession crisis. The aging King's only heir is too young to rule and powerful members of the court seem poised to seize control, but an emerging capitalist class threatens to shift the balance of power even as the embers of populist revolution smolder in the kindling of an oppressed peasantry. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
-### _[[Overview: Setup]]_
+## _SUPREME LEADER_ Overview
 The game uses a board to represent The Nation and track the state of play. Other leaders are represented as cards, and managing their loyalty support is essential to any plot to propel you to supremacy. Each turn will begin with a short upkeep phase where the current board disposition is tallied and new rewards, events, and obstacles are generated. Winning the game requires players to navigate the hierarchies of power, negotiate for favors and influence, and shift the board in your favor.
 
+The purpose is to simulate, in a breezy way, the difficulty of fostering good government in an environment that encourages self-interest and power consolidation. The goal of the game is to win, and you win by becoming Supreme Leader, or by having the most power after popular revolution or foreign invasion. The game tackles real world problems and addresses the cycle of concentration of wealth and power without explicitly creating heroes and villains, allowing players to test strategies for victory and work together to create a dictatorship worth living in.
+
+The game is played over a series of short rounds filled with negotiation. Scheming and plotting, which are important to victory, must be done in-between the important and often mandatory tasks to update the game board and solve crises. The society will spiral into ruin without player intervention, but player actions are no guarantee of stability, and the unfolding of events compounds an already hard to predict series of events that inevitably tips the nation towards chaos, much like a game of Pandemic. Life will go on after revolution or invasion, but the game stops when the players are out of power.
+
+The strategy and reward loop repeats over a Three Act structure that gives the game a sense of narrative progression. In the first Act an aging monarch faces a crisis of leadership. In the second Act a grand battle for political power plays out as a new government begins to form. In the third Act the most powerful leaders push for victory, and their desperate rivals do anything they can to stop them. The King does not need to die, and no player needs to succeed in the end, but the event mechanics should be designed to encourage a narrative structure that helps create memorable story moments.
+
+### _[[Overview: Setup]]_
 * [[Game Scenarios]]
 * [[Build Map]]
 * [[Choose Characters]]
