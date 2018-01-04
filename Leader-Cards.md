@@ -1,23 +1,26 @@
-Leader Cards represent the many characters you interact with in the game. Each depicts a single individual, though many of the cards will be roughly interchangeable background characters. These cards display simple automation keys that define the parameters of their responses when acted on by a player or an event. Here is the rough breakdown of mechanics on each card:
+Leader Cards represent the many characters you interact with in the game. Each depicts a single individual, though many of the cards will be roughly interchangeable background characters. These cards display simple automation keys that define the parameters of their responses when acted on by a player or an event. Here is the rough breakdown of information on each card:
 
-### Card Name and Portrait
-* Color Coded Political Identity (linked to Agenda and Faction)
-* Motivator Scores (weighting of action preference)
-* Action Icons (special abilities and skill signifiers)
+* Leader Name and Portrait
+* Colored Frame
+* Hereditary Title
+* Ability Icons
+* Motivation Scores
 
-## Card Political Identity
-Leader Cards are color coded by political identity so as to indicate which Agenda the leader follows. Agenda represents the class identity and social priorities of the leader, as detailed on the associated Agenda card.
+### Leader Name and Portrait
+Portraits and names give the leader a unique identity and some personality. This is descriptive fluff that has no mechanical importance, but it helps the players keep the leaders sorted more easily.
 
-## Card Logic Motivators
-Leaders use simple card logic to determine action preference according to four different motivations: Wealth, Rank, Security, and Ideology. Motivators are not exclusive, so Leaders will determine preference based on the total value of each potential choice, including all outside incentives the players introduce.
+### Colored Frame
+Around the portrait of each leader is a colored frame that also takes up much of the card backdrop. These are color coded to correspond to one of the political ideologies and are used to identify which of the several Agendas is relevant to the leader. These modify the ways that the leader scores their motivations, which are talked more about below.
 
-Ideology Score measures the value the leader places on satisfying Agenda goals, so a Leader with a high Ideology score could be motivated by policy against of self enrichment. In this manner the interplay between Agenda and Ideology creates the basic framework for each Leader to evaluate their choices.
+### Hereditary Title
+This is a placeholder for other kinds of "card typology" or game setup instructions, if such things need to exist, but hereditary titles would be a good example of that. These titles would define which leaders automatically start the game in possession of major estates or special postings, and the process of setting up the holdings of each of these titled aristocrats would create the skeleton of a society right from the get-go. It could be that a good Hereditary Title system would obsolete much of the "setup sheet" and make the game easier to start, and all we would need to have is "Duke of Wellington" or "Earl of Wessex" printed at the bottom of some of the cards.
 
-Wealth, Rank, and Security are, by comparison, all valuable and motivating in themselves. Wealth represents money and Rank represents social status, with Security representing the value placed on protecting what you have. Card logic treats threats to rank or wealth the same way it treats threats to person or political agenda, as an attack, so a high Security score can turn a Leader into a bit of a paranoid. Security is the motivator most often given a special rule by Agenda, creating political factions that respond to certain threats more than others, or who treat other factions as mortal enemies.
+### Ability Icons
+Characters will usually posses some special skills that make them qualified for employment or appointment, or allow them to break a rule due to a specific character quirk. These are ability icons, and they are displayed right in the center bottom of the card where they can be quickly referenced. 
 
-Managing the various motivators of the Leader cards in order to sway their support is a core element of the game, and skillfully manipulating the politics and priorities of the Leaders is the mark of a Supreme Leader.
+### Motivation Scores
+Of all the card mechanics the most important to establishing the tone of the game are the four motivations that each leader must answer to. In this game the four motivators are Wealth, Rank, Security, and Ideology. Scores are given for each, and the higher the score the more weight those categories have when conducing negotiations or resolving decision trees for that leader.
 
-## Card Action Icons
-Action Icons signify what actions the Leader card performs or can perform during card interactions. Some of these are special rules, such as exceptions to normal card logic, and some of these are skill icons, which mean that leader has the ability to staff certain positions.
+For example, if a player wants to buy a yes vote from a leader who would otherwise vote no, the player is trying to use money to offset their natural ideology. So the player must offer enough money that the weight of the Wealth motivator on the one side exceeds the weight given to Ideology on the other.
 
-It is also possible that these icons will be keywords.
+Players will negotiate in this manner to buy loyalty, undermine the support of rivals, and forge workable compromises as they look for opportunities to advance themselves and blunt the advances of their ambitious opponents.
