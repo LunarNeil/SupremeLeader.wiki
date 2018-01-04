@@ -16,6 +16,14 @@ The game is played over a series of short rounds filled with negotiation. Schemi
 
 The strategy and reward loop repeats over a Three Act structure that gives the game a sense of narrative progression. In the first Act an aging monarch faces a crisis of leadership. In the second Act a grand battle for political power plays out as a new government begins to form. In the third Act the most powerful leaders push for victory, and their desperate rivals do anything they can to stop them. The King does not need to die, and no player needs to succeed in the end, but the event mechanics should be designed to encourage a narrative structure that helps create memorable story moments.
 
+### _[[Overview: Component Definitions]]_
+* [[Event Decks]]
+* [[Nation Map]]
+* [[Map Pieces]]
+* [[Leader Cards]]
+* [[Job Cards]]
+* [[Currencies]]
+
 ### _[[Overview: Setup]]_
 * [[Game Scenarios]]
 * [[Build Map]]
