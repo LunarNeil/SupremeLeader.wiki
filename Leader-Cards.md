@@ -37,6 +37,13 @@ Rank is a catchall for the social motivator, and a desire for respect, deference
 
 Appointments are the easiest way to increase your Rank bonus, as each position will have a small bonus, but the overall rule is that Rank is largely determined by your starting assets. It is possible to lose Rank through misdeeds and disgrace, but the heights you can achieve rarely exceed the expectations of your birth.
 
+#### - _Ideology_
+Ideology is the motivator that measures leader attachment to the Political Agenda which matches their colored card frame. This makes it a compound motivation, as it references not only how important political gain is to the leader, but also asks you to check to see what the leader things important political gains would be.
+
+This sounds complicated, but the only time when Ideology is relevant are policy votes and a few action cards, and on both of these the Agenda bonus values are clearly labeled. There is no Ideology currency to track either, it is purely a weighting variable for moments where politics or philosophy figure in.
+
+It is not even unusual for leaders to be devoid of political motivations, and instead be driven entirely by a desire for status and luxury. The most widely followed Agendas, those of the aristocracy, only outline objectives which reinforce polite society and the status quo. For most of the game, until the Nationalists and Revolutionaries are able influence those in government, the Ideology motivation is essentially just a tax on players who ask leaders to engage in ungentlemanly behavior.
+
 #### - _Security_
 Security is the most nebulous of the motivators, as it does not correspond to anything material or measurable, but to the capacity for the Leader to accept risk. The value of Security to the leader also determines how strongly they weight choices that address one of their political fears, as listed in their color-coded Agenda card. The unit of exchange for Security is Influence, which is a consumable commodity with general application across the entire game. 
 
