@@ -19,7 +19,7 @@ This is a placeholder for other kinds of "card typology" or game setup instructi
 Characters will usually posses some special skills that make them qualified for employment or appointment, or allow them to break a rule due to a specific character quirk. These are ability icons, and they are displayed right in the center bottom of the card where they can be quickly referenced.
 
 ### Motivation Scores
-Of all the card mechanics the most important to establishing the tone of the game are the four motivations that each leader must answer to. In this game the four motivators are Wealth, Rank, Security, and Ideology. Scores are given for each, and the higher the score the more weight those categories have when conducing negotiations or resolving decision trees for that leader.
+Of all the card mechanics the most important to establishing the tone of the game are the four motivations that each leader must answer to. In this game the four motivators are Wealth, Rank, Ideology, and Security. Scores are given for each, and the higher the score the more weight those categories have when conducing negotiations or resolving decision trees for that leader.
 
 For example, if a player wants to buy a yes vote from a leader who would otherwise vote no, the player is trying to use money to offset their natural ideology. So the player must offer enough money that the weight of the Wealth motivator on the one side exceeds the weight given to Ideology on the other.
 
@@ -28,6 +28,22 @@ Players will negotiate in this manner to buy loyalty, undermine the support of r
 The following section contains a quick breakdown of each of the motivators and how they interact with other systems in the game:
 
 #### - _Wealth_
-Wealth is the most obvious motivator and it can be satisfied by the transfer of currency or the benefits conferred by employment. The unit of exchange is fixed to the value of international gold coins, the same metric used to rank the wealth bonus of a luxury appointment or corporate shareholding, so there are ways other than cash which satisfy Wealth demands.
+Wealth is the most obvious motivator, and it can be satisfied through cash, luxury, or investment. The basic unit of exchange is international gold coins, inspired by _Krugerrand_ coins minted in South Africa. Appointments, investments, and employment will list a Wealth Score bonus as part of the benefit package.
 
-In fact, the poor performing economy makes it extremely difficult to buy gold coins with paper money, which drives up the cost of satisfying a Wealth score substantially. This helps to reinforce the dynamic of lobbying not for cash payments, but for valuable appointments and assets, such as corporate shares, which pay out over time and thus provide an incentive to continue delivering loyalty.
+Domestic currency does not actually effect Wealth motivator calculations, but this is fine, as domestic currency is mostly used not as a scoring mechanic but as a way to buy labor and build infrastructure. Only the extremely wealthy even need to concern themselves with converting cash into gold, so the establishment of a gold standard for Wealth eliminates a lot of accounting. It is simply impossible to become one of those Wealth holders through a menial labor paycheck, and that is not unrealistic.
+
+#### - _Rank_
+Rank is a catchall for the social motivator, and a desire for respect, deference and, fame all refers to your rank in the social hierarchy. The value of Rank is tracked by the number of Gold Stars it confers, but since Rank is not fungible there is no real unit of exchange. Instead, these rank tokens are distributed according to a social leaderboard that rewards achievements, such as being the richest or having the grandest estate.
+
+Appointments are the easiest way to increase your Rank bonus, as each position will have a small bonus, but the overall rule is that Rank is largely determined by your starting assets. It is possible to lose Rank through misdeeds and disgrace, but the heights you can achieve rarely exceed the expectations of your birth.
+
+#### - _Security_
+Security is the most nebulous of the motivators, as it does not correspond to anything material or measurable, but to the capacity for the Leader to accept risk. The value of Security to the leader also determines how strongly they weight choices that address one of their political fears, as listed in their color-coded Agenda card. The unit of exchange for Security is Influence, which is a consumable commodity with general application across the entire game. 
+
+Persistent bonuses to your Security score are scarce by design, but some positions that confer the right command of violence, such a leadership in the police or military, confer a positive Security modifier. The same is true for positions with tremendous Influence gain. Leaders can also add a bonus to their Security score by retaining security forces and employing craven loyalists, and through national policy choices.
+
+The most common application of a Security motivator is as a momentary hedge against risky behavior, such as when negotiating for the leader to engage in illegal or illicit behavior. The strength of the Security score adds to the cost of getting them to engage in these misdeeds. In this case a transfer of Influence can be seen as valuable secrets and assurances given to the leader.
+
+This same risk assessment is made by leaders when the risk is persistent, or inherent to the current situation, such as saber rattling diplomacy or peasant revolt. The difference here is that one cannot negotiate with a situation, so leaders will be compelled to address their Security in other ways, such as supporting different security policies or retaining personal bodyguards. Some state offices carry inherent risk, forcing leaders in those positions to takes these security measures automatically upon assuming office.
+
+The less common but more interesting application of Security is as a hot-button for specific political fears. These fears are limited in number and listed on the Agenda card of the leader's political ideology. Nationalists have a Security issue with foreigners that others, like the Capitalists who rely on international trade, do not share.
