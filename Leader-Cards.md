@@ -28,9 +28,9 @@ Players will negotiate in this manner to buy loyalty, undermine the support of r
 The following section contains a quick breakdown of each of the motivators and how they interact with other systems in the game:
 
 #### - _Wealth_
-Wealth is the most obvious motivator, and it can be satisfied through cash, luxury, or investment. The basic unit of exchange is international gold coins, inspired by _Krugerrand_ coins minted in South Africa. Appointments, investments, and employment will list a Wealth Score bonus as part of the benefit package.
+Wealth is the most obvious motivator, and it can be satisfied through cash, luxury, or investment. The basic unit of exchange is international gold coins, inspired by _Krugerrand_ coins minted in South Africa. Appointments, investments, and employment will list a Wealth bonus as part of the benefit package.
 
-Domestic currency does not actually effect Wealth motivator calculations, but this is fine, as domestic currency is mostly used not as a scoring mechanic but as a way to buy labor and build infrastructure. Only the extremely wealthy even need to concern themselves with converting cash into gold, so the establishment of a gold standard for Wealth eliminates a lot of accounting. It is simply impossible to become one of those Wealth holders through a menial labor paycheck, and that is not unrealistic.
+Domestic currency, different from international gold coins, and is mostly used to buy labor and build infrastructure, and so cash is not used in calculating Wealth score. Given the poor exchange rate between domestic currency and gold only the extremely wealthy even need to concern themselves with converting cash into wealth.
 
 #### - _Rank_
 Rank is a catchall for the social motivator, and a desire for respect, deference and, fame all refers to your rank in the social hierarchy. The value of Rank is tracked by the number of Gold Stars it confers, but since Rank is not fungible there is no real unit of exchange. Instead, these rank tokens are distributed according to a social leaderboard that rewards achievements, such as being the richest or having the grandest estate.
