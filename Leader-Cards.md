@@ -27,7 +27,7 @@ Players will negotiate in this manner to buy loyalty, undermine the support of r
 
 The following section contains a quick breakdown of each of the motivators and how they interact with other systems in the game:
 
-#### -_Wealth_
+#### - _Wealth_
 Wealth is the most obvious motivator and it can be satisfied by the transfer of currency or the benefits conferred by employment. The unit of exchange is fixed to the value of international gold coins, the same metric used to rank the wealth bonus of a luxury appointment or corporate shareholding, so there are ways other than cash which satisfy Wealth demands.
 
 In fact, the poor performing economy makes it extremely difficult to buy gold coins with paper money, which drives up the cost of satisfying a Wealth score substantially. This helps to reinforce the dynamic of lobbying not for cash payments, but for valuable appointments and assets, such as corporate shares, which pay out over time and thus provide an incentive to continue delivering loyalty.
