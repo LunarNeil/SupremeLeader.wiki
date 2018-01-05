@@ -40,7 +40,7 @@ Appointments are the easiest way to increase your Rank bonus, as each position w
 #### - _Ideology_
 Ideology is the motivator that measures leader attachment to the Political Agenda which matches their colored card frame. This makes it a compound motivation, as it references not only how important political gain is to the leader, but also asks you to check to see what the leader things important political gains would be.
 
-This sounds complicated, but the only time when Ideology is relevant are policy votes and a few action cards, and on both of these the Agenda bonus values are clearly labeled. There is no Ideology currency to track either, it is purely a weighting variable for moments where politics or philosophy figure in.
+This sounds complicated, but the only time when Ideology is relevant are policy votes and a few action cards, and in both cases the Agenda bonus is clearly labeled. There is no Ideology currency to track either, it is purely a weighting variable for moments where politics or philosophy figure in.
 
 It is not even unusual for leaders to be devoid of political motivations, and instead be driven entirely by a desire for status and luxury. The most widely followed Agendas, those of the aristocracy, only outline objectives which reinforce polite society and the status quo. For most of the game, until the Nationalists and Revolutionaries are able influence those in government, the Ideology motivation is essentially just a tax on players who ask leaders to engage in ungentlemanly behavior.
 
