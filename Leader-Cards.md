@@ -54,3 +54,5 @@ The most common application of a Security motivator is as a momentary hedge agai
 This same risk assessment is made by leaders when the risk is persistent, or inherent to the current situation, such as saber rattling diplomacy or peasant revolt. The difference here is that one cannot negotiate with a situation, so leaders will be compelled to address their Security in other ways, such as supporting different security policies or retaining personal bodyguards. Some state offices carry inherent risk, forcing leaders in those positions to takes these security measures automatically upon assuming office.
 
 The less common but more interesting application of Security is as a hot-button for specific political fears. These fears are limited in number and listed on the Agenda card of the leader's political ideology. Nationalists have a Security issue with foreigners that others, like the Capitalists who rely on international trade, do not share.
+
+[[Old Stuff: Leader Card Design]]
