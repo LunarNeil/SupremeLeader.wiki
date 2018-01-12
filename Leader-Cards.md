@@ -1,22 +1,21 @@
-Leader Cards represent the many characters you interact with in the game. Each depicts a single individual, though many of the cards will be roughly interchangeable background characters. These cards display simple automation keys that define the parameters of their responses when acted on by a player or an event. Here is the rough breakdown of information on each card:
+Leader Cards represent the many characters you interact with in the game. Each depicts a single individual, though many of the cards will be roughly interchangeable background characters. These characters will hold many of the positions of power in the game, and influencing them for a favor or support is a big part of the game.
+
+Here is the rough breakdown of information on each card:
 
 * Leader Name and Portrait
 * Colored Frame
-* Hereditary Title
+* Achievement Bar
 * Ability Icons
-* Motivation Scores
+* Motivator Scores
 
 ### Leader Name and Portrait
-Portraits and names give the leader a unique identity and some personality. This is descriptive fluff that has no mechanical importance, but it helps the players keep the leaders sorted more easily.
+Portraits and names give the leader a unique identity and some personality. This is fluff without mechanical significance, but it helps the players keep the leaders sorted more easily.
 
 ### Colored Frame
-Around the portrait of each leader is a colored frame that also takes up much of the card backdrop. These are color coded to correspond to one of the political ideologies and are used to identify which of the several Agendas is relevant to the leader. These modify the ways that the leader scores their motivations, which are talked more about below.
-
-### Hereditary Title
-This is a placeholder for other kinds of "card typology" or game setup instructions, if such things need to exist, but hereditary titles would be a good example of that. These titles would define which leaders automatically start the game in possession of major estates or special postings, and the process of setting up the holdings of each of these titled aristocrats would create the skeleton of a society right from the get-go. It could be that a good Hereditary Title system would obsolete much of the "setup sheet" and make the game easier to start, and all we would need to have is "Duke of Wellington" or "Earl of Wessex" printed at the bottom of some of the cards.
+The backdrop of each card is color coded to their political ideology, which automates basic action and policy preferences. The Ideology score indicates how strongly those opinions are held.
 
 ### Ability Icons
-Characters will usually posses some special skills that make them qualified for employment or appointment, or allow them to break a rule due to a specific character quirk. These are ability icons, and they are displayed right in the center bottom of the card where they can be quickly referenced.
+Leaders have ability icons on their card, indicating what skills or special quirks they possess. Matching these icons to staffing requirements adds a bonus to the office's effectiveness. Some icons indicate quirks, and these alter card interactions in various ways. For example, the "Untouchable" quirk would prevent that Leader from being being targeted by bribes or corruption subterfuges. Whenever possible, these icons or keywords would be matched to any r
 
 ### Motivation Scores
 Of all the card mechanics the most important to establishing the tone of the game are the four motivations that each leader must answer to. In this game the four motivators are Wealth, Rank, Ideology, and Security. Scores are given for each, and the higher the score the more weight those categories have when conducing negotiations or resolving decision trees for that leader.
@@ -54,5 +53,10 @@ The most common application of a Security motivator is as a momentary hedge agai
 This same risk assessment is made by leaders when the risk is persistent, or inherent to the current situation, such as saber rattling diplomacy or peasant revolt. The difference here is that one cannot negotiate with a situation, so leaders will be compelled to address their Security in other ways, such as supporting different security policies or retaining personal bodyguards. Some state offices carry inherent risk, forcing leaders in those positions to takes these security measures automatically upon assuming office.
 
 The less common but more interesting application of Security is as a hot-button for specific political fears. These fears are limited in number and listed on the Agenda card of the leader's political ideology. Nationalists have a Security issue with foreigners that others, like the Capitalists who rely on international trade, do not share.
+
+### Achievement Bar
+This system is currently awaiting review. The idea is that Achievements could be used as away to add a degree of competitiveness, by introducing "gold star" awards to leaders who accomplish certain things worthy of fame. The achievements shown on the achievement bar are the specific accomplishments that the Leader finds compelling, and would be strongly motivated by.
+
+Agendas and Quirks overlap with Achievements enough that it may simply be easier to boil it down and put elements of Achievements into both those sections. If the card clutter gets light enough it may even be sufficient to give the "quirk" of ambition to a select few cards and get the same benefit as an Achievement Bar.
 
 [[Old Stuff: Leader Card Design]]
