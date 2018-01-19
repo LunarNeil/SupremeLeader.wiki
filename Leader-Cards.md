@@ -7,7 +7,6 @@ Here is the rough breakdown of information on each card:
 * Ability Icons
 * Wealth Score
 * Ideology Score
-* Achievement Bar
 
 ### Leader Name and Portrait
 Portraits and names give the leader a unique identity and some personality. This is fluff without mechanical significance, but it helps the players keep the leaders sorted more easily.
@@ -22,11 +21,11 @@ Leaders have ability icons on their card, indicating what skills or special quir
 Wealth Score is the monetary value given to one point worth of *Influence* by that leader.
 
 ### Ideology Score
-Ideology Score is the number of *Influence* points the leader requires to be completed to act against their interests.
+Ideology Score is the number of *Influence* points the leader requires to act against their agenda.
 
-### Achievement Bar
+[[Old Stuff: Leader Card Design]]
+
+### INCOMPLETE: Achievement Bar
 This system is currently awaiting review. The idea is that Achievements could be used as away to add a degree of competitiveness, by introducing "gold star" awards to leaders who accomplish certain things worthy of fame. The achievements shown on the achievement bar are the specific accomplishments that the Leader finds compelling, and would be strongly motivated by.
 
 Agendas and Quirks overlap with Achievements enough that it may simply be easier to boil it down and put elements of Achievements into both those sections. If the card clutter gets light enough it may even be sufficient to give the "quirk" of ambition to a select few cards and get the same benefit as an Achievement Bar.
-
-[[Old Stuff: Leader Card Design]]
