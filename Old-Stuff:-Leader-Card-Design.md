@@ -54,3 +54,8 @@ The most common application of a Security motivator is as a momentary hedge agai
 This same risk assessment is made by leaders when the risk is persistent, or inherent to the current situation, such as saber rattling diplomacy or peasant revolt. The difference here is that one cannot negotiate with a situation, so leaders will be compelled to address their Security in other ways, such as supporting different security policies or retaining personal bodyguards. Some state offices carry inherent risk, forcing leaders in those positions to takes these security measures automatically upon assuming office.
 
 The less common but more interesting application of Security is as a hot-button for specific political fears. These fears are limited in number and listed on the Agenda card of the leader's political ideology. Nationalists have a Security issue with foreigners that others, like the Capitalists who rely on international trade, do not share.
+
+### Achievement Bar
+This system is currently awaiting review. The idea is that Achievements could be used as away to add a degree of competitiveness, by introducing "gold star" awards to leaders who accomplish certain things worthy of fame. The achievements shown on the achievement bar are the specific accomplishments that the Leader finds compelling, and would be strongly motivated by.
+
+Agendas and Quirks overlap with Achievements enough that it may simply be easier to boil it down and put elements of Achievements into both those sections. If the card clutter gets light enough it may even be sufficient to give the "quirk" of ambition to a select few cards and get the same benefit as an Achievement Bar.
