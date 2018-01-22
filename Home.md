@@ -21,6 +21,7 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Nation Map]]
 * [[Map Pieces]]
 * [[Leader Cards]]
+* [[Essentials]]
 * [[Job Cards]]
 * [[Currencies]]
 
