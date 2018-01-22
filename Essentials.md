@@ -1,7 +1,9 @@
 The essentials are this:
 
-### Army Morale
-The Armies are important to keep happy, as you can basically do anything so long as the armies are loyal.
+* Morale Trackers (for each army and population center)
+
+
+### Army Morale 
 
 ### Popular Morale
 The People are also important to keep happy, but you can pretty easily keep them oppressed even if they're extremely upset.
