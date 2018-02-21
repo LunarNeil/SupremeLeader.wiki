@@ -95,28 +95,30 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Leaders: Event Cards]]
 * [[Leaders: King Cards]]
 * [[Leaders: Commoner Cards]]
+* -----------------------
 * [[Rules: Laws]]
 * [[Rules: Policies]]
 * [[Rules: Traditions]]
 * [[Rules: Appointments]]
-
+* -----------------------
 * [[People: Workers]]
 * [[People: Engineers]]
 * [[People: Scholars]]
 * [[People: Professionals]]
 * [[People: Soldiers]]
 * [[People: Commissars]]
-
+* -----------------------
 * [[Vehicles: Trucks]]
 * [[Vehicles: Tractors]]
 * [[Vehicles: Tanks]]
 * [[Vehicles: Trains]]
-
+* -----------------------
 * [[Bits: Corporate Share Cubes]]
 * [[Bits: Intelligence Report Tokens]]
 * [[Bits: Money - International Gold Coins]]
 * [[Bits: Money - Domestic Paper Currency]]
 * [[Bits: Money - Debt Tokens]]
+* -----------------------
 * [[Bits: Resource - Grain]]
 * [[Bits: Resource - Coal]]
 * [[Bits: Resource - Iron]]
@@ -126,15 +128,18 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Bits: Resource - Wood]]
 * [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Tea]]
+* -----------------------
 * [[Bits: Infrastructures - Cottage]]
 * [[Bits: Infrastructures - Shop]]
 * [[Bits: Infrastructures - Tenement]]
 * [[Bits: Infrastructures - Factory]]
 * [[Bits: Infrastructures - Road]]
 * [[Bits: Infrastructures - Railway]]
+* -----------------------
 * [[Map Tiles: Borders]]
 * [[Map Tiles: Territories]]
 * [[Map Tiles: Errata]]
+* -----------------------
 * [[Books: Rulebook]]
 * [[Books: Scenario Setup Sheet]]
 
