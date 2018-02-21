@@ -117,12 +117,6 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Infrastructures: Roads]]
 * [[Infrastructures: Railways]]
 * -----------------------
-* [[Bits: Corporate Shares]]
-* [[Bits: Intelligence Report Tokens]]
-* [[Bits: Money - International Gold Coins]]
-* [[Bits: Money - Domestic Paper Currency]]
-* [[Bits: Money - Debt Tokens]]
-* -----------------------
 * [[Resources: Grain]]
 * [[Resources: Coal]]
 * [[Resources: Iron]]
@@ -134,14 +128,20 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Resources: Tea]]
 * -----------------------
 * [[Map Tiles: Borders]]
+* [[Map Tiles: Routes]]
+* [[Map Tiles: Cities]]
 * [[Map Tiles: Territories]]
 * [[Map Tiles: Errata]]
 * -----------------------
 * [[Books: Rulebook]]
 * [[Books: Scenario Setup Sheet]]
+* -----------------------
+* [[Bits: Corporate Shares]]
+* [[Bits: Intelligence Report Tokens]]
+* [[Bits: Money - International Gold Coins]]
+* [[Bits: Money - Domestic Paper Currency]]
+* [[Bits: Money - Debt Tokens]]
 
-----------------------------------
-----------------------------------
 
 ## _SUPREME LEADER_ Play Breakdown
 First, determine with scenario you are playing, and use the start-up rules to determine your pick order. Each player in order chooses a character and collects their starting assets.
