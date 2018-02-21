@@ -99,9 +99,19 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Rules: Policies]]
 * [[Rules: Traditions]]
 * [[Rules: Appointments]]
-* [[Bits: Agent Minis]]
-* [[Bits: Military Minis]]
-* [[Bits: Worker Minis]]
+
+* [[People: Workers]]
+* [[People: Engineers]]
+* [[People: Scholars]]
+* [[People: Professionals]]
+* [[People: Soldiers]]
+* [[People: Commissars]]
+
+* [[Vehicles: Trucks]]
+* [[Vehicles: Tractors]]
+* [[Vehicles: Tanks]]
+* [[Vehicles: Trains]]
+
 * [[Bits: Corporate Share Cubes]]
 * [[Bits: Intelligence Report Tokens]]
 * [[Bits: Money - International Gold Coins]]
