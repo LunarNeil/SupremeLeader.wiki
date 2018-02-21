@@ -71,9 +71,6 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Revolution]]
 * [[Endgame Scoring]]
 
-----------------------------
-----------------------------
-
 ## Player Characters and Leader Cards
 * [[Basic Leader Card Layout]]
 * [[Player Characters]]
@@ -113,28 +110,28 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Vehicles: Tanks]]
 * [[Vehicles: Trains]]
 * -----------------------
-* [[Bits: Corporate Share Cubes]]
+* [[Infrastructures: Offices]]
+* [[Infrastructures: Factories]]
+* [[Infrastructures: Universities]]
+* [[Infrastructures: Hospitals]]
+* [[Infrastructures: Roads]]
+* [[Infrastructures: Railways]]
+* -----------------------
+* [[Bits: Corporate Shares]]
 * [[Bits: Intelligence Report Tokens]]
 * [[Bits: Money - International Gold Coins]]
 * [[Bits: Money - Domestic Paper Currency]]
 * [[Bits: Money - Debt Tokens]]
 * -----------------------
-* [[Bits: Resource - Grain]]
-* [[Bits: Resource - Coal]]
-* [[Bits: Resource - Iron]]
-* [[Bits: Resource - Steel]]
-* [[Bits: Resource - Cement]]
-* [[Bits: Resource - Goods]]
-* [[Bits: Resource - Wood]]
-* [[Bits: Resource - Textiles]]
-* [[Bits: Resource - Tea]]
-* -----------------------
-* [[Bits: Infrastructures - Cottage]]
-* [[Bits: Infrastructures - Shop]]
-* [[Bits: Infrastructures - Tenement]]
-* [[Bits: Infrastructures - Factory]]
-* [[Bits: Infrastructures - Road]]
-* [[Bits: Infrastructures - Railway]]
+* [[Resources: Grain]]
+* [[Resources: Coal]]
+* [[Resources: Iron]]
+* [[Resources: Steel]]
+* [[Resources: Cement]]
+* [[Resources: Goods]]
+* [[Resources: Wood]]
+* [[Resources: Textiles]]
+* [[Resources: Tea]]
 * -----------------------
 * [[Map Tiles: Borders]]
 * [[Map Tiles: Territories]]
@@ -235,3 +232,14 @@ Each player chooses a character. These characters are influential leaders of a I
 * Manufacture Consent
 * Marginalize the Population
 * Increase Military Spending
+
+* [[Bits: Resource - Grain]]
+* [[Bits: Resource - Coal]]
+* [[Bits: Resource - Iron]]
+* [[Bits: Resource - Steel]]
+* [[Bits: Resource - Cement]]
+* [[Bits: Resource - Goods]]
+* [[Bits: Resource - Wood]]
+* [[Bits: Resource - Textiles]]
+* [[Bits: Resource - Tea]]
+* -----------------------
