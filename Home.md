@@ -8,7 +8,7 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 In SUPREME LEADER, you and your friends play influential leaders of a fictional industrial-age Eastern-European nation fast approaching a succession crisis. The aging King's only heir is too young to rule and powerful members of the court seem poised to seize control, but an emerging capitalist class threatens to shift the balance of power even as the embers of populist revolution smolder in the kindling of an oppressed peasantry. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
 ## _SUPREME LEADER_ Overview
-The game uses a board to represent The Nation and track the state of play. Other leaders are represented as cards, and managing their loyalty support is essential to any plot to propel you to supremacy. Each turn will begin with a short upkeep phase where the current board disposition is tallied and new rewards, events, and obstacles are generated. Winning the game requires players to navigate the hierarchies of power, negotiate for favors and influence, and shift the board in your favor.
+The game uses a board to represent The Nation and track the state of play. Leaders are represented as cards, with players each holding one card and the other Leaders being managed according to some basic rules. Capturing the loyalty of the non-player Leaders is essential in any plan for supremacy. Each turn will begin with a short upkeep phase where the current board disposition is tallied and new rewards, events, and obstacles are generated. Winning the game requires players to navigate the hierarchies of power, negotiate for favors and influence, and shift the board in your favor.
 
 The purpose is to simulate, in a breezy way, the difficulty of fostering good government in an environment that encourages self-interest and power consolidation. The goal of the game is to win, and you win by becoming Supreme Leader, or by having the most power after popular revolution or foreign invasion. The game tackles real world problems and addresses the cycle of concentration of wealth and power without explicitly creating heroes and villains, allowing players to test strategies for victory and work together to create a dictatorship worth living in.
 
@@ -126,12 +126,6 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Resources: Wood]]
 * [[Resources: Textiles]]
 * [[Resources: Tea]]
-* -----------------------
-* [[Map Tiles: Borders]]
-* [[Map Tiles: Routes]]
-* [[Map Tiles: Cities]]
-* [[Map Tiles: Territories]]
-* [[Map Tiles: Errata]]
 * -----------------------
 * [[Books: Rulebook]]
 * [[Books: Scenario Setup Sheet]]
