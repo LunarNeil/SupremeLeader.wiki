@@ -16,6 +16,31 @@ The game is played over a series of short rounds filled with negotiation. Schemi
 
 The strategy and reward loop repeats over a Three Act structure that gives the game a sense of narrative progression. In the first Act an aging monarch faces a crisis of leadership. In the second Act a grand battle for political power plays out as a new government begins to form. In the third Act the most powerful leaders push for victory, and their desperate rivals do anything they can to stop them. The King does not need to die, and no player needs to succeed in the end, but the event mechanics should be designed to encourage a narrative structure that helps create memorable story moments.
 
+## _SUPREME LEADER_ Play Breakdown
+First, determine with scenario you are playing, and use the start-up rules to determine your pick order. Each player in order chooses a character and collects their starting assets.
+
+When all players have chosen a Leader and collected their appropriate assets, play begins.
+
+The game is played over the course of timed rounds, and each round has two phases: the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
+
+During the **Event** phase the players must first update all social barometers and check to see if the current levels require an event card draw, action, or population pool change. If so, resolve each social response in numbered order. Update the Map as appropriate. Then proceed to resolve the effects of on-table actions in order of seniority. Actions that are disrupted by new events may fail through no fault of the players, and it is quite a tragedy.
+
+Once all event cards have been played, their effects performed, all actions resolved, and all population changes made, proceed to the **Action** phase. 
+
+During the **Action** phase, players must attend council meetings and plan economic and social actions. All players on a council must sit attendance on the King as the royal priorities are set, policies voted on, and governmental resources (money, workers, leadership, etc) are allocated to manage any emerging crisis or serve a long-term goal of the nation. Votes are generally conducted early in the day, though a vote can be made to push the vote until the end of the action phase to allow the players to negotiate with one-another, scheme for resources, or strike a deal with those not on the council. Non-council players conduct their business too, except without the excitement of a daily vote.
+
+Once the play timer runs out, or whenever the players finish planning their actions for the day, the **Action** round ends and the players take a brief recess.
+
+If a player is able to secure enough power to proclaim themselves the Supreme Leader at the beginning of the next turn, they win the game! If at any time the players are unable to draw a new event card, the game ends, and end-game scoring commences.
+
+Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
+
+So to recap:
+
+Each player chooses a character. These characters are influential leaders of a Industrial Age nation struggling under an erratic King. Play is conducted over a series of timed turns. Each turn will have an Event phase, an Action Phase, and a short recess _not to be used for plotting_. You win if you become the supreme leader, have the highest power of any leader after a revolution or invasion, or if you complete the special conditions of your secret Destiny card.
+
+### _[[One Sample Turn of SUPREME LEADER]]_
+
 ### _[[Overview: Component Definitions]]_
 * [[Event Decks]]
 * [[Nation Map]]
@@ -135,32 +160,6 @@ The strategy and reward loop repeats over a Three Act structure that gives the g
 * [[Bits: Money - International Gold Coins]]
 * [[Bits: Money - Domestic Paper Currency]]
 * [[Bits: Money - Debt Tokens]]
-
-
-## _SUPREME LEADER_ Play Breakdown
-First, determine with scenario you are playing, and use the start-up rules to determine your pick order. Each player in order chooses a character and collects their starting assets.
-
-When all players have chosen a Leader and collected their appropriate assets, play begins.
-
-The game is played over the course of timed rounds, and each round has two phases: the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
-
-During the **Event** phase the players must first update all social barometers and check to see if the current levels require an event card draw, action, or population pool change. If so, resolve each social response in numbered order. Update the Map as appropriate. Then proceed to resolve the effects of on-table actions in order of seniority. Actions that are disrupted by new events may fail through no fault of the players, and it is quite a tragedy.
-
-Once all event cards have been played, their effects performed, all actions resolved, and all population changes made, proceed to the **Action** phase. 
-
-During the **Action** phase, players must attend council meetings and plan economic and social actions. All players on a council must sit attendance on the King as the royal priorities are set, policies voted on, and governmental resources (money, workers, leadership, etc) are allocated to manage any emerging crisis or serve a long-term goal of the nation. Votes are generally conducted early in the day, though a vote can be made to push the vote until the end of the action phase to allow the players to negotiate with one-another, scheme for resources, or strike a deal with those not on the council. Non-council players conduct their business too, except without the excitement of a daily vote.
-
-Once the play timer runs out, or whenever the players finish planning their actions for the day, the **Action** round ends and the players take a brief recess.
-
-If a player is able to secure enough power to proclaim themselves the Supreme Leader at the beginning of the next turn, they win the game! If at any time the players are unable to draw a new event card, the game ends, and end-game scoring commences.
-
-Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
-
-So to recap:
-
-Each player chooses a character. These characters are influential leaders of a Industrial Age nation struggling under an erratic King. Play is conducted over a series of timed turns. Each turn will have an Event phase, an Action Phase, and a short recess _not to be used for plotting_. You win if you become the supreme leader, have the highest power of any leader after a revolution or invasion, or if you complete the special conditions of your secret Destiny card.
-
-### _[[One Sample Turn of SUPREME LEADER]]_
 
 -------------------------------------
 -------------------------------------
