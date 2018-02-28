@@ -10,9 +10,51 @@ In SUPREME LEADER, you and your friends play influential leaders of a fictional 
 ## _SUPREME LEADER_ Play Overview
 SUPREME LEADER is a negotiation, resource trading, and worker placement game played over a series of timed rounds. The game ends when a new King is crowned, or a revolution topples the monarchy for good. The winner is the Leader with the greatest power score in the nation.
 
-Each turn requires the players to negotiate how to allocate resources and workers to satisfy the demands of the nation, improve the economy, and pacify domestic unrest. Failure to maintain a functioning government can lead to popular resistance, city riots, and even a violent peasant uprising. Players must also covertly advance their own interests, or they risk being left out of power with no path to victory.
+Each round requires the players to negotiate how to allocate resources and workers to satisfy the demands of the nation, improve the economy, and pacify domestic unrest. Failure to maintain a functioning government can lead to popular resistance, city riots, and even a violent peasant uprising. Players must also covertly advance their own interests, or they risk being left out of power with no path to victory.
 
-Each round has two phases: the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
+Each round has X? phases:
+
+* **Upkeep**
+* - _Resolve Seasons_
+* - _Resolve Public Consumption_
+* - _Resolve National Maintenance_
+* - _Resolve Social Pressures_
+* - _Resolve Event Card Effects_
+* **Drafting**
+* - _Set Labor Bids_
+* - _Score Labor Bids_
+* - _Award Labor Pools_
+* **Production**
+* - _Set Waste Bids_
+* - _Score Labor Output_
+* - _Award Resources_
+* **Market**
+* - _Set Market Values_
+* - _Open Trading_
+* - _Score Market Trades_
+* - _Award Currency_
+* **Politics**
+* - _Set Political Priorities_
+* - _Open Trading_
+* - _Score Trades_
+* - _Award Influence_
+
+
+
+Flip Cards
+
+
+
+Tally up Gauges
+Generate Resources
+Negotiate
+Place Resources
+Place Workers
+Draw Event Cards
+Play Intrigue Cards
+Do Cleanup
+
+the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
 
 During the **Event** phase the players must first update all social barometers and check to see if the current levels require an event card draw, action, or population pool change. If so, resolve each social response in numbered order. Update the Map as appropriate. Then proceed to resolve the effects of on-table actions in order of seniority. Actions that are disrupted by new events may fail through no fault of the players, and it is quite a tragedy.
 
