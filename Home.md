@@ -14,34 +14,34 @@ Each round requires the players to negotiate how to allocate resources and worke
 
 Each round has X? phases:
 
-* Start New Round
+* **Start New Round**
 * - _Resolve Seasons_
-* Resolve Actions
+* **Resolve Actions**
 * - _Score Labor Output_
 * - _Award Resources_
 * - _Resolve Event Card Effects_
 * - _Resolve National Maintenance_
-* Adjust Morale Levels
+* **Adjust Morale Levels**
 * - _Resolve Public Consumption_
-* Flip Consequence Cards
+* **Flip Consequence Cards**
 * - _Resolve Social Pressures_
-* Deployment
-* **Begin Player Action Phase**
+* **Deployment**
+* **BEGIN ACTION**
 * - _Set Labor Bids_
 * - _Score Labor Bids_
 * - _Award Labor Pools_
-* **Market Phase**
+* **MARKET PHASE**
 * - _Set Production Waste Bids_
 * - _Set Market Values_
 * - _Open Trading_
 * - _Score Market Trades_
 * - _Award Currency_
-* **Political Phase**
+* **POLITICS PHASE**
 * - _Set Political Priorities_
 * - _Open Trading_
 * - _Score Trades_
 * - _Award Influence_
-* **End Player Action Phase**
+* **END ACTION**
 * Cleanup
 * Start New Round
 
