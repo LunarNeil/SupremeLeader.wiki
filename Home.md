@@ -19,11 +19,12 @@ Each round has X? phases:
 * - _Resolve Actions_
 * - _Score Market Trades_
 * - _Score Labor Output_
-* - _Award Resources_
+* - _Generate Resources_
 * - _Resolve Event Card Effects_
 * - _Resolve National Maintenance_
 * _ADJUST MORALE_
 * - _Adjust Morale Levels_
+* - _Tally Social Pressures_
 * - _Resolve Social Pressures_
 * - _Resolve Public Consumption_
 * - _Adjust Market Values_
@@ -41,20 +42,6 @@ Each round has X? phases:
 * **END ACTION**
 * _MAP CLEANUP_
 * _START NEW ROUND..._
-
-
-Flip Cards
-
-
-
-Tally up Gauges
-Generate Resources
-Negotiate
-Place Resources
-Place Workers
-Draw Event Cards
-Play Intrigue Cards
-Do Cleanup
 
 the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
 
