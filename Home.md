@@ -20,9 +20,9 @@ Each round has X? phases:
 * - _Resolve Citizen Outrage_
 * - _Resolve Event Card Draws_
 * - _Resolve Ongoing Card Effects_
-* **Court Opens Phase**
 * - _Resolve Leader Upkeep Costs_
 * - _Resolve Royal Actions_
+* **Court Opens Phase**
 * - _Collect Currency_
 * - _Collect Influence_
 * - _Collect Labor_
