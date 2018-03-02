@@ -14,22 +14,18 @@ Each round requires the players to negotiate how to allocate resources and worke
 
 Each round has X? phases:
 
-* _...START NEW ROUND_
 * - _Advance Season Marker_
 * - _Resolve Season Effects_
-* _RESOLVE PENDING ACTIONS_
 * - _Score Intrigues_
-* - _Score Market Trades_
 * - _Score Labor Output_
 * - _Score National Maintenance_
-* _ADJUST MORALE_
 * - _Score Morale_
 * - _Resolve Social Pressures_
 * - _Resolve Public Consumption_
 * - _Resolve Ongoing Event Card Effects_
-* - _Adjust Market Values_
-* _MAP DEPLOYMENT_
-* **BEGIN ACTION**
+* - _Resolve Map Movements_
+* - _Resolve Market Shifts_
+* **Player Action Phase**
 * - _Draw Currency_
 * - _Draw Influence_
 * - _Draw Labor_
@@ -37,9 +33,6 @@ Each round has X? phases:
 * - _Open Negotiation_
 * - _Set Labor Bids_
 * - _Set Production Bids_
-* **END ACTION**
-* _MAP CLEANUP_
-* _START NEW ROUND..._
 
 the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
 
