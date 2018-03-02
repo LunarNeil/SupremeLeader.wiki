@@ -14,10 +14,14 @@ Each round requires the players to negotiate how to allocate resources and worke
 
 Each round has X? phases:
 
-* **New Turn**
+* **Intrigue Phase**
+* - _Score Intrigues_
+* - _Resolve Intrigue Cards_
+* **Seasons Phase**
 * - _Resolve Season Effects_
-* - _Resolve Market Shifts_
+* **Morale Phase**
 * - _Resolve Morale Shifts_
+* **Events Phase**
 * - _Resolve Event Card Draws_
 * - _Resolve Ongoing Card Effects_
 * **Consumption Phase**
@@ -39,8 +43,6 @@ Each round has X? phases:
 * - _Score Labor and Production Output_
 * - _Score Markets_
 * - _Score Morale_
-* - _Score Intrigues_
-* - _Resolve Intrigue Cards_
 
 the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
 
