@@ -38,19 +38,19 @@ Each round has X? phases:
 * - _Resolve Ongoing Card Effects_
 * - _Resolve King Cards and Royal Actions_
 * **Player Action Phase**
-* - _Score Payroll Bids and Collect Labor Pools_
-* - _Allocate the remaining Public Labor_
+* - ~~Score Payroll Bids and Collect Labor Pools~~
+* - ~~Allocate the remaining Public Labor~~
 * - _Open the Free Negotiation period_
 * - _Set Queue for next round Action Cards_
 * - _Deploy Agents to Queue for next round Action Cards or this turn Map Spaces_
 * - _Set Council Bids for next round Council Seats_
-* - _Set Payroll Bids for next round Labor Pools_
-* - _Set Production Quotas for next round Production_
+* - ~~Set Payroll Bids for next round Labor Pools~~
+* - ~~Set Production Quotas for next round Production~~
 * **Production Phase**
 * - _Resolve Action Card Queue_
-* - _Score Payroll Costs for Labor Pools_
-* - _Score Maintenance Costs for Industrial and National Infrastructure_
-* - _Score Labor, Project Progress, and Production Output_
+* - ~~Score Payroll Costs for Labor Pools~~
+* - ~~Score Maintenance Costs for Industrial and National Infrastructure~~
+* - ~~Score Labor, Project Progress, and Production Output~~
 * **End Round**
 
 
