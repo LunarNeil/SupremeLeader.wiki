@@ -25,18 +25,18 @@ Each round has X? phases:
 * - _6: Bidding: Score Labor Bids and collect Private Labor_
 * **Action Phase**
 * - _Open Negotiation Period_
-* - _Actions: Place Action Card in Queue for next round_
-* - _Actions: Place Agents_
-* - _Bidding: Set Council Bids for next round_
-* - _Bidding: Set Labor Bids for next round_
+* - _Spend Agents_
+* - _Resolve all Encounters_
+* - _Set Action Cards for next round_
+* - _Set Labor Bids for next round_
+* - _Set Council Bids for next round_
+* - _Set Parliamentary Votes for next phase_
+* - _Politics: Allocate Public Funds_
+* - _Politics: Allocate Public Labor_
 * - _Production: Allocate remaining Public Labor_
-* - _Production: Buy Emergency Labor_
-* **Player Phase**
-* - _Encounters: Resolve all Leadership Encounters_
-* - _Encounters: Resolve all Intrigue Encounters_
+* - _Production: Buy Emergency Labor and collect Private Labor_
+* - _Politics: Set Public Actions for next round_
 * - _Production: Set Production Levels_
-* - _Production: Set Maintenance Funds_
-* - _Politics: Hide Parliamentary Votes_
 * **Production Phase**
 * _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
 * - _1: Actions: Resolve Action Card Queue_
