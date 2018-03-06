@@ -16,7 +16,7 @@ Each round has X? phases:
 
 * **Begin Round**
 * **Event Phase**
-* _The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and royal favor as they head into the player action phase._
+* _The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase._
 * _Update and Resolve Seasons Effects (food consumption, fuel consumption)_
 * _Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
 * _Resolve all Event Card effects_
@@ -24,13 +24,13 @@ Each round has X? phases:
 * _Score Council Bids_
 * _Score Labor Bids and collect Private Labor_
 * **Action Phase**
-* _The Action Phase is an open negotiation period where players make deals, plan ahead, and work together to plan the government actions needed to address the national concerns. This is also the time when players must deploy their Agents, their time unit currency, to perform actions like claim resources from the board or carry out assignments.
+* _The Action Phase is an open negotiation period where players make deals, plan ahead, and work together to plan government actions needed to address the national concerns. This is also the time when players must deploy their Agents toward private goals, like claiming resources or carrying out action card assignments._
 * _Open Negotiation and Planning Period_
-* _Open Agent Deployment (encounters, buy labor, collect resources, gather influence, perform actions, commit intrigues)_
+* _Agent Deployment (set down action cards, do encounters, buy labor, collect resources, gather influence, perform actions, commit intrigues)_
 * _Court Only: Vote to Allocate Public Funds or change Legislation_
 * _Set Labor Bids for next round_
 * _Set Council Bids for next round_
-* _Set Production Levels for next phase_
+* _Set Production Levels for next phase (undecided about this, but lets us give players the option to overwork their laborers and make them angry)_
 * **Politics Phase**
 * _The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time._
 * _Resolve Parliamentary Votes
@@ -40,8 +40,8 @@ Each round has X? phases:
 * **Production Phase**
 * _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
 * _Resolve Action Card Queue_
-* _Production: Resolve Work Conditions_
-* _Production: Resolve Consumption and Maintenance_
+* _Production: Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
+* _Production: Resolve Material Consumption_
 * _Production: Generate Resources_
 * _Production: Generate Outrage_
 * _Production: Resolve Payroll_
