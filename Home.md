@@ -17,41 +17,35 @@ Each round has X? phases:
 * **Begin Round**
 * **Event Phase**
 * _The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and royal favor as they head into the player action phase._
-* - _1: Events: Update and Resolve Seasons Effects (update seasonal tokens)_
-* - _2: Events: Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
-* - _3: Events: Resolve all Event Card effects_
-* - _4: Events: Resolve the King and Royal Edict Card effects_
-* - _5: Bidding: Score Council Bids_
-* - _6: Bidding: Score Labor Bids and collect Private Labor_
+* - _Update and Resolve Seasons Effects (food consumption, fuel consumption)_
+* - _Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
+* - _Resolve all Event Card effects_
+* - _Resolve the King and Royal Edict Card effects_
+* - _Score Council Bids_
+* - _Score Labor Bids and collect Private Labor_
 * **Action Phase**
-* - _Open Negotiation Period_
-* - _Spend Agents_
-* - _Resolve all Encounters_
-* - _Set Action Cards for next round_
+* _The Action Phase is an open negotiation period where players make deals, plan ahead, and work together to plan the government actions needed to address the national concerns. This is also the time when players must deploy their Agents, their time unit currency, to perform actions like claim resources from the board or carry out assignments.
+* - _Open Negotiation and Planning Period_
+* - _Open Agent Deployment (encounters, buy labor, collect resources, gather influence, perform actions, commit intrigues)_
+* - _Court Only: Vote to Allocate Public Funds or change Legislation_
 * - _Set Labor Bids for next round_
 * - _Set Council Bids for next round_
-* - _Set Parliamentary Votes for next phase_
-* - _Politics: Allocate Public Funds_
-* - _Politics: Allocate Public Labor_
-* - _Production: Allocate remaining Public Labor_
-* - _Production: Buy Emergency Labor and collect Private Labor_
-* - _Politics: Set Public Actions for next round_
-* - _Production: Set Production Levels_
-* **Production Phase**
-* _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
-* - _1: Actions: Resolve Action Card Queue_
-* - _2: Production: Resolve Work Conditions_
-* - _3: Production: Resolve Consumption and Maintenance_
-* - _4: Production: Generate Resources_
-* - _5: Production: Generate Outrage_
-* - _6: Production: Resolve Payroll_
-* - _7: Production: Empty Labor Pool and return to Map_
+* - _Set Production Levels for next phase_
 * **Politics Phase**
 * _The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time._
-* - _1: Politics: Reveal Parliamentary Votes and Resolve Legislation_
-* - _2: Politics: Resolve and Update Faction Standing (update faction ranks)_
-* - _3: Politics: Resolve and Update Leader Loyalty (update loyalty scores and tokens)_
-* - _4: Politics: Resolve and Update Royal Favor (update favor and tokens)_
+* - _Resolve Parliamentary Votes
+* - _Resolve and Update Faction Standing (update faction ranks)_
+* - _Resolve and Update Leader Loyalty (update loyalty scores and tokens)_
+* - _Resolve and Update Royal Favor (update favor and tokens)_
+* **Production Phase**
+* _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
+* - _Resolve Action Card Queue_
+* - _Production: Resolve Work Conditions_
+* - _Production: Resolve Consumption and Maintenance_
+* - _Production: Generate Resources_
+* - _Production: Generate Outrage_
+* - _Production: Resolve Payroll_
+* - _Production: Empty Labor Pool and return to Map_
 * **End Round**
 
 
