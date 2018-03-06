@@ -15,42 +15,34 @@ Each round requires the players to negotiate how to allocate resources and worke
 Each round has X? phases:
 
 * **Begin Round**
-* _Labor on Map_
+* **Events Phase**
+* - _Update Season Effect_
+* _Allocate Labor: Labor on Map_
 * _Allocate Labor: Score Bids/Reputation for Private Labor Contracts_
 * _Allocate Labor: Emergency Contracts for Private Labor_
 * _Allocate Labor: Collect Labor from Map and place Private Labor on Work Squares_
 * _Allocate Labor: Allocate remaining Public Labor from Map_
-* _Set Production Quotas_
-* _Score Production: Resolve Maintenance_
-* _Score Production: Resolve Conditions_
-* _Score Production: Resolve Consumption_
-* _Score Production: Generate Resources_
-* _Score Production: Generate Outrage_
-* _Score Production: Resolve Payroll_
-* _Set Labor Bids for next round_
-* _Return Labor on Map_
-* **Events Phase**
-* - _Update Season Effect_
-* - ~~Resolve Payroll Bids for Public Labor Pools~~
 * - _Resolve Leader Upkeep and Contract Costs_
 * - _Resolve Citizen Outrage Scores_
 * - _Resolve New Event Card Draws_
 * - _Resolve Ongoing Card Effects_
 * - _Resolve King Cards and Royal Actions_
 * **Player Action Phase**
-* - ~~Score Payroll Bids and Collect Labor Pools~~
-* - ~~Allocate the remaining Public Labor~~
 * - _Open the Free Negotiation period_
+* _Make It Go: Finalize Production Quotas and Tweak Conditions_
 * - _Set Queue for next round Action Cards_
 * - _Deploy Agents to Queue for next round Action Cards or this turn Map Spaces_
 * - _Set Council Bids for next round Council Seats_
-* - ~~Set Payroll Bids for next round Labor Pools~~
-* - ~~Set Production Quotas for next round Production~~
+* _Bidding: Set Labor Bids for next round_
 * **Production Phase**
 * - _Resolve Action Card Queue_
-* - ~~Score Payroll Costs for Labor Pools~~
-* - ~~Score Maintenance Costs for Industrial and National Infrastructure~~
-* - ~~Score Labor, Project Progress, and Production Output~~
+* _Score Production: Resolve Maintenance_
+* _Score Production: Resolve Conditions_
+* _Score Production: Resolve Consumption_
+* _Score Production: Generate Resources_
+* _Score Production: Generate Outrage_
+* _Score Production: Resolve Payroll_
+* _Score Production: Empty Labor Pool and return to Map_
 * **End Round**
 
 
