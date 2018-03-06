@@ -15,39 +15,41 @@ Each round requires the players to negotiate how to allocate resources and worke
 Each round has X? phases:
 
 * **Begin Round**
-* **Events Phase**
-* - _Event Effects: Update and Resolve Seasons Effects (update seasonal tokens)_
-* - _Event Effects: Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
-* - _Event Effects: Update and Resolve Leader Loyalty (update loyalty scores and tokens)_
-* - _Event Effects: Update and Resolve Royal Favor (update favor and tokens)_
-* - _Event Effects: Resolve all Event Card effects_
-* - _Event Effects: Resolve the King and Royal Edict Card effects_
-* - _Allocate Labor: Labor on Map_
-* - _Allocate Labor: Score Bids/Reputation for Private Labor Contracts_
-* - _Allocate Labor: Allow Emergency Contracts for last minute Private Labor_
-* - _Allocate Labor: Collect Labor from Map and place Private Labor on Work Squares_
-* - _Allocate Labor: Allocate remaining Public Labor from Map_
-* **Player Action Phase**
-* - _Free Negotiation_
-* - _Encounter Effects: Resolve all Leadership Encounters_
-* - _Encounter Effects: Resolve all Intrigue Encounters_
-* - _Workday: Finalize Production Quotas and Tweak Conditions_
+* **Event Phase**
+* _The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and royal favor as they head into the player action phase._
+* - _1: Event Effects: Update and Resolve Seasons Effects (update seasonal tokens)_
+* - _2: Event Effects: Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
+* - _3: Event Effects: Resolve all Event Card effects_
+* - _4: Event Effects: Resolve the King and Royal Edict Card effects_
+* - _5: Turn Order Bidding: Score Council Bids_
+* - _6: Turn Order Bidding: Score Labor Bids and collect Private Labor_
+* **Action Phase**
 * - _Action Queue: Set Queue for next round Action Cards_
 * - _Action Queue: Deploy Agents to Queue for next round Action Cards or this turn Map Spaces_
 * - _Turn Order Bidding: Set Council Bids for next round Council Seats_
 * - _Turn Order Bidding: Set Labor Bids for next round_
-* - _Parliamentary Voting: Hide Votes_
+* - _Production: Buy Emergency Labor_
+* - _Production: Allocate remaining Public Labor from Map_
+* - _Politics: Hide Parliamentary Votes_
+* **Player Phase**
+* - _Open Negotiation Period_
+* - _Encounters: Resolve all Leadership Encounters_
+* - _Encounters: Resolve all Intrigue Encounters_
+* - _Production: Set Production Levels_
+* - _Production: Set Maintenance Funds_
 * **Production Phase**
-* - _Action Queue: Resolve Action Card Queue_
-* - _Score Production: Resolve Maintenance_
-* - _Score Production: Resolve Conditions_
-* - _Score Production: Resolve Consumption_
-* - _Score Production: Generate Resources_
-* - _Score Production: Generate Outrage_
-* - _Score Production: Resolve Payroll_
-* - _Score Production: Empty Labor Pool and return to Map_
-* **Voting Phase**
-* - _Parliamentary Voting: Reveal Votes_
+* _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
+* - _1: Action Queue: Resolve Action Card Queue_
+* - _3: Production: Resolve Work Conditions_
+* - _4: Production: Resolve Consumption and Maintenance_
+* - _5: Production: Generate Resources_
+* - _6: Production: Generate Outrage_
+* - _7: Production: Resolve Payroll_
+* - _8: Production: Empty Labor Pool and return to Map_
+* **Politics Phase**
+* - _1: Politics: Reveal Parliamentary Votes_
+* - _2: Politics: Update and Resolve Leader Loyalty (update loyalty scores and tokens)_
+* - _3: Politics: Update and Resolve Royal Favor (update favor and tokens)_
 * **End Round**
 
 
