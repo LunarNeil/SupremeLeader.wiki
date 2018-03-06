@@ -31,7 +31,7 @@ Each round has X? phases:
 * _Return Labor on Map_
 * **Events Phase**
 * - _Update Season Effect_
-* - _Resolve Payroll Bids for Public Labor Pools_
+* ~~Resolve Payroll Bids for Public Labor Pools~~
 * - _Resolve Leader Upkeep and Contract Costs_
 * - _Resolve Citizen Outrage Scores_
 * - _Resolve New Event Card Draws_
