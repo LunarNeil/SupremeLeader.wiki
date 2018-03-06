@@ -15,6 +15,8 @@ Each round requires the players to negotiate how to allocate resources and worke
 Each round has X? phases:
 
 * **Begin Round**
+* + Buy contract Labor
+* + Buy contract Labor
 * **Events Phase**
 * - _Update Season Effect_
 * - _Resolve Payroll Bids for Public Labor Pools_
