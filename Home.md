@@ -15,15 +15,20 @@ Each round requires the players to negotiate how to allocate resources and worke
 Each round has X? phases:
 
 * **Begin Round**
-* _Score Bids/Reputation for Private Labor Contracts_
-* _Emergency Contracts for Private Labor_
-* _Collect Labor from Map and place Private Labor on Work Squares_
-* _Allocate remaining Public Labor from Map_
+* _Labor on Map_
+* _Allocate Labor: Score Bids/Reputation for Private Labor Contracts_
+* _Allocate Labor: Emergency Contracts for Private Labor_
+* _Allocate Labor: Collect Labor from Map and place Private Labor on Work Squares_
+* _Allocate Labor: Allocate remaining Public Labor from Map_
 * _Set Production Quotas_
-* _Score Production (resolve Maintenance, resolve Conditions, resolve Consumption, generate Resources, generate Outrage)_
-* _Resolve Payroll_
+* _Score Production: Resolve Maintenance_
+* _Score Production: Resolve Conditions_
+* _Score Production: Resolve Consumption_
+* _Score Production: Generate Resources_
+* _Score Production: Generate Outrage_
+* _Score Production: Resolve Payroll_
 * _Set Labor Bids for next round_
-* _Return Labor to Map_
+* _Return Labor on Map_
 * **Events Phase**
 * - _Update Season Effect_
 * - _Resolve Payroll Bids for Public Labor Pools_
