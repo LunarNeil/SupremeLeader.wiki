@@ -47,9 +47,11 @@ Each round has X? phases:
 * - _7: Production: Resolve Payroll_
 * - _8: Production: Empty Labor Pool and return to Map_
 * **Politics Phase**
+* _The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time._
 * - _1: Politics: Reveal Parliamentary Votes_
-* - _2: Politics: Update and Resolve Leader Loyalty (update loyalty scores and tokens)_
-* - _3: Politics: Update and Resolve Royal Favor (update favor and tokens)_
+* - _2: Politics: Resolve and Update Leader Loyalty (update loyalty scores and tokens)_
+* - _3: Politics: Resolve and Update Royal Favor (update favor and tokens)_
+* - _2: Politics: Resolve and Update Faction Standing (update faction ranks)_
 * **End Round**
 
 
