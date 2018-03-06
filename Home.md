@@ -16,7 +16,7 @@ Each round has X? phases:
 
 * **Begin Round**
 * **Events Phase**
-* - _Resolve Season Effects_
+* - _Update Season Effect_
 * - _Resolve Payroll Bids for Public Labor Pools_
 * - _Resolve Leader Upkeep and Contract Costs_
 * - _Resolve Citizen Outrage Scores_
@@ -24,10 +24,11 @@ Each round has X? phases:
 * - _Resolve Ongoing Card Effects_
 * - _Resolve King Cards and Royal Actions_
 * **Player Action Phase**
-* - _Collect Public Labor_
-* - _Collect Private Labor, Influence Gains, and Currency Gains_
+* - _Score Payroll Bids and Collect Labor Pools_
+* - _Allocate the remaining Public Labor_
 * - _Open the Free Negotiation period_
 * - _Set Queue for next round Action Cards_
+* - _Deploy Agents to Queue for next round Action Cards or this turn Map Spaces_
 * - _Set Council Bids for next round Council Seats_
 * - _Set Payroll Bids for next round Labor Pools_
 * - _Set Production Quotas for next round Production_
