@@ -16,33 +16,38 @@ Each round has X? phases:
 
 * **Begin Round**
 * **Events Phase**
-* - _Update Season Effect_
-* _Allocate Labor: Labor on Map_
-* _Allocate Labor: Score Bids/Reputation for Private Labor Contracts_
-* _Allocate Labor: Emergency Contracts for Private Labor_
-* _Allocate Labor: Collect Labor from Map and place Private Labor on Work Squares_
-* _Allocate Labor: Allocate remaining Public Labor from Map_
-* - _Resolve Leader Upkeep and Contract Costs_
-* - _Resolve Citizen Outrage Scores_
-* - _Resolve New Event Card Draws_
-* - _Resolve Ongoing Card Effects_
-* - _Resolve King Cards and Royal Actions_
+* - _Event Effects: Update and Resolve Seasons Effects (update seasonal tokens)_
+* - _Event Effects: Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
+* - _Event Effects: Update and Resolve Leader Loyalty (update loyalty scores and tokens)_
+* - _Event Effects: Update and Resolve Royal Favor (update favor and tokens)_
+* - _Event Effects: Resolve all Event Card effects_
+* - _Event Effects: Resolve the King and Royal Edict Card effects_
+* - _Allocate Labor: Labor on Map_
+* - _Allocate Labor: Score Bids/Reputation for Private Labor Contracts_
+* - _Allocate Labor: Allow Emergency Contracts for last minute Private Labor_
+* - _Allocate Labor: Collect Labor from Map and place Private Labor on Work Squares_
+* - _Allocate Labor: Allocate remaining Public Labor from Map_
 * **Player Action Phase**
-* - _Open the Free Negotiation period_
-* _Make It Go: Finalize Production Quotas and Tweak Conditions_
-* - _Set Queue for next round Action Cards_
-* - _Deploy Agents to Queue for next round Action Cards or this turn Map Spaces_
-* - _Set Council Bids for next round Council Seats_
-* _Bidding: Set Labor Bids for next round_
+* - _Free Negotiation_
+* - _Encounter Effects: Resolve all Leadership Encounters_
+* - _Encounter Effects: Resolve all Intrigue Encounters_
+* - _Workday: Finalize Production Quotas and Tweak Conditions_
+* - _Action Queue: Set Queue for next round Action Cards_
+* - _Action Queue: Deploy Agents to Queue for next round Action Cards or this turn Map Spaces_
+* - _Turn Order Bidding: Set Council Bids for next round Council Seats_
+* - _Turn Order Bidding: Set Labor Bids for next round_
+* - _Parliamentary Voting: Hide Votes_
 * **Production Phase**
-* - _Resolve Action Card Queue_
-* _Score Production: Resolve Maintenance_
-* _Score Production: Resolve Conditions_
-* _Score Production: Resolve Consumption_
-* _Score Production: Generate Resources_
-* _Score Production: Generate Outrage_
-* _Score Production: Resolve Payroll_
-* _Score Production: Empty Labor Pool and return to Map_
+* - _Action Queue: Resolve Action Card Queue_
+* - _Score Production: Resolve Maintenance_
+* - _Score Production: Resolve Conditions_
+* - _Score Production: Resolve Consumption_
+* - _Score Production: Generate Resources_
+* - _Score Production: Generate Outrage_
+* - _Score Production: Resolve Payroll_
+* - _Score Production: Empty Labor Pool and return to Map_
+* **Voting Phase**
+* - _Parliamentary Voting: Reveal Votes_
 * **End Round**
 
 
