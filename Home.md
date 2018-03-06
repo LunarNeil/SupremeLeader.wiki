@@ -17,41 +17,41 @@ Each round has X? phases:
 * **Begin Round**
 * **Event Phase**
 * _The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and royal favor as they head into the player action phase._
-* - _1: Event Effects: Update and Resolve Seasons Effects (update seasonal tokens)_
-* - _2: Event Effects: Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
-* - _3: Event Effects: Resolve all Event Card effects_
-* - _4: Event Effects: Resolve the King and Royal Edict Card effects_
-* - _5: Turn Order Bidding: Score Council Bids_
-* - _6: Turn Order Bidding: Score Labor Bids and collect Private Labor_
+* - _1: Events: Update and Resolve Seasons Effects (update seasonal tokens)_
+* - _2: Events: Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
+* - _3: Events: Resolve all Event Card effects_
+* - _4: Events: Resolve the King and Royal Edict Card effects_
+* - _5: Bidding: Score Council Bids_
+* - _6: Bidding: Score Labor Bids and collect Private Labor_
 * **Action Phase**
-* - _Action Queue: Set Queue for next round Action Cards_
-* - _Action Queue: Deploy Agents to Queue for next round Action Cards or this turn Map Spaces_
-* - _Turn Order Bidding: Set Council Bids for next round Council Seats_
-* - _Turn Order Bidding: Set Labor Bids for next round_
-* - _Production: Buy Emergency Labor_
-* - _Production: Allocate remaining Public Labor from Map_
-* - _Politics: Hide Parliamentary Votes_
-* **Player Phase**
 * - _Open Negotiation Period_
+* - _Actions: Place Action Card in Queue for next round_
+* - _Actions: Place Agents_
+* - _Bidding: Set Council Bids for next round_
+* - _Bidding: Set Labor Bids for next round_
+* - _Production: Allocate remaining Public Labor_
+* - _Production: Buy Emergency Labor_
+* **Player Phase**
 * - _Encounters: Resolve all Leadership Encounters_
 * - _Encounters: Resolve all Intrigue Encounters_
 * - _Production: Set Production Levels_
 * - _Production: Set Maintenance Funds_
+* - _Politics: Hide Parliamentary Votes_
 * **Production Phase**
 * _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
-* - _1: Action Queue: Resolve Action Card Queue_
-* - _3: Production: Resolve Work Conditions_
-* - _4: Production: Resolve Consumption and Maintenance_
-* - _5: Production: Generate Resources_
-* - _6: Production: Generate Outrage_
-* - _7: Production: Resolve Payroll_
-* - _8: Production: Empty Labor Pool and return to Map_
+* - _1: Actions: Resolve Action Card Queue_
+* - _2: Production: Resolve Work Conditions_
+* - _3: Production: Resolve Consumption and Maintenance_
+* - _4: Production: Generate Resources_
+* - _5: Production: Generate Outrage_
+* - _6: Production: Resolve Payroll_
+* - _7: Production: Empty Labor Pool and return to Map_
 * **Politics Phase**
 * _The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time._
-* - _1: Politics: Reveal Parliamentary Votes_
-* - _2: Politics: Resolve and Update Leader Loyalty (update loyalty scores and tokens)_
-* - _3: Politics: Resolve and Update Royal Favor (update favor and tokens)_
+* - _1: Politics: Reveal Parliamentary Votes and Resolve Legislation_
 * - _2: Politics: Resolve and Update Faction Standing (update faction ranks)_
+* - _3: Politics: Resolve and Update Leader Loyalty (update loyalty scores and tokens)_
+* - _4: Politics: Resolve and Update Royal Favor (update favor and tokens)_
 * **End Round**
 
 
