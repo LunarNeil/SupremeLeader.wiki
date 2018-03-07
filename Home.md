@@ -21,15 +21,13 @@ Each round has X? phases:
 * _2. Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
 * _3. Resolve all Active Event Cards_
 * _4. Resolve the King and Royal Edict Cards_
-* - _Score Faction Bids (and award favor/council seats)_
+* - _Blind Bid for Council Seats_
 * _5. Score all Labor Bids and create Labor Pools_
-* **Action Phase**
-* _The Action Phase is an open negotiation period where players make deals, plan ahead, and work together to plan government actions needed to address the national concerns. This is also the time when players must deploy their Agents toward private goals, like claiming resources or carrying out action card assignments._
-* _Open Negotiation and Planning Period_
+* **Negotiation Phase**
+* _The Negotiation Phase is a free form planning period where players fulfill their royal obligations, make market trades, adjust payroll, and assign their limited number of Agents to the tasks they think are most important. Players must work together during this phase to solve current problems, but must also plan ahead for future calamities._
 * _Agent Deployment (set down action cards, do encounters, buy labor, collect resources, gather influence, perform actions, commit intrigues)_
 * _Court Only: Vote to Allocate Public Funds or change Legislation_
 * _Set Labor Bids for next round_
-* _Set Council Bids for next round_
 * _Set Production Levels for next phase (undecided about this, but lets us give players the option to overwork their laborers and make them angry)_
 * **Action Phase**
 * _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
