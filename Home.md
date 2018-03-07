@@ -31,21 +31,23 @@ Each round has X? phases:
 * _Set Labor Bids for next round_
 * _Set Council Bids for next round_
 * _Set Production Levels for next phase (undecided about this, but lets us give players the option to overwork their laborers and make them angry)_
-* **Production Phase**
+* **Action Phase**
 * _The Production Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
-* _Resolve Action Card Queue_
-* _Production: Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
-* _Production: Resolve Material Consumption_
-* _Production: Generate Resources_
-* _Production: Generate Outrage_
-* _Production: Resolve Payroll_
-* _Production: Empty Labor Pool and return to Map_
+* _1. Resolve Action Card Queue_
+* _2. Resolve Production Queue_
+* - _Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
+* - _Resolve Material Consumption_
+* - _Generate Resources_
+* - _Generate Outrage_
+* - _Resolve Payroll_
+* - _Empty Labor Pool_
+* _3. Resolve Intrigue Cards_
 * **Politics Phase**
 * _The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time._
-* _Resolve Parliamentary Votes_
-* _Resolve and Update Faction Standing (update faction ranks)_
-* _Resolve and Update Leader Loyalty (update loyalty scores and tokens)_
-* _Resolve and Update Royal Favor (update favor and tokens)_
+* _1. Reveal Parliamentary Votes_
+* _2. Resolve and Update Faction Standing (update faction ranks)_
+* - _Update Leader Loyalty (update loyalty scores and tokens)_
+* - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
 * **End Round**
 
 
