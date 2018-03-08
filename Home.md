@@ -12,6 +12,15 @@ SUPREME LEADER is a negotiation, resource trading, and worker placement game pla
 
 Each round requires the players to negotiate how to allocate resources and workers to satisfy the demands of the nation, improve the economy, and pacify domestic unrest. Failure to maintain a functioning government can lead to popular resistance, city riots, and even a violent peasant uprising. Players must also covertly advance their own interests, or they risk being left out of power with no path to victory.
 
+* **Royal Priorities**
+* 0. Find the Money: the zeroth rule is finding the money. The King should always focus in on where the money is and allocate his 'map control' assets to make sure that money comes to him before being paid out.
+* 1. Stay King: retaining the amount of power necessary to remain King is essential. This should equate to maintaining an adequate control over the keys to power.
+* 2. Punish Treachery: as any tyrant does, the King punishes transgressions. When someone crosses his authority, they get the hammer. This is above almost anything, meaning that technically the King would accept treachery if it keeps him as King, which is cool.
+* 3. Maintain Wealth: the King should demand wealth continues to flow into his accounts, and the most important consideration after sustaining his power is to collect the remaining for himself.
+* 4. Build Loyalty: after the essential backers and the King is paid, left-over funds and awards can be dispersed to buy loyalty from the next rung of elites.
+* 5. Reward Success: down on the list is the King's priority to reward good work. This is not as important as making sure that he makes money, and that people are loyal, and that treachery is punished, but if everything is going well then the next priority is rewarding those who do a good job with better jobs.
+* 6. Pursue Agenda: last on the list is the King's desire to pursue an agenda or advance an ideology. This could even be something that is decided at the beginning and left to merely sit there, as opportunities for people to pursue.
+
 Each round has X? phases:
 
 * **Begin Round**
