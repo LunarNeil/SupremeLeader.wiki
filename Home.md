@@ -7,11 +7,6 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The aging King's heir is too young to rule and powerful members of the court seem poised to seize control, but an emerging capitalist class threatens to shift the balance of power even as the embers of populist revolution smolder in the kindling of an oppressed peasantry. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
-## _SUPREME LEADER_ Play Overview
-SUPREME LEADER is a negotiation, resource trading, and worker placement game played over a series of timed rounds. The game ends when a new King is crowned, or a revolution topples the monarchy for good. The winner is the Leader with the greatest power score in the nation.
-
-Each round requires the players to negotiate how to allocate resources and workers to satisfy the demands of the nation, improve the economy, and pacify domestic unrest. Failure to maintain a functioning government can lead to popular resistance, city riots, and even a violent peasant uprising. Players must also covertly advance their own interests, or they risk being left out of power with no path to victory.
-
 * **Royal Priorities**
 * 0. Find the Money: the zeroth rule is finding the money. The King should always focus in on where the money is and allocate his 'map control' assets to make sure that money comes to him before being paid out.
 * 1. Stay King: retaining the amount of power necessary to remain King is essential. This should equate to maintaining an adequate control over the keys to power.
@@ -21,15 +16,17 @@ Each round requires the players to negotiate how to allocate resources and worke
 * 5. Reward Success: down on the list is the King's priority to reward good work. This is not as important as making sure that he makes money, and that people are loyal, and that treachery is punished, but if everything is going well then the next priority is rewarding those who do a good job with better jobs.
 * 6. Pursue Agenda: last on the list is the King's desire to pursue an agenda or advance an ideology. This could even be something that is decided at the beginning and left to merely sit there, as opportunities for people to pursue.
 
-Each round has X? phases:
+## _SUPREME LEADER_ Play Overview
+Each round requires the players to negotiate how to allocate resources and workers to satisfy the demands of the nation, improve the economy, and pacify domestic unrest. Failure to maintain a functioning government can lead to popular resistance, city riots, and even a violent peasant uprising. Players must also covertly advance their own interests, or they risk being left out of power with no path to victory.
+
+Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
 
 * **Event Phase** deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase.
 * _1. Update and Resolve Seasons Effects (food consumption, fuel consumption)_
 * _2. Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
-* _3. Resolve all Active Event Cards_
-* _4. Resolve the King and Royal Edict Cards_
-* - _Blind Bid for Council Seats_
-* _5. Score all Labor Bids, Deploy Government Assets, and create Private Labor Pools_
+* _3. Resolve all active Event Card effects_
+* - _Resolve the King and Royal Edict Cards_
+* _4. Score all Labor Bids, Deploy Government Assets, and create Private Labor Pools_
 * **Movement Phase** is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving their Agents to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored. 
 * _1. Move or Deploy Agents_
 * **Action Phase** handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
@@ -48,18 +45,15 @@ Each round has X? phases:
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
 * - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
 
+During the **Event** phase the players update the game state and set up the board for the next round of play. First, advance the Season tracker and resolve the passage of time effects, such as food and fuel consumption by the citizens. Second, check the Public Outrage levels to determine if event card draws, riots, or revolutions occur. Third, resolve any active Event Card effects, including Royal Edict cards. Last, deploy the public assets and resolve the Labor Bids from the previous turn by allocating the remaining labor as appropriate.
 
-the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
+Once the board has been updated, proceed to the **Movement** phase. 
 
-During the **Event** phase the players must first update all social barometers and check to see if the current levels require an event card draw, action, or population pool change. If so, resolve each social response in numbered order. Update the Map as appropriate. Then proceed to resolve the effects of on-table actions in order of seniority. Actions that are disrupted by new events may fail through no fault of the players, and it is quite a tragedy.
+During the **Movement** phase, players proceed in order as they deploy their Agents to the table. Agents can be used to perform an Action card effect, to slip an Intrigue card under a leader, or to claim any of the various special locations on the board.
 
-Once all event cards have been played, their effects performed, all actions resolved, and all population changes made, proceed to the **Action** phase. 
+Once players exhaust their supplies of Agents, the **Action** round begins. During the **Action** phase, players resolve the Action Card queue, then determine production for the day by following the Production Checklist for each site.
 
-During the **Action** phase, players must attend council meetings and plan economic and social actions. All players on a council must sit attendance on the King as the royal priorities are set, policies voted on, and governmental resources (money, workers, leadership, etc) are allocated to manage any emerging crisis or serve a long-term goal of the nation. Votes are generally conducted early in the day, though a vote can be made to push the vote until the end of the action phase to allow the players to negotiate with one-another, scheme for resources, or strike a deal with those not on the council. Non-council players conduct their business too, except without the excitement of a daily vote.
-
-Once the play timer runs out, or whenever the players finish planning their actions for the day, the **Action** round ends and the players take a brief recess.
-
-If a player is able to secure enough power to proclaim themselves the Supreme Leader at the beginning of the next turn, they win the game! If at any time the players are unable to draw a new event card, the game ends, and end-game scoring commences.
+When the **Action** round has been completed, the **Politics** phase begins. Those players who are members of the Royal Councils or Parliament allocate funds for the government, and determine how to organize the government assets for the next turn, and vote for the final passage of their plans.
 
 Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
