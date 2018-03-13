@@ -50,7 +50,6 @@ Each round has X? phases:
 * **Politics Phase**
 * _The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time._
 * _1. Reveal Parliamentary Votes_
-* - _Resolve Intrigue Cards_
 * _2. Resolve and Update Faction Standing (update faction ranks)_
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
 * - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
