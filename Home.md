@@ -23,7 +23,6 @@ Each round requires the players to negotiate how to allocate resources and worke
 
 Each round has X? phases:
 
-* **Begin Round**
 * **Event Phase**
 * The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase.
 * _1. Update and Resolve Seasons Effects (food consumption, fuel consumption)_
@@ -33,10 +32,10 @@ Each round has X? phases:
 * - _Blind Bid for Council Seats_
 * _5. Score all Labor Bids, Deploy Government Assets, and create Private Labor Pools_
 * **Movement Phase**
-* _The Deployment Phase is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving their Agents to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored._ 
+* The Deployment Phase is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving their Agents to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored. 
 * _1. Move or Deploy Agents_
 * **Action Phase**
-* _The Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn._
+* The Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
 * _1. Resolve Action Card Queue_
 * _2. Resolve Production Queue_
 * - _Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
@@ -47,12 +46,11 @@ Each round has X? phases:
 * - _Empty Labor Pool_
 * - _Set Labor Bids for next round_
 * **Politics Phase**
-* _The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time._
+* The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time.
 * _1. Reveal Parliamentary Votes_
 * _2. Resolve and Update Faction Standing (update faction ranks)_
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
 * - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
-* **End Round**
 
 
 the **Event** phase, when new events are revealed and the results of the preceding day are resolved, and the **Action** phase, players attend to their responsibilities and plan actions to address the events of the day. The end of each round includes one minute of relaxation for players to stretch their legs, and absolutely not for them to plot with each other.
