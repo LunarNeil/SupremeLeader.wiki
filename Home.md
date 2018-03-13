@@ -25,7 +25,7 @@ Each round has X? phases:
 
 * **Begin Round**
 * **Event Phase**
-* _The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase._
+* The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase.
 * _1. Update and Resolve Seasons Effects (food consumption, fuel consumption)_
 * _2. Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
 * _3. Resolve all Active Event Cards_
