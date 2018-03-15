@@ -19,6 +19,8 @@ In SUPREME LEADER, you and your friends play influential leaders of a fictional 
 ## _SUPREME LEADER_ Play Overview
 Each round requires the players to negotiate how to allocate resources and workers to satisfy the demands of the nation, improve the economy, and pacify domestic unrest. Failure to maintain a functioning government can lead to popular resistance, city riots, and even a violent peasant uprising. Players must also covertly advance their own interests, or they risk being left out of power with no path to victory.
 
+**Winning the Game:** Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
+
 Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
 
 #### Event Phase
@@ -51,8 +53,6 @@ The Politics Phase is when players reveal their votes and legislation passes or 
 * _2. Resolve and Update Faction Standing (update faction ranks)_
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
 * - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
-
-**Winning the Game:** Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
 ### _[[One Sample Turn of SUPREME LEADER]]_
 
