@@ -52,16 +52,7 @@ The Politics Phase is when players reveal their votes and legislation passes or 
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
 * - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
 
-**Winning the Game:** During the **Event** phase the players update the game state and set up the board for the next round of play. First, advance the Season tracker and resolve the passage of time effects, such as food and fuel consumption by the citizens. Second, check the Public Outrage levels to determine if event card draws, riots, or revolutions occur. Third, resolve any active Event Card effects, including Royal Edict cards. Last, deploy the public assets and resolve the Labor Bids from the previous turn by allocating the remaining labor as appropriate.
-
-Once the board has been updated, proceed to the **Movement** phase. 
-
-
-Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
-
-So to recap:
-
-Each player chooses a character. These characters are influential leaders of a Industrial Age nation struggling under an erratic King. Play is conducted over a series of timed turns. Each turn will have an Event phase, an Action Phase, and a short recess _not to be used for plotting_. You win if you become the supreme leader, have the highest power of any leader after a revolution or invasion, or if you complete the special conditions of your secret Destiny card.
+**Winning the Game:** Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
 ### _[[One Sample Turn of SUPREME LEADER]]_
 
