@@ -21,7 +21,7 @@ Each round requires the players to negotiate how to allocate resources and worke
 
 Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
 
-### Event Phase
+#### Event Phase
 The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase.
 * _1. Update and Resolve Seasons Effects (food consumption, fuel consumption)_
 * _2. Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
@@ -29,11 +29,12 @@ The Event Phase deals with the fallout of the previous turn and sets up new head
 * - _Resolve the King and Royal Edict Cards_
 * _4. Score all Labor Bids, Deploy Government Assets, and create Private Labor Pools_
 
-### Movement Phase
+#### Movement Phase
 The Movement Phase is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving their Agents to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored. 
 * _1. Move or Deploy Agents_
 
-### Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
+### Action Phase
+The Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
 * _1. Resolve Action Card Queue_
 * _2. Resolve Production Queue_
 * - _Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
@@ -44,7 +45,8 @@ The Movement Phase is a worker placement period combined with a bit of free-form
 * - _Empty Labor Pool_
 * - _Set Labor Bids for next round_
 
-### Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time.
+### Politics Phase
+The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time.
 * _1. Reveal Parliamentary Votes_
 * _2. Resolve and Update Faction Standing (update faction ranks)_
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
