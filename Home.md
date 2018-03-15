@@ -33,7 +33,7 @@ The Event Phase deals with the fallout of the previous turn and sets up new head
 The Movement Phase is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving their Agents to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored. 
 * _1. Move or Deploy Agents_
 
-### Action Phase
+#### Action Phase
 The Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
 * _1. Resolve Action Card Queue_
 * _2. Resolve Production Queue_
@@ -45,22 +45,17 @@ The Action Phase handles the output of actions taken and labor allocated this tu
 * - _Empty Labor Pool_
 * - _Set Labor Bids for next round_
 
-### Politics Phase
+#### Politics Phase
 The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time.
 * _1. Reveal Parliamentary Votes_
 * _2. Resolve and Update Faction Standing (update faction ranks)_
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
 * - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
 
-During the **Event** phase the players update the game state and set up the board for the next round of play. First, advance the Season tracker and resolve the passage of time effects, such as food and fuel consumption by the citizens. Second, check the Public Outrage levels to determine if event card draws, riots, or revolutions occur. Third, resolve any active Event Card effects, including Royal Edict cards. Last, deploy the public assets and resolve the Labor Bids from the previous turn by allocating the remaining labor as appropriate.
+**Winning the Game:** During the **Event** phase the players update the game state and set up the board for the next round of play. First, advance the Season tracker and resolve the passage of time effects, such as food and fuel consumption by the citizens. Second, check the Public Outrage levels to determine if event card draws, riots, or revolutions occur. Third, resolve any active Event Card effects, including Royal Edict cards. Last, deploy the public assets and resolve the Labor Bids from the previous turn by allocating the remaining labor as appropriate.
 
 Once the board has been updated, proceed to the **Movement** phase. 
 
-During the **Movement** phase, players proceed in order as they deploy their Agents to the table. Agents can be used to perform an Action card effect, to slip an Intrigue card under a leader, or to claim any of the various special locations on the board.
-
-Once players exhaust their supplies of Agents, the **Action** round begins. During the **Action** phase, players resolve the Action Card queue, then determine production for the day by following the Production Checklist for each site.
-
-When the **Action** round has been completed, the **Politics** phase begins. Those players who are members of the Royal Councils or Parliament allocate funds for the government, and determine how to organize the government assets for the next turn, and vote for the final passage of their plans.
 
 Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
