@@ -181,6 +181,9 @@ The Politics Phase is when players reveal their votes and legislation passes or 
 -------------------------------------
 
 ## Feature Checklist
+* Policies that can be passed to advance agendas
+* Vote Trading to help advance policies and agendas
+* Chorus of Ministers to fill in the non-charismatic leader positions.
 * Worker Morale via worker class agendas and revolution trackers
 * Powerful central authority (King) has all the portfolios and vast powers.
 * Portfolios must be transferable.
