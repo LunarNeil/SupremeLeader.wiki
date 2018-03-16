@@ -7,17 +7,18 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The aging King's heir is too young to rule and powerful members of the court seem poised to seize control, but an emerging capitalist class threatens to shift the balance of power even as the embers of populist revolution smolder in the kindling of an oppressed peasantry. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
-* **Royal Priorities**
-* 0. Find the Money: the zeroth rule is finding the money. The King should always focus in on where the money is and allocate his 'map control' assets to make sure that money comes to him before being paid out.
-* 1. Stay King: retaining the amount of power necessary to remain King is essential. This should equate to maintaining an adequate control over the keys to power.
-* 2. Punish Treachery: as any tyrant does, the King punishes transgressions. When someone crosses his authority, they get the hammer. This is above almost anything, meaning that technically the King would accept treachery if it keeps him as King, which is cool.
-* 3. Maintain Wealth: the King should demand wealth continues to flow into his accounts, and the most important consideration after sustaining his power is to collect the remaining for himself.
-* 4. Build Loyalty: after the essential backers and the King is paid, left-over funds and awards can be dispersed to buy loyalty from the next rung of elites.
-* 5. Reward Success: down on the list is the King's priority to reward good work. This is not as important as making sure that he makes money, and that people are loyal, and that treachery is punished, but if everything is going well then the next priority is rewarding those who do a good job with better jobs.
-* 6. Pursue Agenda: last on the list is the King's desire to pursue an agenda or advance an ideology. This could even be something that is decided at the beginning and left to merely sit there, as opportunities for people to pursue.
-
 ## _SUPREME LEADER_ Play Overview
-Each round requires the players to negotiate how to allocate resources and workers to satisfy the demands of the nation, improve the economy, and pacify domestic unrest. Failure to maintain a functioning government can lead to popular resistance, city riots, and even a violent peasant uprising. Players must also covertly advance their own interests, or they risk being left out of power with no path to victory.
+Players in SUPREME LEADER take on the role of one of the several 'Influential Leaders' of the nation, and can be anything from a businessman to a politician to a revolutionary to a member of the royal family. The goal of the game is to steer your character through the treacherous waters of power and politics, stabbing backs and shaking hands, until you finally have what it takes to claim the throne, declare yourself 'Supreme Leader' over all the land, and get away with it.
+
+Getting away with it means winning the game, and it's more than just collecting power tokens. No, the real way to win is by creating a coalition of fellow conspirators that is just loyal enough to hold together after you start your coup. There is no one recipe for a successful coup, so each player will need to mix and match according to what they need and what they have available.
+
+Successful coups all require overcoming a few hurdles. First, they must be deemed legitimate and legal. Second, they must be backed by the security apparatus. Third, they must not provoke popular uprisings. Fourth, they have to last long enough for the Leader to make their rule secure.
+
+Players can accomplish these goals in many ways: If the current government is failing and the military is under paid, a coup leader can simply buy the military's loyalty and use them to suppress revolts and crush the rule of law. Or a legitimate successor can use diplomacy to unite the nobility behind a smooth succession, and use the machinery of law to keep potential traitors from risking their necks.
+
+Creating your own pathway to supremacy, and also trying to undermine the efforts of your rivals, all while not appearing to be too much of a threat, or destabilizing the nation to such a degree that the people revolt and put their own leader on the throne, is what the game of SUPREME LEADER is all about.
+
+Each round requires the players to advance their interests while also cultivating alliances and cooperating with other players to complete tasks of mutual benefit. Players are limited in what they can accomplish each round, not only by the resources (like money or influence) they have on hand, but also by the number of Agents (workers) they have available to do their bidding. 
 
 **Winning the Game:** Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
