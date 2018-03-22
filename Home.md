@@ -3,14 +3,12 @@ Welcome to the SupremeLeader wiki!
 _"No one rules alone."_
 
 ## _SUPREME LEADER_ Game Concept
-SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
+SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 4 to 9 players.
 
-In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The aging King's heir is too young to rule and powerful members of the court seem poised to seize control, but an emerging capitalist class threatens to shift the balance of power even as the embers of populist revolution smolder in the kindling of an oppressed peasantry. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
+In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The nation lives in the shadow of an aging tyrant, but the King's heir is too young to rule. Powerful factions fight to win the King's favor even as they prepare to wage war for control the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
 ## _SUPREME LEADER_ Play Overview
-Players in SUPREME LEADER take on the role of one of the several 'Influential Leaders' of the nation, and can be anything from a businessman to a politician to a revolutionary to a member of the royal family. The goal of the game is to steer your character through the treacherous waters of power and politics, stabbing backs and shaking hands, until you finally have what it takes to claim the throne, declare yourself 'Supreme Leader' over all the land, and get away with it.
-
-Getting away with it means winning the game, and it's more than just collecting power tokens. No, the real way to win is by creating a coalition of fellow conspirators that is just loyal enough to hold together after you start your coup. There is no one recipe for a successful coup, so each player will need to mix and match according to what they need and what they have available.
+Players in SUPREME LEADER take on the role of one of the several 'Influential Leaders' of the nation. These Leaders can be anything from a businessman to a politician to a revolutionary to a member of the royal family. The goal of the game is to maneuver yourself into a position where you can declare your "Supreme Leader" and get away with it, using a mix of bribery, loyalty, intimidation, and legal trickery to satisfy all the requirements for a succession claim. Players are in a race against the clock as well, as the Heir to the Throne will come of age and inherit the throne after ten years of game time. Players must also avoid causing so much chaos that the peasantry rise up and replace the entire government, forcing the game to end in a loss for all Leaders.
 
 Successful coups all require overcoming a few hurdles. First, they must be deemed legitimate and legal. Second, they must be backed by the security apparatus. Third, they must not provoke popular uprisings. Fourth, they have to last long enough for the Leader to make their rule secure.
 
@@ -20,9 +18,21 @@ Creating your own pathway to supremacy, and also trying to undermine the efforts
 
 Each round requires the players to advance their interests while also cultivating alliances and cooperating with other players to complete tasks of mutual benefit. Players are limited in what they can accomplish each round, not only by the resources (like money or influence) they have on hand, but also by the number of Agents (workers) they have available to do their bidding. 
 
-**Winning the Game:** Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
+Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards have requirements that add a delay between making your claim and securing victory, allowing your rivals to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
 
 Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
+
+* [[Winning the Game]]
+* [[test]]
+
+## Mechanics To-Do Box
+* [[Vertical Slices]]
+* [[Map Tiles]]
+* [[Culture]]
+* [[Leaders]]
+* [[Economy]]
+* [[Resource Management]]
+* [[Titles and Appointments]]
 
 ### _[[Overview: Component Definitions]]_
 * [[Event Decks]]
@@ -83,16 +93,6 @@ Each round has four phases: the Event Phase, the Movement Phase, the Action Phas
 * [[Basic Leader Card Layout]]
 * [[Player Characters]]
 * [[Playable Character Dump List]]
-
-## Mechanics To-Do Box
-* [[Vertical Slices]]
-* [[Winning the Game]]
-* [[Map Tiles]]
-* [[Culture]]
-* [[Leaders]]
-* [[Economy]]
-* [[Resource Management]]
-* [[Titles and Appointments]]
 
 ## Printable Box Breakdown
 * [[Leaders: Intrigue Cards]]
