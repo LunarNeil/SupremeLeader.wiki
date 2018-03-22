@@ -24,10 +24,6 @@ Each round requires the players to advance their interests while also cultivatin
 
 Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
 
-
-
-### _[[One Sample Turn of SUPREME LEADER]]_
-
 ### _[[Overview: Component Definitions]]_
 * [[Event Decks]]
 * [[Nation Map]]
