@@ -23,7 +23,7 @@ Each player also has their own special victory condition they drew at the beginn
 
 Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
 
-## (Game Contents) Game board or a game board to be punched out, a bag of tokens or a sheet of tokens to be punched out, etc.
+## (Game Contents) Printable Box Breakdown
 * [[Leaders: Intrigue Cards]]
 * [[Leaders: Action Cards]]
 * [[Leaders: Event Cards]]
@@ -73,38 +73,41 @@ Each round has four phases: the Event Phase, the Movement Phase, the Action Phas
 * [[Bits: Money - Domestic Paper Currency]]
 * [[Bits: Money - Debt Tokens]]
 
-## (Game Assembly) How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings
-required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
+## (Winning)
+How is the winner determined? Do you have to win by exact count? What if there is a tie?
+* [[Winning the Game]]
 
-## (Game Setup) How do you setup the game for each playing? Does the game setup differently for different numbers of
-players?
+## (Game Assembly) How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
 
-## (Game Play) Who starts? Does youngest player go first? If not, how is this determined? Who plays next? Does play pass
-to the left? If not, what is the turn order? Define terms (if necessary).
+## (Game Setup)
+How do you setup the game for each playing? Does the game setup differently for different numbers of players?
 
-## (Turn Sequence) - On a player’s turn, what is the sequence of actions? What happens at the end of a
-round? Is there scoring? Does the order of play change?
+## (Game Play)
+Who starts? Does youngest player go first? If not, how is this determined? Who plays next? Does play pass to the left? If not, what is the turn order? Define terms (if necessary).
 
-## (Special Conditions) For instance, what happens when you land on another player?
+## (Turn Sequence)
+On a player’s turn, what is the sequence of actions? What happens at the end of a round? Is there scoring? Does the order of play change?
 
-## (Board Spaces) - What happens on special spaces?
+## (Special Conditions)
+For instance, what happens when you land on another player?
 
-## (Special Cards) - What do they do?
+## (Board Spaces)
+What happens on special spaces?
 
-## (Winning/Scoring) How is the winner determined? Do you have to win by exact count? What if there is a tie?
+## (Special Cards)
+What do they do?
+
+## (Scoring)
+How is the winner determined? Do you have to win by exact count? What if there is a tie?
 
 ## (Game Play Variations) if any
-
-## (List any advanced and optional rules for a harder or easier game)
+List any advanced and optional rules for a harder or easier game
 
 ## (Troubleshooting and/or strategy tips)
 
 ## (Restorage Consideration)
 
 ## (Credits)
-
-* [[Winning the Game]]
-
 
 ## Mechanics To-Do Box
 * [[Vertical Slices]]
