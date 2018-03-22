@@ -2,12 +2,13 @@ Welcome to the SupremeLeader wiki!
 
 _"No one rules alone."_
 
-## _SUPREME LEADER_ Game Concept
+## (Game Object) _SUPREME LEADER_ Game Concept
+
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 4 to 9 players.
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The nation lives in the shadow of an aging tyrant, but the King's heir is too young to rule. Powerful factions fight to win the King's favor even as they prepare to wage war for control the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
-## _SUPREME LEADER_ Play Overview
+## (Fluff Text or Back Story) _SUPREME LEADER_ Play Overview
 Players in SUPREME LEADER take on the role of one of the several 'Influential Leaders' of the nation. These Leaders can be anything from a businessman to a politician to a revolutionary to a member of the royal family. The goal of the game is to maneuver yourself into a position where you can declare your "Supreme Leader" and get away with it, using a mix of bribery, loyalty, intimidation, and legal trickery to satisfy all the requirements for a succession claim. Players are in a race against the clock as well, as the Heir to the Throne will come of age and inherit the throne after ten years of game time. Players must also avoid causing so much chaos that the peasantry rise up and replace the entire government, forcing the game to end in a loss for all Leaders.
 
 Successful coups all require overcoming a few hurdles. First, they must be deemed legitimate and legal. Second, they must be backed by the security apparatus. Third, they must not provoke popular uprisings. Fourth, they have to last long enough for the Leader to make their rule secure.
@@ -22,8 +23,40 @@ Each player also has their own special victory condition they drew at the beginn
 
 Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
 
+## (Game Contents) Game board or a game board to be punched out, a bag of tokens or a sheet of tokens to be punched out, etc.
+
+## (Game Assembly) How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings
+required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
+
+## (Game Setup) How do you setup the game for each playing? Does the game setup differently for different numbers of
+players?
+
+## (Game Play) Who starts? Does youngest player go first? If not, how is this determined? Who plays next? Does play pass
+to the left? If not, what is the turn order? Define terms (if necessary).
+
+## (Turn Sequence) - On a player’s turn, what is the sequence of actions? What happens at the end of a
+round? Is there scoring? Does the order of play change?
+
+## (Special Conditions) For instance, what happens when you land on another player?
+
+## (Board Spaces) - What happens on special spaces?
+
+## (Special Cards) - What do they do?
+
+## (Winning/Scoring) How is the winner determined? Do you have to win by exact count? What if there is a tie?
+
+## (Game Play Variations) if any
+
+## (List any advanced and optional rules for a harder or easier game)
+
+## (Troubleshooting and/or strategy tips)
+
+## (Restorage Consideration)
+
+## (Credits)
+
 * [[Winning the Game]]
-* [[test]]
+
 
 ## Mechanics To-Do Box
 * [[Vertical Slices]]
@@ -93,56 +126,6 @@ Each round has four phases: the Event Phase, the Movement Phase, the Action Phas
 * [[Basic Leader Card Layout]]
 * [[Player Characters]]
 * [[Playable Character Dump List]]
-
-## Printable Box Breakdown
-* [[Leaders: Intrigue Cards]]
-* [[Leaders: Action Cards]]
-* [[Leaders: Event Cards]]
-* [[Leaders: King Cards]]
-* [[Leaders: Commoner Cards]]
-* -----------------------
-* [[Rules: Laws]]
-* [[Rules: Policies]]
-* [[Rules: Traditions]]
-* [[Rules: Appointments]]
-* -----------------------
-* [[People: Workers]]
-* [[People: Engineers]]
-* [[People: Scholars]]
-* [[People: Professionals]]
-* [[People: Soldiers]]
-* [[People: Commissars]]
-* -----------------------
-* [[Vehicles: Trucks]]
-* [[Vehicles: Tractors]]
-* [[Vehicles: Tanks]]
-* [[Vehicles: Trains]]
-* -----------------------
-* [[Infrastructures: Offices]]
-* [[Infrastructures: Factories]]
-* [[Infrastructures: Universities]]
-* [[Infrastructures: Hospitals]]
-* [[Infrastructures: Roads]]
-* [[Infrastructures: Railways]]
-* -----------------------
-* [[Resources: Grain]]
-* [[Resources: Coal]]
-* [[Resources: Iron]]
-* [[Resources: Steel]]
-* [[Resources: Cement]]
-* [[Resources: Goods]]
-* [[Resources: Wood]]
-* [[Resources: Textiles]]
-* [[Resources: Tea]]
-* -----------------------
-* [[Books: Rulebook]]
-* [[Books: Scenario Setup Sheet]]
-* -----------------------
-* [[Bits: Corporate Shares]]
-* [[Bits: Intelligence Report Tokens]]
-* [[Bits: Money - International Gold Coins]]
-* [[Bits: Money - Domestic Paper Currency]]
-* [[Bits: Money - Debt Tokens]]
 
 -------------------------------------
 -------------------------------------
