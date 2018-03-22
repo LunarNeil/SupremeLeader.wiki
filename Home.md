@@ -24,6 +24,54 @@ Each player also has their own special victory condition they drew at the beginn
 Each round has four phases: the Event Phase, the Movement Phase, the Action Phase, and the Production Phase.
 
 ## (Game Contents) Game board or a game board to be punched out, a bag of tokens or a sheet of tokens to be punched out, etc.
+* [[Leaders: Intrigue Cards]]
+* [[Leaders: Action Cards]]
+* [[Leaders: Event Cards]]
+* [[Leaders: King Cards]]
+* [[Leaders: Commoner Cards]]
+* -----------------------
+* [[Rules: Laws]]
+* [[Rules: Policies]]
+* [[Rules: Traditions]]
+* [[Rules: Appointments]]
+* -----------------------
+* [[People: Workers]]
+* [[People: Engineers]]
+* [[People: Scholars]]
+* [[People: Professionals]]
+* [[People: Soldiers]]
+* [[People: Commissars]]
+* -----------------------
+* [[Vehicles: Trucks]]
+* [[Vehicles: Tractors]]
+* [[Vehicles: Tanks]]
+* [[Vehicles: Trains]]
+* -----------------------
+* [[Infrastructures: Offices]]
+* [[Infrastructures: Factories]]
+* [[Infrastructures: Universities]]
+* [[Infrastructures: Hospitals]]
+* [[Infrastructures: Roads]]
+* [[Infrastructures: Railways]]
+* -----------------------
+* [[Resources: Grain]]
+* [[Resources: Coal]]
+* [[Resources: Iron]]
+* [[Resources: Steel]]
+* [[Resources: Cement]]
+* [[Resources: Goods]]
+* [[Resources: Wood]]
+* [[Resources: Textiles]]
+* [[Resources: Tea]]
+* -----------------------
+* [[Books: Rulebook]]
+* [[Books: Scenario Setup Sheet]]
+* -----------------------
+* [[Bits: Corporate Shares]]
+* [[Bits: Intelligence Report Tokens]]
+* [[Bits: Money - International Gold Coins]]
+* [[Bits: Money - Domestic Paper Currency]]
+* [[Bits: Money - Debt Tokens]]
 
 ## (Game Assembly) How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings
 required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
