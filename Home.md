@@ -7,7 +7,7 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The nation lives in the shadow of an aging tyrant, but the heir to the King is too young to rule. Powerful political factions fight to win the King's favor even as they plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
-## (Playing the Game) _SUPREME LEADER_ Play Overview
+## (Playing the Game) _SUPREME LEADER_ Game Overview
 The goal of the game is to maneuver yourself into a position where you can declare your "Supreme Leader" and get away with it for one year of game time. Players must be careful not to make their claim before they have a strong base of power, as anyone who declares themselves "Supreme Leader" and fails will almost certainly be eliminated from the game.
 
 The success or failure of a coup strategy depends upon the power of influence the player has developed with key leaders in a small number of essential positions. This is the core mechanic of the game: building or breaking down alliances, patronage networks, and webs of influence between player controlled Leaders and Leaders that exist as non-player characters ruled by simple decision trees.
@@ -31,6 +31,40 @@ Leader Cards list the basic motivations and political affiliations of the leader
 Influence comes from four sources: money, power, loyalty, and coercion. Money is the simplest and most portable form of influence, and most leaders can be influenced for a sizable enough bribe or a lucrative enough position. Power is a much more nebulous influence currency, but every leader exists within one or more structures of power, such as a political faction, with aspirations to lead or succeed. Loyalty resists outside influence, and thus loyalties are an impediment to ambitious outsiders, and Coercion comes in many flavors, but always depends upon a threat of some sort. 
 
 Players should seek to broker alliances between leaders with complimentary desires, as well as supporting the ambitions of the political faction are a part of. Ascending the ranks of power will allow you to appoint supporters to valuable positions of influence, keeping them in your control and expanding your reach. Build loyalty within your coalition by rewarding and protecting them, and weaken the coalition of rivals by undermining the efforts of their members. Do all this, and survive long enough, and you may find yourself in command of a conspiracy powerful enough to seize supreme power and win the game.
+
+## (Playing the Game) _SUPREME LEADER_ How to Play
+The game of SUPREME LEADER is played out over a series of turns, each with Four Phases:
+
+#### Event Phase
+The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase.
+* _1. Update and Resolve Seasons Effects (food consumption, fuel consumption)_
+* _2. Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
+* _3. Resolve all active Event Card effects_
+* - _Resolve the King and Royal Edict Cards_
+* _4. Score all Labor Bids, Deploy Government Assets, and create Private Labor Pools_
+
+#### Movement Phase
+The Movement Phase is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving one or two Agents. Agents are essentially "time units" and must be sent to activate any card, leader, or square. This means Agents are required to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored. 
+* _1. Move or Deploy Agents_
+
+#### Action Phase
+The Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
+* _1. Resolve Action Card Queue_
+* _2. Resolve Production Queue_
+* - _Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
+* - _Resolve Material Consumption_
+* - _Generate Resources_
+* - _Generate Outrage_
+* - _Resolve Payroll_
+* - _Empty Labor Pool_
+* - _Set Labor Bids for next round_
+
+#### Politics Phase
+The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time.
+* _1. Reveal Parliamentary Votes_
+* _2. Resolve and Update Faction Standing (update faction ranks)_
+* - _Update Leader Loyalty (update loyalty scores and tokens)_
+* - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
 
 ## (Game Contents) Printable Box Breakdown
 * [[Leaders: Intrigue Cards]]
@@ -264,35 +298,4 @@ List any advanced and optional rules for a harder or easier game
 * [[Bits: Resource - Wood]]
 * [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Tea]]
-* -----------------------
-
-#### Event Phase
-The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase.
-* _1. Update and Resolve Seasons Effects (food consumption, fuel consumption)_
-* _2. Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
-* _3. Resolve all active Event Card effects_
-* - _Resolve the King and Royal Edict Cards_
-* _4. Score all Labor Bids, Deploy Government Assets, and create Private Labor Pools_
-
-#### Movement Phase
-The Movement Phase is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving their Agents to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored. 
-* _1. Move or Deploy Agents_
-
-#### Action Phase
-The Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
-* _1. Resolve Action Card Queue_
-* _2. Resolve Production Queue_
-* - _Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
-* - _Resolve Material Consumption_
-* - _Generate Resources_
-* - _Generate Outrage_
-* - _Resolve Payroll_
-* - _Empty Labor Pool_
-* - _Set Labor Bids for next round_
-
-#### Politics Phase
-The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time.
-* _1. Reveal Parliamentary Votes_
-* _2. Resolve and Update Faction Standing (update faction ranks)_
-* - _Update Leader Loyalty (update loyalty scores and tokens)_
-* - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
+* ----------------------
