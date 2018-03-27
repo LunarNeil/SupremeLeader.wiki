@@ -7,6 +7,11 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The nation lives in the shadow of an aging tyrant, but the heir to the King is too young to rule. Powerful political factions fight to win the King's favor even as they plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
+## (Game Assembly) How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
+
+## (Game Setup)
+How do you setup the game for each playing? Does the game setup differently for different numbers of players?
+
 ## (Playing the Game) _SUPREME LEADER_ Game Overview
 The goal of the game is to maneuver yourself into a position where you can declare your "Supreme Leader" and get away with it for one year of game time. Players must be careful not to make their claim before they have a strong base of power, as anyone who declares themselves "Supreme Leader" and fails will almost certainly be eliminated from the game.
 
@@ -23,16 +28,22 @@ So despite the absolute freedom to build your own coup, this means that all succ
 
 Players can satisfy these concerns in many different ways. For example, the coup leaders could have spent the game working to undermine the military and police, leaving them incapable of responding to a popular political leader. Or the coup leaders could emerge as a conspiracy of military officers, leading to a military dictatorship that the state cannot defeat. Or the coup leaders could have a legitimate claim to the throne, making it impossible for rivals to bribe or coerce the loyal military officers to intercede.
 
-## (Playing the Game) _SUPREME LEADER_ Leaders and Influence
+* [[Winning the Game]]
+
+## (Playing the Game) _SUPREME LEADER_ Leaders
 Leaders refer to the many characters that represent important people in the nation. Leaders are necessary to trigger most actions and events, and all positions, jobs, and appointments require a leader to be assigned to them. Each active leader is represented by a Leader Card played face up on the table.
 
 Leader Cards list the basic motivations and political affiliations of the leader, some key abilities, and sometimes special relationships. These determine how the leader behaves normally, but also define how they respond to outside influence. There are always multiple ways to influence any leader, and each leader has their own particular weaknesses. Leaders can even be removed from office, or promoted, or killed off for good. The player must develop their own strategy, based on their long term goals and the resources they have on hand, as to how to maintain firm control over the leaders that are essential to their plans.
 
+## (Playing the Game) _SUPREME LEADER_ Influence
 Influence comes from four sources: money, power, loyalty, and coercion. Money is the simplest and most portable form of influence, and most leaders can be influenced for a sizable enough bribe or a lucrative enough position. Power is a much more nebulous influence currency, but every leader exists within one or more structures of power, such as a political faction, with aspirations to lead or succeed. Loyalty resists outside influence, and thus loyalties are an impediment to ambitious outsiders, and Coercion comes in many flavors, but always depends upon a threat of some sort. 
 
 Players should seek to broker alliances between leaders with complimentary desires, as well as supporting the ambitions of the political faction are a part of. Ascending the ranks of power will allow you to appoint supporters to valuable positions of influence, keeping them in your control and expanding your reach. Build loyalty within your coalition by rewarding and protecting them, and weaken the coalition of rivals by undermining the efforts of their members. Do all this, and survive long enough, and you may find yourself in command of a conspiracy powerful enough to seize supreme power and win the game.
 
-## (Playing the Game) _SUPREME LEADER_ How to Play
+## (Game Play)
+Who starts? Does youngest player go first? If not, how is this determined? Who plays next? Does play pass to the left? If not, what is the turn order? Define terms (if necessary).
+
+## (Turn Sequence) _SUPREME LEADER_ How to Play
 The game of SUPREME LEADER is played out over a series of turns, each with Four Phases:
 
 #### Event Phase
@@ -66,71 +77,6 @@ The Politics Phase is when players reveal their votes and legislation passes or 
 * - _Update Leader Loyalty (update loyalty scores and tokens)_
 * - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
 
-## (Game Contents) Printable Box Breakdown
-* [[Leaders: Intrigue Cards]]
-* [[Leaders: Action Cards]]
-* [[Leaders: Event Cards]]
-* [[Leaders: King Cards]]
-* [[Leaders: Commoner Cards]]
-* -----------------------
-* [[Rules: Laws]]
-* [[Rules: Policies]]
-* [[Rules: Traditions]]
-* [[Rules: Appointments]]
-* -----------------------
-* [[People: Workers]]
-* [[People: Engineers]]
-* [[People: Scholars]]
-* [[People: Professionals]]
-* [[People: Soldiers]]
-* [[People: Commissars]]
-* -----------------------
-* [[Vehicles: Trucks]]
-* [[Vehicles: Tractors]]
-* [[Vehicles: Tanks]]
-* [[Vehicles: Trains]]
-* -----------------------
-* [[Infrastructures: Offices]]
-* [[Infrastructures: Factories]]
-* [[Infrastructures: Universities]]
-* [[Infrastructures: Hospitals]]
-* [[Infrastructures: Roads]]
-* [[Infrastructures: Railways]]
-* -----------------------
-* [[Resources: Grain]]
-* [[Resources: Coal]]
-* [[Resources: Iron]]
-* [[Resources: Steel]]
-* [[Resources: Cement]]
-* [[Resources: Goods]]
-* [[Resources: Wood]]
-* [[Resources: Textiles]]
-* [[Resources: Tea]]
-* -----------------------
-* [[Books: Rulebook]]
-* [[Books: Scenario Setup Sheet]]
-* -----------------------
-* [[Bits: Corporate Shares]]
-* [[Bits: Intelligence Report Tokens]]
-* [[Bits: Money - International Gold Coins]]
-* [[Bits: Money - Domestic Paper Currency]]
-* [[Bits: Money - Debt Tokens]]
-
-## (Winning)
-How is the winner determined? Do you have to win by exact count? What if there is a tie?
-* [[Winning the Game]]
-
-## (Game Assembly) How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
-
-## (Game Setup)
-How do you setup the game for each playing? Does the game setup differently for different numbers of players?
-
-## (Game Play)
-Who starts? Does youngest player go first? If not, how is this determined? Who plays next? Does play pass to the left? If not, what is the turn order? Define terms (if necessary).
-
-## (Turn Sequence)
-On a player’s turn, what is the sequence of actions? What happens at the end of a round? Is there scoring? Does the order of play change?
-
 ## (Special Conditions)
 For instance, what happens when you land on another player?
 
@@ -151,6 +97,7 @@ List any advanced and optional rules for a harder or easier game
 ## (Restorage Consideration)
 
 ## (Credits)
+
 
 ## Mechanics To-Do Box
 * [[Vertical Slices]]
@@ -299,3 +246,53 @@ List any advanced and optional rules for a harder or easier game
 * [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Tea]]
 * ----------------------
+
+## (Game Contents) Printable Box Breakdown
+* [[Leaders: Intrigue Cards]]
+* [[Leaders: Action Cards]]
+* [[Leaders: Event Cards]]
+* [[Leaders: King Cards]]
+* [[Leaders: Commoner Cards]]
+* -----------------------
+* [[Rules: Laws]]
+* [[Rules: Policies]]
+* [[Rules: Traditions]]
+* [[Rules: Appointments]]
+* -----------------------
+* [[People: Workers]]
+* [[People: Engineers]]
+* [[People: Scholars]]
+* [[People: Professionals]]
+* [[People: Soldiers]]
+* [[People: Commissars]]
+* -----------------------
+* [[Vehicles: Trucks]]
+* [[Vehicles: Tractors]]
+* [[Vehicles: Tanks]]
+* [[Vehicles: Trains]]
+* -----------------------
+* [[Infrastructures: Offices]]
+* [[Infrastructures: Factories]]
+* [[Infrastructures: Universities]]
+* [[Infrastructures: Hospitals]]
+* [[Infrastructures: Roads]]
+* [[Infrastructures: Railways]]
+* -----------------------
+* [[Resources: Grain]]
+* [[Resources: Coal]]
+* [[Resources: Iron]]
+* [[Resources: Steel]]
+* [[Resources: Cement]]
+* [[Resources: Goods]]
+* [[Resources: Wood]]
+* [[Resources: Textiles]]
+* [[Resources: Tea]]
+* -----------------------
+* [[Books: Rulebook]]
+* [[Books: Scenario Setup Sheet]]
+* -----------------------
+* [[Bits: Corporate Shares]]
+* [[Bits: Intelligence Report Tokens]]
+* [[Bits: Money - International Gold Coins]]
+* [[Bits: Money - Domestic Paper Currency]]
+* [[Bits: Money - Debt Tokens]]
