@@ -7,26 +7,24 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The nation lives in the shadow of an aging tyrant, but the heir to the King is too young to rule. Powerful political factions fight to win the King's favor even as they plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become _Supreme Leader?_
 
-## (Game Assembly) How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
+## (Game Assembly)
+How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
 
 ## (Game Setup)
 How do you setup the game for each playing? Does the game setup differently for different numbers of players?
 
 ## (Playing the Game) _SUPREME LEADER_ Game Overview
-The goal of the game is to maneuver yourself into a position where you can declare your "Supreme Leader" and get away with it for one year of game time. Players must be careful not to make their claim before they have a strong base of power, as anyone who declares themselves "Supreme Leader" and fails will almost certainly be eliminated from the game.
+Players have the freedom to design their own strategy for seizing power, as the only requirement for winning is that the Leader establishes a new government, by declaring a base of operations and controlling a majority of the Districts, and to maintain power for one full in-game year.
 
-The success or failure of a coup strategy depends upon the power of influence the player has developed with key leaders in a small number of essential positions. This is the core mechanic of the game: building or breaking down alliances, patronage networks, and webs of influence between player controlled Leaders and Leaders that exist as non-player characters ruled by simple decision trees.
+The success or failure of a coup strategy depends upon the power of influence the player has developed with key leaders in a small number of essential positions across the nation. This is the core mechanic of the game: building or breaking down alliances, patronage networks, and webs of influence between player controlled Leaders and Leaders that exist as non-player characters ruled by simple decision trees.
 
 Players must also attend to the dull matters of state that keep the nation from descending into chaos. Not only does rioting and rebellion destroy the riches that leaders use to keep their backers loyal, but an excessive amount of misery and mismanagement will force an populist peasant revolution to rise up and wipe the board of the elites, ending the game with a loss to every player. Skillful players will seek ways to enrich themselves and advance their station, using their influential positions to build the base of power they will eventually use to make a bid for supremacy.
 
-However, players are also in a race against the clock, as the Heir to the Throne will come of age after ten years of game time. This will make a legitimate succession all but assured, ending the hope of any ambitious leader of declaring themselves "Supreme Leader" in the turmoil following the untimely demise of the King.
-
-## (Playing the Game) _SUPREME LEADER_ Winning the Game
-Players have the freedom to design their own strategy for seizing power, as the only requirement for winning is that the Leader establishes a new government, by declaring a base of operations and making three key appointments, and defends it for two full rounds.
-
-So despite the absolute freedom to build your own coup, this means that all successful coups will require a few basic strategic considerations: First, the coup must be able to avoid or resist a response from the state security apparatus. Second, the coup must avoid triggering open rebellion of the citizenry. Third, the coup leaders must survive assassination long enough for their rule to be secure and stable.
+In practical terms, this means that all successful coups will require a few basic strategic considerations: First, the coup must be able to avoid or resist a response from the state security apparatus. Second, the coup must avoid triggering open rebellion of the citizenry. Third, the coup leaders must survive assassination long enough for their rule to be secure and stable. Fourth, the coup leaders must be able to gain decisive influence over a majority of the Districts through controlling their populace or their leadership.
 
 Players can satisfy these concerns in many different ways. For example, the coup leaders could have spent the game working to undermine the military and police, leaving them incapable of responding to a popular political leader. Or the coup leaders could emerge as a conspiracy of military officers, leading to a military dictatorship that the state cannot defeat. Or the coup leaders could have a legitimate claim to the throne, making it impossible for rivals to bribe or coerce the loyal military officers to intercede.
+
+However, players are also in a race against the clock, as the Heir to the Throne will come of age after ten years of game time. This will make a legitimate succession all but assured, ending the hope of any ambitious leader of declaring themselves "Supreme Leader" in the turmoil following the untimely demise of the King.
 
 * [[Winning the Game]]
 
@@ -36,7 +34,11 @@ Leaders refer to the many characters that represent important people in the nati
 Leader Cards list the basic motivations and political affiliations of the leader, some key abilities, and sometimes special relationships. These determine how the leader behaves normally, but also define how they respond to outside influence. There are always multiple ways to influence any leader, and each leader has their own particular weaknesses. Leaders can even be removed from office, or promoted, or killed off for good. The player must develop their own strategy, based on their long term goals and the resources they have on hand, as to how to maintain firm control over the leaders that are essential to their plans.
 
 ## (Playing the Game) _SUPREME LEADER_ Influence
-Influence comes from four sources: money, power, loyalty, and coercion. Money is the simplest and most portable form of influence, and most leaders can be influenced for a sizable enough bribe or a lucrative enough position. Power is a much more nebulous influence currency, but every leader exists within one or more structures of power, such as a political faction, with aspirations to lead or succeed. Loyalty resists outside influence, and thus loyalties are an impediment to ambitious outsiders, and Coercion comes in many flavors, but always depends upon a threat of some sort. 
+Some action cards and game events will contain instructions that they allow a player to place a Power Cube from that player onto the leader, giving them lasting influence equal to the number of cubes placed.
+
+Unspent cubes may be used to generate additional resources, increase the effectiveness of some actions, or bid for certain events. Cubes that have been placed on a leader cannot be used in any way by the player. Players may collect cubes from a Leader using their Agents.
+
+Influence comes from three sources: dependence, loyalty, and coercion. Dependence, in financial terms, is the simplest form of influence, and most leaders can be influenced for a sizable enough bribe or a lucrative enough position. Loyalty resists outside influence, and thus loyalties are an impediment to ambitious outsiders, and Coercion comes in many flavors, but always depends upon a threat of some sort.
 
 Players should seek to broker alliances between leaders with complimentary desires, as well as supporting the ambitions of the political faction are a part of. Ascending the ranks of power will allow you to appoint supporters to valuable positions of influence, keeping them in your control and expanding your reach. Build loyalty within your coalition by rewarding and protecting them, and weaken the coalition of rivals by undermining the efforts of their members. Do all this, and survive long enough, and you may find yourself in command of a conspiracy powerful enough to seize supreme power and win the game.
 
