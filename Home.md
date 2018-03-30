@@ -1,5 +1,7 @@
 Welcome to the SupremeLeader wiki!
 
+[[Conversion]]
+
 _"No one rules alone."_
 
 ## (Game Object and Fluff) _SUPREME LEADER_ Game Concept
