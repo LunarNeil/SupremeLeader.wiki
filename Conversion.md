@@ -32,9 +32,9 @@ the Rebel base is located and conquering it.
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* 1. Assignment Phase: Players assign their leaders to missions.
-* 2. Command Phase: Players take turns resolving missions or placing leaders on the game board to move units and start combats.
-* 3. Refresh Phase: Players resolve cleanup steps, such as retrieving leaders, drawing mission cards, launching probe droids, recruiting new leaders, and building new units.
+* 1) Assignment Phase: Players assign their leaders to missions.
+* 2) Command Phase: Players take turns resolving missions or placing leaders on the game board to move units and start combats.
+* 3) Refresh Phase: Players resolve cleanup steps, such as retrieving leaders, drawing mission cards, launching probe droids, recruiting new leaders, and building new units.
 
 Each of these phases are explained in detail in the following sections.
 
