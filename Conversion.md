@@ -1,29 +1,15 @@
 ## INTRODUCTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 4 to 9 players.
 
-In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The people live in the shadow of an aging tyrant, but the heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
+In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
 ## GAME OVERVIEW
-Star Wars: Rebellion lets players reenact the epic
-struggle between the Rebel Alliance and the Galactic
-Empire. Players take control of iconic characters from the
-Star Wars saga, sending them on secret missions and
-leading troops in combat across the galaxy.
-Each of the two factions has very different strategies and
-objectives. The Rebel Alliance is vastly outnumbered
-and cannot survive a head-on fight; instead, it must
-remain hidden and rely on subterfuge, guerrilla tactics,
-and diplomacy to undermine the Empire. The Rebels win
-the game by gaining enough support to start a full-scale
-galactic revolt and overthrow the Empire.
-The Galactic Empire is a vast, tyrannical regime that rules
-many systems throughout the galaxy with an iron fist.
-The Imperials can easily build terrifying weapons of war in
-large quantities. Although their forces are many, their only
-chance of extinguishing the spark of rebellion is to spread
-throughout the galaxy, quell uprisings, and search for the
-hidden Rebel base. They win the game by finding where
-the Rebel base is located and conquering it.
+Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy.
+
+Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics,
+and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire.
+
+The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it. 
 
 ## COMPONENT LIST
 
@@ -41,171 +27,66 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ### 1. ASSIGNMENT PHASE
-During this phase, players assign their leaders to missions.
-Missions represent pivotal moments from the Star Wars
-saga, such as stealing the Death Star plans. Each player
-has a hand of mission cards that represent the different
-missions his leaders can attempt.
-The Rebel player starts by assigning any of his leaders to
-missions. When he is finished, the Imperial player assigns
-any of his leaders to missions.
-To assign a leader to a mission, the player takes a mission
-card from his hand and places it facedown near his faction
-sheet. Then he chooses one or two leaders from his leader
-pool and places them on top of that card.
-Each mission has a skill requirement in the upper left hand
-corner. These are explained in detail later, in the “What are
+During this phase, players assign their leaders to missions. Missions represent pivotal moments from the Star Wars saga, such as stealing the Death Star plans. Each player has a hand of mission cards that represent the different missions his leaders can attempt.
+
+The Rebel player starts by assigning any of his leaders to missions. When he is finished, the Imperial player assigns any of his leaders to missions.
+
+To assign a leader to a mission, the player takes a mission card from his hand and places it facedown near his faction sheet. Then he chooses one or two leaders from his leader pool and places them on top of that card.
+
+Each mission has a skill requirement in the upper left hand corner. These are explained in detail later, in the “What are
 Skills?” sidebar.
-Any leaders who are not assigned to missions remain in
-the leader pool and can be used during the Command
-Phase to move units or oppose enemy missions.
-After the Imperial player finishes assigning his leaders,
-players proceed to the Command Phase.
+
+Any leaders who are not assigned to missions remain in the leader pool and can be used during the Command Phase to move units or oppose enemy missions.
+
+After the Imperial player finishes assigning his leaders, players proceed to the Command Phase.
 
 ### 2. COMMAND PHASE
-During the Command Phase, players can move their
-units and reveal their missions. Starting with the Rebel
-player, players alternate taking turns by doing one of
-the following:
-b Activate a System: Use a leader from his leader
-pool to move units on the game board and possibly
-start combat.
-b Reveal a Mission: Use a leader on a mission card
-to reveal the card’s ability.
-A player can pass at any time. After a player has passed,
-his turn is skipped for the rest of the Command Phase.
-After all players have passed, players proceed to the
-Refresh Phase.
+During the Command Phase, players can move their units and reveal their missions. Starting with the Rebel player, players alternate taking turns by doing one of the following:
+
+* Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
+* Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
+
+A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
+
 ACTIVATE A SYSTEM
-Players move their units and initiate combat by activating
-a system with a leader.
-To activate a system, the player takes one leader from his
-leader pool and places it in any system. When a system is
-activated, he can move any of his ships from adjacent
-systems to the activated system. A player cannot move
-units out of a system that already contains one of his
-faction’s leaders.
-Each incoming ship can bring a number of
-ground units along with it equal to its
-transport capacity, which is found on its
-faction sheet. TIE Fighters also require
-transport as if they were ground units.
-After moving units into a system that
-contains opposing units, players resolve a
-combat, which is explained later.
-If a leader does not have any tactic values,
-it cannot activate a system.
-Transport
-Capacity
-4
-6
-8
-8
-2
-3
-1 1
-2
-2
-3
-6
-4
-2
-1 - 1
-1
-1
-2
-1 - 1
-1
-1
-- 4 - - - 4
-ASSAULT CARRIER
-TIE FIGHTER STORMTROOPER
-STAR DESTROYER
-AT-ST
-AT-AT
-SUPER STAR DEST.
-GALACTIC EMPIRE
-LEADER POOL
-DEATH STAR
-DEATH STAR
-UNDER CONSTRUCTION
-MISSION DECK
-ACTION DECK
-© & TM Lucasfilm Ltd. © FFG
-2 1
-Grand Moff Tarkin
-2 1
-Grand Moff Tarkin
-1
-Tactic Values
+Players move their units and initiate combat by activating a system with a leader.
+
+To activate a system, the player takes one leader from his leader pool and places it in any system. When a system is activated, he can move any of his ships from adjacent systems to the activated system. A player cannot move units out of a system that already contains one of his faction’s leaders.
+
+Each incoming ship can bring a number of ground units along with it equal to its transport capacity, which is found on its
+faction sheet. TIE Fighters also require transport as if they were ground units. After moving units into a system that
+contains opposing units, players resolve a combat, which is explained later. 
+
+If a leader does not have any tactic values, it cannot activate a system.
+
 Finding the Rebel Base
-After Imperial ground units move into a system, the
-Rebel player must declare whether the Rebel base is in
-that system.
-If the Rebel base is in that system, the Rebel player must
-reveal the base before resolving a combat. Rules for
-revealing the Rebel base are explained in detail later.
+After Imperial ground units move into a system, the Rebel player must declare whether the Rebel base is in that system.
+
+If the Rebel base is in that system, the Rebel player must reveal the base before resolving a combat. Rules for revealing the Rebel base are explained in detail later.
 
 REVEALING A MISSION
-To reveal a mission, the player chooses a facedown
-mission card that one of his leaders is assigned to. He flips
-the card faceup and reads the card aloud.
-Most mission cards instruct the player to “attempt” or
-“resolve” the mission in a system. He must declare the
-system in which he is attempting the mission, but he does
-not make any other decisions at this time.
-Then he places his leader in the declared system. For
-example, if the card reads “Attempt in any system,” the
-player would immediately take the leader from this mission
-card and place it in any system on the game board.
-Important: If a mission is attempted or resolved in the
-“Rebel Base” space, the leader is placed in the “Rebel
-Base” space of the game board and not in the system
-where the Rebel base is hidden.
-Missions use two different terms that dictate the outcome
-of the card:
-b The term resolve means that the card’s ability
-automatically occurs and cannot be opposed.
-b The term attempt means that the card’s ability is
-only performed if the mission succeeds. The mission
-will automatically succeed unless it is opposed by
-an opponent’s leader, which is explained below.
-Important: After using a starting mission card,
-the player returns the card to his hand. All
-other mission cards are discarded after use.
+
+To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud. 
+
+Most mission cards instruct the player to “attempt” or “resolve” the mission in a system. He must declare the system in which he is attempting the mission, but he does not make any other decisions at this time. Then he places his leader in the declared system. For example, if the card reads “Attempt in any system,” the player would immediately take the leader from this mission card and place it in any system on the game board. Important: If a mission is attempted or resolved in the “Rebel Base” space, the leader is placed in the “Rebel Base” space of the game board and not in the system where the Rebel base is hidden.
+
+Missions use two different terms that dictate the outcome of the card: 
+
+* The term resolve means that the card’s ability automatically occurs and cannot be opposed.
+* The term attempt means that the card’s ability is only performed if the mission succeeds. The mission will automatically succeed unless it is opposed by an opponent’s leader, which is explained below.
+
+Important: After using a starting mission card, the player returns the card to his hand. All other mission cards are discarded after use. 
+
 Opposing a Mission
-After a player declares where he is attempting a mission,
-his opponent has a chance to send one leader from his
-leader pool to oppose that mission. An opposing leader is
-placed in the system where the mission is being attempted.
-If both players have a leader in the system, the mission
-is opposed. Both players roll dice to determine whether
-the mission succeeds or fails. Each player rolls dice (of any
-color) equal to the combined number of skill icons on all
-of his leaders in the system. He rolls dice only for skill
-icons that match the mission’s skill requirement.
-Each 󲅐 and 󲅒 rolled is one success. Each 󲅑 rolled is two
-successes. If the player attempting the mission rolls more
-successes than his opponent, the mission succeeds and he
-performs the “If successful” ability on the card. If he rolls
-equal to or fewer successes than his opponent, the mission
-fails and he does not perform the ability on the card.
+
+After a player declares where he is attempting a mission, his opponent has a chance to send one leader from his leader pool to oppose that mission. An opposing leader is placed in the system where the mission is being attempted. If both players have a leader in the system, the mission is opposed. Both players roll dice to determine whether the mission succeeds or fails. Each player rolls dice (of any color) equal to the combined number of skill icons on all of his leaders in the system. He rolls dice only for skill icons that match the mission’s skill requirement. Each 󲅐 and 󲅒 rolled is one success. Each 󲅑 rolled is two successes. If the player attempting the mission rolls more successes than his opponent, the mission succeeds and he performs the “If successful” ability on the card. If he rolls equal to or fewer successes than his opponent, the mission fails and he does not perform the ability on the card.
 
 Other Mission Rules:
-b When a mission is attempted “against a leader,” it is
-attempted in that leader’s system.
-b Some mission cards have a leader’s
-image below the skill requirement.
-Any leader can attempt these
-missions. However, if the indicated
-leader attempts this mission, he
-adds two successes to his dice roll.
-If the mission is resolved instead of
-attempted, the card’s ability will list
-an additional effect if the matching leader
-resolves this mission.
-The color of the leader’s frame is relevant only
-in the team game.
+
+* When a mission is attempted “against a leader,” it is attempted in that leader’s system.
+*  Some mission cards have a leader’s image below the skill requirement. 
+
+Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
 
 ### 3. REFRESH PHASE
 During this phase, players prepare for the next round by
