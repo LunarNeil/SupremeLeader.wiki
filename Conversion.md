@@ -27,9 +27,16 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ### 1. ASSIGNMENT PHASE
-During this phase, players assign their leaders to missions. Missions represent pivotal moments from the Star Wars saga, such as stealing the Death Star plans. Each player has a hand of mission cards that represent the different missions his leaders can attempt.
+During this phase, players assign their agents to missions. Missions represent major undertakings conducted on behalf of the player character, such as seizing the assets from a factory. Each player has a limited number of agents and hand of mission cards that represent the different missions their agents can perform.
 
-The Rebel player starts by assigning any of his leaders to missions. When he is finished, the Imperial player assigns any of his leaders to missions.
+Each player takes turns, one at a time, starting with the player who has the First Player marker and proceeding to that
+player’s left. If you have any Agents in your pool, you assign 1 of them. To assign an Agent, place it on any unoccupied action space of a territory. You cannot place an Agent on an action space that contains another Agent (yours or another player’s) or on constructions that are not yet in play.
+
+When you assign an Agent, follow the instructions for that action space. You take that action just once.
+
+You cannot choose to pass your turn. If you have Agents available, you must assign 1 of them. (In the unlikely event that you cannot take an action on your turn, you must pass.)
+
+If you have no more Agents available to assign, you can no longer take turns that round. For the rest of the round, play skips to the next player in order who still has available Agents.
 
 To assign a leader to a mission, the player takes a mission card from his hand and places it facedown near his faction sheet. Then he chooses one or two leaders from his leader pool and places them on top of that card.
 
