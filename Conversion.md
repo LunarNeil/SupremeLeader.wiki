@@ -1,9 +1,9 @@
 ## INTRODUCTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 4 to 9 players.
 
+## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
-## GAME OVERVIEW
 Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy.
 
 Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics,
@@ -98,67 +98,22 @@ Any leader can attempt these missions. However, if the indicated leader attempts
 ### 3. REFRESH PHASE
 During this phase, players prepare for the next round by
 following these steps:
-1 . Retrieve Leaders: Each player takes all of his
-leaders from the game board and returns them to
-his leader pool. If a leader is still on a mission card,
-it returns to the leader pool, and the card returns to
-the player’s hand.
-2 . Draw Missions: Each player draws two mission
-cards and, if there are more than 10 cards in his
-hand, he discards down to 10 cards.
-3 . Launch Probe Droids: The Imperial player draws
-two probe cards. Each probe card shows one system
-where the Rebel base is not located. The Imperial
-player keeps these cards secret.
-4 . Draw Objective: The Rebel player draws one
-objective card and adds it to his hand.
-5 . Advance Time Marker: Advance the time marker
-one space along the track. Then players recruit
-and/or build if any icons are shown in the time
-marker’s new space.
-I. Recruit Icon: Each player draws
-two cards from his action deck,
-chooses one leader shown on
-either card, and places that
-leader in his leader pool. When
-playing your first game, the
-abilities on both cards are ignored and the
-cards are returned to the game box.
-II. Build Icon: Each player builds
-one unit matching each resource
-icon in his loyal and subjugated
-systems (explained later). For
-subjugated systems, he uses
-only the left-most resource icon.
-He takes these units from the
-supply and places them on his
-build queue (see below) in the
-space matching the number to
-the left of the resource icon.
-6 . Deploy Units: Starting with the Rebel
-player, each player slides all units one
-space down his build queue (toward
-his edge of the board). Any units that
-slide from the “1” space off the board
-are ready to be deployed. The player
-deploys these units (places them)
-in systems that have his loyalty or
-subjugation markers.
-Each player can deploy a maximum of
-two units in each system.
-Resource Icons
-and Number
-Recruit Icon
-on the Track
-Build Icon
-on the Track
-The Rebel player may build units from, and deploy units
-in, the “Rebel Base” space as if it were a system.
-Systems that contain an opponent’s unit or a sabotage
-marker cannot build units during step 5 nor deploy units
-during step 6.
-After deploying units, players begin a new game round
-starting with the Assignment Phase.
+
+1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
+
+2 . Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
+
+3 . Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
+
+4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
+
+5 . Advance Time Marker: Advance the time marker one space along the track. Then players recruit and/or build if any icons are shown in the time marker’s new space.
+
+I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
+
+II. Build Icon: Each player builds one unit matching each resource icon in his loyal and subjugated systems (explained later). For subjugated systems, he uses only the left-most resource icon. He takes these units from the supply and places them on his build queue (see below) in the space matching the number to the left of the resource icon. 
+
+6 . Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6. After deploying units, players begin a new game round starting with the Assignment Phase.
 
 ## WINNING THE GAME
 The Imperial player immediately wins the game if he
