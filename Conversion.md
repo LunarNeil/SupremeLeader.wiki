@@ -18,7 +18,7 @@ The Galactic Empire is a vast, tyrannical regime that rules many systems through
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* **Assignment Phase:** Players assign their agents to missions.
+* **Assignment Phase:** Players take turns assigning their agents to missions.
 * **Command Phase:** Players take turns resolving missions or placing leaders on the game board to move units and start combats.
 * **Refresh Phase:** Players resolve cleanup steps, such as retrieving leaders, drawing mission cards, launching probe droids, recruiting new leaders, and building new units.
 
