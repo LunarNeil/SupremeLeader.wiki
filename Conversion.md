@@ -20,7 +20,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 
 * **Assignment Phase:** Players take turns placing assets, such as agents, resources, and mission markers.
 * **Production Phase:** Players draft labor pools, resolve production, and draw funds.
-* **Intrigue Phase:** Players resolve political tasks, such as revealing completed missions, resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, collecting political capital, and allocating agents and assets.
+* **Resolution Phase:** Players resolve political tasks, such as revealing completed missions, resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, collecting political capital, and allocating agents and assets.
 
 Each of these phases are explained in detail in the following sections.
 
