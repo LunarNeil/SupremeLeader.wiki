@@ -18,9 +18,9 @@ The Galactic Empire is a vast, tyrannical regime that rules many systems through
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* **Assignment Phase:** Players take turns moving agents, transporting assets, placing mission markers, and drafting labor pools.
-* **Production Phase:** Players take turns revealing completed missions and then resolve production.
-* **Intrigue Phase:** Players resolve political tasks, such as resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, and collecting political capital (royal favor).
+* **Assignment Phase:** Players take turns placing assets, such as agents, resources, and mission markers.
+* **Production Phase:** Players draft labor pools, resolve production, and draw funds.
+* **Intrigue Phase:** Players resolve political tasks, such as revealing completed missions, resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, collecting political capital, and allocating agents and assets.
 
 Each of these phases are explained in detail in the following sections.
 
