@@ -18,7 +18,7 @@ The Galactic Empire is a vast, tyrannical regime that rules many systems through
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* **Assignment Phase:** Players take turns placing assets, such as agents, resources, and mission markers.
+* **Assignment Phase:** Players take turns placing assets, such as agents and resources.
 * **Production Phase:** Players draft labor pools, resolve production, and draw funds.
 * **Resolution Phase:** Players resolve political tasks, such as revealing completed missions, resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, collecting political capital, and allocating agents and assets.
 
@@ -26,38 +26,7 @@ Each of these phases are explained in detail in the following sections.
 
 Players continue resolving game rounds until one faction has won the game as explained later.
 
-### 1. ASSIGNMENT PHASE
-During this phase, players assign their agents to missions. Missions represent major undertakings conducted on behalf of the player character, such as seizing the assets from a factory. Each player has a limited number of agents and hand of mission cards that represent the different missions their agents can perform.
-
-Each player takes turns, one at a time, starting with the player who has the First Player marker and proceeding to that
-player’s left. If you have any Agents in your pool, you assign 1 of them. To assign an Agent, place it on any unoccupied action space of a territory. You cannot place an Agent on an action space that contains another Agent (yours or another player’s) or on constructions that are not yet in play.
-
-When you assign an Agent, follow the instructions for that action space. You take that action just once.
-
-You cannot choose to pass your turn. If you have Agents available, you must assign 1 of them. (In the unlikely event that you cannot take an action on your turn, you must pass.)
-
-If you have no more Agents available to assign, you can no longer take turns that round. For the rest of the round, play skips to the next player in order who still has available Agents.
-
-To assign a leader to a mission, the player takes a mission card from his hand and places it facedown near his faction sheet. Then he chooses one or two leaders from his leader pool and places them on top of that card.
-
-Each mission has a skill requirement in the upper left hand corner. These are explained in detail later, in the “What are
-Skills?” sidebar.
-
-Any leaders who are not assigned to missions remain in the leader pool and can be used during the Command Phase to move units or oppose enemy missions.
-
-After the Imperial player finishes assigning his leaders, players proceed to the Command Phase.
-
-### 2. COMMAND PHASE
-During the Command Phase, players can move their units and reveal their missions. Starting with the Rebel player, players alternate taking turns by doing one of the following:
-
-* Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
-* Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
-
-A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
-
-ACTIVATE A SYSTEM
-Players move their units and initiate combat by activating a system with a leader.
-
+#### Dumpbox
 To activate a system, the player takes one leader from his leader pool and places it in any system. When a system is activated, he can move any of his ships from adjacent systems to the activated system. A player cannot move units out of a system that already contains one of his faction’s leaders.
 
 Each incoming ship can bring a number of ground units along with it equal to its transport capacity, which is found on its
@@ -65,6 +34,32 @@ faction sheet. TIE Fighters also require transport as if they were ground units.
 contains opposing units, players resolve a combat, which is explained later. 
 
 If a leader does not have any tactic values, it cannot activate a system.
+
+After the Imperial player finishes assigning his leaders, players proceed to the Command Phase.
+
+### 1. ASSIGNMENT PHASE
+During the Assignment Phase, players can move their agents, deploy resources, and begin missions. Missions represent major undertakings conducted on behalf of the player character, such as seizing the assets from a factory. Each player has a limited number of agents and hand of mission cards that represent the different missions their agents can perform.
+
+To assign a leader to a mission, the player takes a mission card from his hand and places it facedown near his faction sheet. Then he chooses one or two leaders from his leader pool and places them on top of that card.
+
+Each mission has a skill requirement in the upper left hand corner. These are explained in detail later, in the “What are
+Skills?” sidebar.
+
+Each player takes turns, one at a time, starting with the player who has the First Player token and proceeding to that player’s left.($) If you have any agents in your pool, you assign 1 of them. To assign an agent, place it on any action space or map territory.
+
+You cannot choose to pass your turn. If you have agents available, you must assign 1 of them. If you have no more agents available to assign, you can no longer take turns that round. For the rest of the round, play skips to the next player in order who still has available agents.
+
+When you assign an agent to an action space, follow the instructions for that action space. You take that action just once.
+
+Players may only deploy resources to a map territory where they have an agent.
+
+### 2. PRODUCTION PHASE
+Starting with the Rebel player, players alternate taking turns by doing one of the following:
+
+* Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
+* Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
+
+A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
 
 Finding the Rebel Base
 After Imperial ground units move into a system, the Rebel player must declare whether the Rebel base is in that system.
