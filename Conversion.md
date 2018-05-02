@@ -4,12 +4,12 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 ## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
-Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy.
+_Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
 
-Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics,
-and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire.
+_Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics,_
+_and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
 
-The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it. 
+_The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it. _
 
 ## COMPONENT LIST
 
@@ -18,36 +18,28 @@ The Galactic Empire is a vast, tyrannical regime that rules many systems through
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* **Assignment Phase:** Players take turns placing assets, such as agents and resources.
+* **Assignment Phase:** Players take turns assigning agents, markers, and resources to the board.
 * **Production Phase:** Players draft labor pools, resolve production, and draw funds.
-* **Resolution Phase:** Players resolve political tasks, such as revealing completed missions, resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, collecting political capital, and allocating agents and assets.
+* **Negotiation Phase:** Players resolve political tasks, such as revealing completed missions, resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, collecting political capital, and allocating agents and assets.
 
 Each of these phases are explained in detail in the following sections.
 
 Players continue resolving game rounds until one faction has won the game as explained later.
 
-#### Dumpbox
-To activate a system, the player takes one leader from his leader pool and places it in any system. When a system is activated, he can move any of his ships from adjacent systems to the activated system. A player cannot move units out of a system that already contains one of his faction’s leaders.
-
-Each incoming ship can bring a number of ground units along with it equal to its transport capacity, which is found on its
-faction sheet. TIE Fighters also require transport as if they were ground units. After moving units into a system that
-contains opposing units, players resolve a combat, which is explained later. 
-
-If a leader does not have any tactic values, it cannot activate a system.
-
-After the Imperial player finishes assigning his leaders, players proceed to the Command Phase.
-
 ### 1. ASSIGNMENT PHASE
-During the Assignment Phase, players can move their agents, deploy resources, and begin missions. Missions represent major undertakings conducted on behalf of the player character, such as seizing the assets from a factory. Each player has a limited number of agents and hand of mission cards that represent the different missions their agents can perform.
+During the Assignment Phase, players can move their resources, assign their agents, and covertly run intrigue operations on the game board. Resources are material supplies necessary for production or national upkeep, such as food or concrete. Agents are personal staff loyal to a specific leader or faction, and are used to claim action squares, facilitate board movement, or perform intrigues.
 
-To assign a leader to a mission, the player takes a mission card from his hand and places it facedown near his faction sheet. Then he chooses one or two leaders from his leader pool and places them on top of that card.
+Intrigues represent covert undertakings conducted on behalf of a player character. Successful intrigues allow a player to put a new event card into play. Each player has access to decks of event cards that represent the different intrigue missions their agents can perform. 
 
-Each mission has a skill requirement in the upper left hand corner. These are explained in detail later, in the “What are
-Skills?” sidebar.
+To assign an agent to an intrigue mission, the player takes an event card from their hand and places it facedown near their character card. They can then allocate, as normal for other asset assignments, agents and resources from their asset pool and place them on top of that card.
+
+Event cards have a skill and time requirements indicated in the upper left hand corner of the card. These are explained in detail later, in the “What are Skills?” sidebar. Once these requirements are met, a player can reveal that event card at any time during the Negotiation phase, putting the new event into play.
 
 Each player takes turns, one at a time, starting with the player who has the First Player token and proceeding to that player’s left.($) If you have any agents in your pool, you assign 1 of them. To assign an agent, place it on any action space or map territory.
 
-You cannot choose to pass your turn. If you have agents available, you must assign 1 of them. If you have no more agents available to assign, you can no longer take turns that round. For the rest of the round, play skips to the next player in order who still has available agents.
+When a player exhausts their supply of agents, for the rest of the round, play skips to the next player in order who still has available agents. 
+
+You cannot choose to pass your turn, but you may choose to stop assigning assets for this round, even if you have them in your pool. Agents and assets will remain in the pool until the next assignment phase.
 
 When you assign an agent to an action space, follow the instructions for that action space. You take that action just once.
 
@@ -90,7 +82,7 @@ Other Mission Rules:
 
 Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
 
-### 3. REFRESH PHASE
+### 3. NEGOTIATION PHASE
 During this phase, players prepare for the next round by
 following these steps:
 
@@ -138,3 +130,15 @@ spaces toward the time marker.
 Only one objective can be played
 during each combat and each
 Refresh Phase.
+
+
+#### Dumpbox
+To activate a system, the player takes one leader from his leader pool and places it in any system. When a system is activated, he can move any of his ships from adjacent systems to the activated system. A player cannot move units out of a system that already contains one of his faction’s leaders.
+
+Each incoming ship can bring a number of ground units along with it equal to its transport capacity, which is found on its
+faction sheet. TIE Fighters also require transport as if they were ground units. After moving units into a system that
+contains opposing units, players resolve a combat, which is explained later. 
+
+If a leader does not have any tactic values, it cannot activate a system.
+
+After the Imperial player finishes assigning his leaders, players proceed to the Command Phase.
