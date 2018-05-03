@@ -9,7 +9,7 @@ _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel A
 _Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics,_
 _and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
 
-_The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it. _
+_The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it._
 
 ## COMPONENT LIST
 
