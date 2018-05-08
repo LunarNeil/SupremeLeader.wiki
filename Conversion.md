@@ -27,9 +27,9 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ### 1. ASSIGNMENT PHASE
-During the Assignment Phase, players can move their resources, assign their agents, and covertly run intrigue operations on the game board. Resources are material supplies necessary for production or national upkeep, such as food or concrete. Agents are personal staff loyal to a specific leader or faction, and are used to claim action squares, facilitate board movement, or perform intrigues.
+During the Assignment Phase, players move their assets to the board, or from one board square to another.  These assets include agents and resources. Resources are material supplies necessary for production or national upkeep, such as food or concrete. Agents are personal staff loyal to a specific leader or faction, and are used to claim action squares, facilitate board movement, or perform intrigues.
 
-Intrigues represent covert undertakings conducted on behalf of a player character. Successful intrigues allow a player to put a new event card into play. Each player has access to decks of event cards that represent the different intrigue missions their agents can perform. 
+Players may also use a combination of agents and resources to initiate covert operations on the game board. Intrigues represent covert undertakings conducted on behalf of a player character. Successful intrigues allow a player to put a new event card into play. Each player has access to decks of event cards that represent the different intrigue missions their agents can perform. 
 
 To assign an agent to an intrigue mission, the player takes an event card from their hand and places it facedown near their character card. They can then allocate, as normal for other asset assignments, agents and resources from their asset pool and place them on top of that card.
 
@@ -46,7 +46,26 @@ When you assign an agent to an action space, follow the instructions for that ac
 Players may only deploy resources to a map territory where they have an agent.
 
 ### 2. PRODUCTION PHASE
-Starting with the Rebel player, players alternate taking turns by doing one of the following:
+During this phase, players resolve production for the next round by following these steps:
+
+1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
+
+2 . Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
+
+3 . Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
+
+4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
+
+5 . Advance Time Marker: Advance the time marker one space along the track. Then players recruit and/or build if any icons are shown in the time marker’s new space.
+
+I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
+
+II. Build Icon: Each player builds one unit matching each resource icon in his loyal and subjugated systems (explained later). For subjugated systems, he uses only the left-most resource icon. He takes these units from the supply and places them on his build queue (see below) in the space matching the number to the left of the resource icon. 
+
+6 . Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6. After deploying units, players begin a new game round starting with the Assignment Phase.
+
+### 3. NEGOTIATION PHASE
+During this phase, players prepare for the next round by following these steps:
 
 * Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
 * Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
@@ -82,25 +101,7 @@ Other Mission Rules:
 
 Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
 
-### 3. NEGOTIATION PHASE
-During this phase, players prepare for the next round by
-following these steps:
 
-1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
-
-2 . Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
-
-3 . Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
-
-4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
-
-5 . Advance Time Marker: Advance the time marker one space along the track. Then players recruit and/or build if any icons are shown in the time marker’s new space.
-
-I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
-
-II. Build Icon: Each player builds one unit matching each resource icon in his loyal and subjugated systems (explained later). For subjugated systems, he uses only the left-most resource icon. He takes these units from the supply and places them on his build queue (see below) in the space matching the number to the left of the resource icon. 
-
-6 . Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6. After deploying units, players begin a new game round starting with the Assignment Phase.
 
 ## WINNING THE GAME
 The Imperial player immediately wins the game if he
