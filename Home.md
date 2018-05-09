@@ -1,4 +1,5 @@
 Welcome to the SupremeLeader wiki!
+people, including religious leaders, local and national political elites, important civil servants, key military officers, and the government's goon squads.
 
 [[Conversion]]
 
