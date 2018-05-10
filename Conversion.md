@@ -19,31 +19,19 @@ _The Galactic Empire is a vast, tyrannical regime that rules many systems throug
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
 * **Assignment Phase:** Players take turns placing assets on the board.
-* **Production Phase:** Players resolve consumption and production. Completed intrigues are revealed.
-* **Negotiation Phase:** Players retrieve assets from the board and negotiate to gain new assets for the next turn. 
+* **Production Phase:** Players resolve consumption and production.
+* **Negotiation Phase:** Players negotiate to gain new assets for the next turn. 
 
 Each of these phases are explained in detail in the following sections.
 
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ### 1. ASSIGNMENT PHASE
-During the Assignment Phase, players move their assets to the board, or from one board square to another.  These assets include agents and resources. Resources are material supplies necessary for production or national upkeep, such as food or concrete. Agents are personal staff loyal to a specific leader or faction, and are used to claim action squares, facilitate board movement, or perform intrigues.
+During the Assignment Phase, players assign state assets to the board. These national assets include government workers, covert agents, state resources, and special project markers. Players may also move their personal assets to the board in the same manner.
 
-Players may also use a combination of agents and resources to initiate covert operations on the game board. Intrigues represent covert undertakings conducted on behalf of a player character. Successful intrigues allow a player to put a new event card into play. Each player has access to decks of event cards that represent the different intrigue missions their agents can perform. 
+Each player takes turns, one at a time, starting with the player who has the First Player token and proceeding to that player’s left. If you have any national assets in your pool on your turn, you assign one of them. To assign an asset, place it on any action space or map territory.
 
-To assign an agent to an intrigue mission, the player takes an event card from their hand and places it facedown near their character card. They can then allocate, as normal for other asset assignments, agents and resources from their asset pool and place them on top of that card.
-
-Event cards have a skill and time requirements indicated in the upper left hand corner of the card. These are explained in detail later, in the “What are Skills?” sidebar. Once these requirements are met, a player can reveal that event card at any time during the Negotiation phase, putting the new event into play.
-
-Each player takes turns, one at a time, starting with the player who has the First Player token and proceeding to that player’s left.($) If you have any agents in your pool, you assign 1 of them. To assign an agent, place it on any action space or map territory.
-
-When a player exhausts their supply of agents, for the rest of the round, play skips to the next player in order who still has available agents. 
-
-You cannot choose to pass your turn, but you may choose to stop assigning assets for this round, even if you have them in your pool. Agents and assets will remain in the pool until the next assignment phase.
-
-When you assign an agent to an action space, follow the instructions for that action space. You take that action just once.
-
-Players may only deploy resources to a map territory where they have an agent.
+You may not pass on your turn, but you may choose to stop assigning all assets for this round, even if you have national or personal assets in your pool. When a player exhausts chooses to stop assigning assets, or exhausts their supply of assets, for the rest of the round play skips to the next player who still has unspent assets. 
 
 ### 2. PRODUCTION PHASE
 During this phase, players resolve production for the next round by following these steps:
@@ -145,3 +133,7 @@ If a leader does not have any tactic values, it cannot activate a system.
 After the Imperial player finishes assigning his leaders, players proceed to the Command Phase.
 
 resolve political tasks, such as revealing completed missions, resolving outrage levels, revealing event cards, proposing and voting on legislation, updating faction standing, collecting political capital, and allocating agents and assets.
+
+To assign an agent to an intrigue mission, the player takes an event card from their hand and places it facedown near their character card. They can then allocate, as normal for other asset assignments, agents and resources from their asset pool and place them on top of that card.
+
+Event cards have a skill and time requirements indicated in the upper left hand corner of the card. These are explained in detail later, in the “What are Skills?” sidebar. Once these requirements are met, a player can reveal that event card at any time during the Negotiation phase, putting the new event into play.
