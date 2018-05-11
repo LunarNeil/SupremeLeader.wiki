@@ -27,14 +27,22 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ### 1. ASSIGNMENT PHASE
-During the Assignment Phase, players assign state assets to the board. These national assets include government workers, covert agents, state resources, and special project markers. Players may also move their personal assets to the board in the same manner.
+During the Assignment Phase, players assign their share of national assets to the board. These national assets include government workers, covert agents, army divisions, state resources, and special project markers. Players may also move their personal assets to the board in the same manner.
 
 Each player takes turns, one at a time, starting with the player who has the First Player token and proceeding to that player’s left. If you have any national assets in your pool on your turn, you assign one of them. To assign an asset, place it on any action space or map territory.
 
 You may not pass on your turn, but you may choose to stop assigning all assets for this round, even if you have national or personal assets in your pool. When a player exhausts chooses to stop assigning assets, or exhausts their supply of assets, for the rest of the round play skips to the next player who still has unspent assets. 
 
 ### 2. PRODUCTION PHASE
-During this phase, players resolve production for the next round by following these steps:
+During the Production Phase, players resolve the consumption of existing resources, the production of new resources, and the progress of active missions and projects.
+
+Complete the following steps in this order:
+
+1. Advance Time: The player with the First Player token moves the Time Marker token to the next Time Track space. Each space on the Time Track has icons which specify special actions for the players to resolve that turn, or special event card draws to add to the queue. Add one time token to any active Events or Projects on the board.
+
+1. Resolve Events and Projects: If any Events or Projects have as many time tokens as their time icon indicates, the listed effect occurs. Resolve that now, before taking any other actions.
+
+1. Resource Usage: Each population center (towns, cities) and production center (farm, labor camp, or factory) consume resources now. Production centers that consume adequate resources (money, labor) may generate new resources, up to their production maximum. Population centers that cannot consume adequate resources will generate secondary effects, resolve those now.
 
 1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
 
@@ -44,13 +52,14 @@ During this phase, players resolve production for the next round by following th
 
 4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
 
-5 . Advance Time Marker: Advance the time marker one space along the track. Then players recruit and/or build if any icons are shown in the time marker’s new space.
+
 
 I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
 
-II. Build Icon: Each player builds one unit matching each resource icon in his loyal and subjugated systems (explained later). For subjugated systems, he uses only the left-most resource icon. He takes these units from the supply and places them on his build queue (see below) in the space matching the number to the left of the resource icon. 
 
-6 . Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6. After deploying units, players begin a new game round starting with the Assignment Phase.
+6 . Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6.
+
+After deploying units, players begin a new game round starting with the Assignment Phase.
 
 ### 3. NEGOTIATION PHASE
 During this phase, players prepare for the next round by following these steps:
