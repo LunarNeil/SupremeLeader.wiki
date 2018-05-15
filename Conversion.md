@@ -1,5 +1,5 @@
 ## INTRODUCTION
-SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 4 to 9 players.
+SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
 
 ## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
@@ -27,37 +27,28 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ### 1. ASSIGNMENT PHASE
-During the Assignment Phase, players assign their share of national assets to the board. These national assets include government workers, covert agents, army divisions, state resources, and special project markers. Players may also move their personal assets to the board in the same manner.
+During the Assignment Phase, players assign their share of national assets to the board. These national assets include government workers, covert agents, army divisions, state resources, and national project markers. Players may also move their personal assets to the board in the same manner.
 
 Each player takes turns, one at a time, starting with the player who has the First Player token and proceeding to that player’s left. If you have any national assets in your pool on your turn, you assign one of them. To assign an asset, place it on any action space or map territory.
 
-You may not pass on your turn, but you may choose to stop assigning all assets for this round, even if you have national or personal assets in your pool. When a player exhausts chooses to stop assigning assets, or exhausts their supply of assets, for the rest of the round play skips to the next player who still has unspent assets. 
+You may not pass on your turn, but you may choose to stop assigning all assets for this round, even if you have national or personal assets in your pool. When a player chooses to stop assigning assets, or exhausts their supply of assets, for the rest of the round play skips to the next player who still has assignments to make. 
 
 ### 2. PRODUCTION PHASE
-During the Production Phase, players resolve the consumption of existing resources, the production of new resources, and the progress of active missions and projects.
+During the Production Phase, players resolve the consumption of existing resources, the production of new resources, and the progress of special missions and national projects.
 
-Complete the following steps in this order:
+Complete these steps in the following order:
 
-1. Advance Time: The player with the First Player token moves the Time Marker token to the next Time Track space. Each space on the Time Track has icons which specify special actions for the players to resolve that turn, or special event card draws to add to the queue. Add one time token to any active Events or Projects on the board.
+1. Advance Time: The player with the First Player token moves the Time Marker token to the next Time Track space. Each space on the Time Track specifies actions for the players to resolve that turn. Players must also add one progress token to any timed missions, events, or projects on the board.
 
-1. Resolve Events and Projects: If any Events or Projects have as many time tokens as their time icon indicates, the listed effect occurs. Resolve that now, before taking any other actions.
+1. Tally Progress: Each project with adequate resources and labor gains a progress token now. If any missions, events, or projects have as many progress tokens as their time icon indicates, the completion effect occurs. Resolve those now, before taking any other actions.
 
-1. Resource Usage: Each population center (towns, cities) and production center (farm, labor camp, or factory) consume resources now. Production centers that consume adequate resources (money, labor) may generate new resources, up to their production maximum. Population centers that cannot consume adequate resources will generate secondary effects, resolve those now.
+1. Markets?
 
-1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
+1. Resource Usage: Each population center (towns, cities) and production center (farm, labor camp, national project, or factory) consumes resources now. Production centers that consume adequate resources (money, labor) may produce assets, up to their production maximum. Population centers that cannot consume adequate resources will lose loyalty, resolve that and all resulting effects now.
 
-2 . Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
+1. Calculate Profits: Each production center or marketplace has their profits calculated now. If any player-controlled businesses, markets, banks, or production facilities have generated profits, collect those funds now. If any non-player private enterprises have generated profits this turn, allocate those funds to the appropriate leaders now as well. Profits from state activities are moved to the treasury. 
 
-3 . Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
-
-4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
-
-
-
-I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
-
-
-6 . Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6.
+1. Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6.
 
 After deploying units, players begin a new game round starting with the Assignment Phase.
 
@@ -66,6 +57,12 @@ During this phase, players prepare for the next round by following these steps:
 
 * Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
 * Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
+1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
+2. Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
+3 . Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
+4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
+
+I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
 
 A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
 
