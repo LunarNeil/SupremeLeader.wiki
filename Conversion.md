@@ -1,10 +1,11 @@
 Factions:
 * Purple = Nobles, Aristocracy, Landed Gentry
-* Gold = Capitalists, Bankers
+* Gold = Capitalists, Bankers, Free Marketeers
 * Blue = Liberals, Moderates, Politicians
 * Green = Officers, Soldiers
-* Black = Nationalists, Traditionalists, Bureaucrats, Fascists
-* Red = Workers, Revolutionaries, Socialists, Communists
+* Red = Unionists, Revolutionaries, Socialists
+* Black = Nationalists, Authoritarians, Bureaucrats
+* Grey = Disengaged Peasantry, Traditionalists
 
 ## INTRODUCTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
