@@ -1,3 +1,7 @@
+Nation Map has centers of population, such as cities. These Population Centers have a supply of general population, referred to as Meeples, which provide work in the same way as a government Worker unit. Unlike government Workers, Meeples choose their own assignments. Meeples may choose government projects, but also consider all action spaces within the district of their population center. Meeples will always choose the assignment with the highest Value integer. When more than one potential assignments have the equal highest value, the player with the highest influence in the region chooses which assignment is taken.
+
+
+
 Factions:
 * Purple = Nobles, Aristocracy, Landed Gentry
 * Gold = Capitalists, Bankers, Free Marketeers
