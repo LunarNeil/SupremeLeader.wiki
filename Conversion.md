@@ -1,5 +1,8 @@
-Nation Map has centers of population, such as cities. These Population Centers have a supply of general population, referred to as Meeples, which provide work in the same way as a government Worker unit. Unlike government Workers, Meeples choose their own assignments. Meeples may choose government projects, but also consider all action spaces within the district of their population center. Meeples will always choose the assignment with the highest Value integer. When more than one potential assignments have the equal highest value, the player with the highest influence in the region chooses which assignment is taken.
+Nation Map has centers of population, such as cities. These Population Centers have a supply of general population, referred to as Meeples, which provide work in the same way as a government Worker unit. Unlike government Workers, Meeples choose their own assignments. At the beginning of each Assignment Phase, players activate each population center, one by one, and determine an assignment for each meeple.
 
+Meeples choose between all action spaces within the district of their population center, including national projects if available. Meeples will always choose the assignment with the highest Value integer. When more than one potential assignment are tied for the most value, the player with the highest influence in the region chooses which assignment is taken. Players continue in this manner until all meeples are assigned.
+
+Productive action space values may degrade by one for every meeple placed on the action space, and may have a maximum capacity. Non-Productive action spaces may not degrade for every meeple placed on them, and may not have a maximum capacity. Some action spaces may have special value adjustments to increase their value in certain circumstances, such as when there is Social Unrest, or during the Planting and Harvesting times of the year. This may or may not be represented by icons on the spaces.
 
 
 Factions:
