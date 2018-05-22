@@ -1,8 +1,19 @@
-The Nation Map has centers of population, such as cities. Each of these Population Centers have their own supply of generic population, referred to as meeples, which count as one unit of work during the Production Phase, in the same way as a government Worker unit. Unlike government Workers, meeples choose their own assignments. At the beginning of each Assignment Phase, players activate each population center, one by one, and determine an assignment for each meeple.
+
+### Population Centers
+The Nation Map has centers of population, such as cities. Each of these Population Centers have their own supply of generic population, referred to as meeples, which count as one unit of work during the Production Phase, in the same way as a government Worker unit. Meeples can only be assigned to action spaces or projects within the same district as that population center. Population size can rise if the population is healthy, or fall if calamities strike the populace.
+
+### Assigning Population
+At the beginning of each Assignment Phase, players activate each population center, one at a time, and determine an assignment for each meeple. Unlike government Workers, meeples choose their own assignments. 
 
 Meeples choose between all action spaces within the district of their population center, including national projects if available. Meeples will always choose the assignment with the highest Value integer. When more than one potential assignment are tied for the most value, the player with the highest influence in the region chooses which assignment is taken. Players continue in this manner until all meeples are assigned. When all meeples are assigned the Assignment Phase ends and the Production Phase begins.
 
-Productive action space values may degrade by one for every meeple placed on the action space, and may have a maximum capacity. Non-Productive action spaces may not degrade for every meeple placed on them, and may not have a maximum capacity. Some action spaces may have special value adjustments to increase their value in certain circumstances, such as when there is Social Unrest, or during the Planting and Harvesting times of the year. This may or may not be represented by icons on the spaces. Players may be able to increase the value (or effective or perceived value) of an action space or project through the allocation of additional funds, modifying the conditions, or other effects. Some specific player Agents may also be able to modify the effective value of an action space.
+### Action Spaces
+Action Spaces are any space on the board which a government Worker, Meeple, or Agent can be assigned to. These spaces provide some effect or an action during the Production Phase when they have the appropriate units assigned to them.
+
+### Action Space Value Rules
+Productive action space values may degrade by one for every meeple placed on the action space, and may have a maximum capacity. Non-Productive action spaces may not degrade for every meeple placed on them, and may not have a maximum capacity. Some action spaces may have special value adjustments to increase their value in certain circumstances, such as when there is Social Unrest, or during the Planting and Harvesting times of the year. This may or may not be represented by icons on the spaces.
+
+Players may be able to increase the value (or effective or perceived value) of an action space or project through the allocation of additional funds, modifying the conditions, or other effects. Some specific player Agents may also be able to modify the effective value of an action space.
 
 Factions:
 * Purple = Nobles, Aristocracy, Landed Gentry
