@@ -1,29 +1,3 @@
-
-### Population Centers
-The Nation Map has centers of population, such as cities. Each of these Population Centers have their own supply of generic population, referred to as meeples, which count as one unit of work during the Production Phase, in the same way as a government Worker unit. Meeples can only be assigned to action spaces or projects within the same district as that population center. Population size can rise if the population is healthy, or fall if calamities strike the populace.
-
-### Assigning Population
-At the beginning of each Assignment Phase, players activate each population center, one at a time, and determine an assignment for each meeple. Unlike government Workers, meeples choose their own assignments. 
-
-Meeples choose between all action spaces within the district of their population center, including national projects if available. Meeples will always choose the assignment with the highest Value integer. When more than one potential assignment are tied for the most value, the player with the highest influence in the region chooses which assignment is taken. Players continue in this manner until all meeples are assigned. When all meeples are assigned the Assignment Phase ends and the Production Phase begins.
-
-### Action Spaces
-Action Spaces are any space on the board which a government Worker, Meeple, or Agent can be assigned to. These spaces provide some effect or an action during the Production Phase when they have the appropriate units assigned to them.
-
-### Action Space Value Rules
-Productive action space values may degrade by one for every meeple placed on the action space, and may have a maximum capacity. Non-Productive action spaces may not degrade for every meeple placed on them, and may not have a maximum capacity. Some action spaces may have special value adjustments to increase their value in certain circumstances, such as when there is Social Unrest, or during the Planting and Harvesting times of the year. This may or may not be represented by icons on the spaces.
-
-Players may be able to increase the value (or effective or perceived value) of an action space or project through the allocation of additional funds, modifying the conditions, or other effects. Some specific player Agents may also be able to modify the effective value of an action space.
-
-Factions:
-* Purple = Nobles, Aristocracy, Landed Gentry
-* Gold = Capitalists, Bankers, Free Marketeers
-* Blue = Liberals, Moderates, Politicians
-* Green = Officers, Soldiers
-* Red = Unionists, Revolutionaries, Socialists
-* Black = Nationalists, Authoritarians, Bureaucrats
-* Grey = Disengaged Peasantry, Traditionalists
-
 ## INTRODUCTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
 
@@ -40,6 +14,15 @@ _The Galactic Empire is a vast, tyrannical regime that rules many systems throug
 ## COMPONENT LIST
 
 ## SETUP
+
+### Factions:
+* Purple = Nobles, Aristocracy, Landed Gentry
+* Gold = Capitalists, Bankers, Free Marketeers
+* Blue = Liberals, Moderates, Politicians
+* Green = Officers, Soldiers
+* Red = Unionists, Revolutionaries, Socialists
+* Black = Nationalists, Authoritarians, Bureaucrats
+* Grey = Disengaged Peasantry, Traditionalists
 
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
@@ -58,6 +41,22 @@ During the Assignment Phase, players assign their share of national assets to th
 Each player takes turns, one at a time, starting with the player who has the First Player token and proceeding to that player’s left. If you have any national assets in your pool on your turn, you assign one of them. To assign an asset, place it on any action space or map territory.
 
 You may not pass on your turn, but you may choose to stop assigning all assets for this round, even if you have national or personal assets in your pool. When a player chooses to stop assigning assets, or exhausts their supply of assets, for the rest of the round play skips to the next player who still has assignments to make. 
+
+### Population Centers
+The Nation Map has centers of population, such as cities. Each of these Population Centers have their own supply of generic population, referred to as meeples, which count as one unit of work during the Production Phase, in the same way as a government Worker unit. Meeples can only be assigned to action spaces or projects within the same district as that population center. Population size can rise if the population is healthy, or fall if calamities strike the populace.
+
+### Assigning Population
+At the beginning of each Assignment Phase, players activate each population center, one at a time, and determine an assignment for each meeple. Unlike government Workers, meeples choose their own assignments. 
+
+Meeples choose between all action spaces within the district of their population center, including national projects if available. Meeples will always choose the assignment with the highest Value integer. When more than one potential assignment are tied for the most value, the player with the highest influence in the region chooses which assignment is taken. Players continue in this manner until all meeples are assigned. When all meeples are assigned the Assignment Phase ends and the Production Phase begins.
+
+### Action Spaces
+Action Spaces are any space on the board which a government Worker, Meeple, or Agent can be assigned to. These spaces provide some effect or an action during the Production Phase when they have the appropriate units assigned to them.
+
+### Action Space Value Rules
+Productive action space values may degrade by one for every meeple placed on the action space, and may have a maximum capacity. Non-Productive action spaces may not degrade for every meeple placed on them, and may not have a maximum capacity. Some action spaces may have special value adjustments to increase their value in certain circumstances, such as when there is Social Unrest, or during the Planting and Harvesting times of the year. This may or may not be represented by icons on the spaces.
+
+Players may be able to increase the value (or effective or perceived value) of an action space or project through the allocation of additional funds, modifying the conditions, or other effects. Some specific player Agents may also be able to modify the effective value of an action space.
 
 ### 2. PRODUCTION PHASE
 During the Production Phase, players resolve the consumption of existing resources, the production of new resources, and the progress of special missions and national projects.
