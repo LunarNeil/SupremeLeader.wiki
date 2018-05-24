@@ -71,13 +71,11 @@ Players continue in this manner until all meeples are assigned. When all meeples
 Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
 
 ### 2. PRODUCTION PHASE
-During the Production Phase, players resolve the consumption of existing resources, the production of new resources, and the progress of special missions and national projects.
+Players resolve action space production and national consumption.
+
+During the Production Phase, players resolve action space effects, such as production, as well as consumption and progress made on national projects.
 
 Complete these steps in the following order:
-
-1. Advance Time: The player with the First Player token moves the Time Marker token to the next Time Track space. Each space on the Time Track specifies actions for the players to resolve that turn. Players must also add one progress token to any timed missions, events, or projects on the board.
-
-1. Tally Progress: Each project with adequate resources and labor gains a progress token now. If any missions, events, or projects have as many progress tokens as their time icon indicates, the completion effect occurs. Resolve those now, before taking any other actions.
 
 1. Markets?
 
@@ -87,11 +85,12 @@ Complete these steps in the following order:
 
 1. Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6.
 
-After deploying units, players begin a new game round starting with the Assignment Phase.
-
 ### 3. NEGOTIATION PHASE
 During this phase, players prepare for the next round by following these steps:
 
+1. Advance Time: The player with the First Player token moves the Time Marker token to the next Time Track space. Each space on the Time Track specifies actions for the players to resolve that turn. Players must also add one progress token to any timed missions, events, or projects on the board.
+
+1. Tally Progress: Each project with adequate resources and labor gains a progress token now. If any missions, events, or projects have as many progress tokens as their time icon indicates, the completion effect occurs. Resolve those now, before taking any other actions.
 * Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
 * Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
 1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
