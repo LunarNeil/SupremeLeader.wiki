@@ -38,7 +38,7 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete two distinct tasks. 
 
-* First, players must individually assign their share of national assets, such as government workers and transports, along with any personal assets they wish to commit, to action spaces on the Nation Map.
+* First, players must individually assign their share of national assets, such as government workers, along with any personal assets they wish to commit, to action spaces on the Nation Map.
 * Second, players must allocate the general population to available action spaces, according to the population rules explained below.
 
 When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
@@ -48,7 +48,7 @@ Starting with the player who holds the Active Player token, and proceeding clock
 
 Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
 
-When a player has exhausted their share of national assets, even if they have personal assets still in hand, their turn is over and they may not place additional assets for the Assignment Phase.
+If a player does not place an asset, personal or national, on their turn then they may not place additional assets for the remainder of the Assignment Phase.
 
 ### Step 2: Assign General Population
 Starting with most populous the District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
