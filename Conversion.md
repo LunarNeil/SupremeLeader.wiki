@@ -27,16 +27,22 @@ _The Galactic Empire is a vast, tyrannical regime that rules many systems throug
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* **Assignment Phase:** Players take turns placing assets on the board.
-* **Production Phase:** Players resolve consumption and production.
+* **Assignment Phase:** Players take turns moving assets to action spaces on the board.
+* **Production Phase:** Players resolve action space production and national consumption.
 * **Negotiation Phase:** Players negotiate to gain new assets for the next turn. 
 
 Each of these phases are explained in detail in the following sections.
 
 Players continue resolving game rounds until one faction has won the game as explained later.
 
-### 1. ASSIGNMENT PHASE
-During the Assignment Phase, players assign workers, agents, and the general population to action spaces on the board. Before proceeding to the Production Phase, players must assign all population to an action space.
+## 1. ASSIGNMENT PHASE
+During the Assignment Phase, players must complete two distinct tasks. First, players must individually assign their share of national assets, such as government workers and transports, along with any personal assets they wish to commit, to action spaces on the Nation Map. Second, players must allocate the general population to available action spaces, according to the population rules explained below. When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
+
+
+
+players activate each national District in order, one at a time, and move all units of general population, hereafter referred to as meeples, to action spaces within that same District. Meeples are assigned according to simple rules, explained below.
+
+assign workers, agents, and the general population to action spaces on the board. Before proceeding to the Production Phase, players must assign all population to an action space.
 
 ### Districts
 The Nation Map is divided up into several independent Districts, marked by a border, each of which include special resources, population centers, action spaces. Each District must have the population assigned to action spaces, but players only assign the population of one District at a time. Begin with the Capitol District and proceed, in order of rank, until all Districts have had all population assigned.
