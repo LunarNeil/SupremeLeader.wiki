@@ -39,6 +39,7 @@ Players continue resolving game rounds until one faction has won the game as exp
 During the Assignment Phase, players must complete two distinct tasks. 
 
 * First, players must individually assign their share of national assets, such as government workers, along with any personal assets they wish to commit, to action spaces on the Nation Map.
+
 * Second, players must allocate the general population to available action spaces, according to the population rules explained below.
 
 When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
