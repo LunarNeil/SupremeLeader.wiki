@@ -38,37 +38,36 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete two distinct tasks. 
 
-1. First, players must individually assign their share of national assets, such as government workers and transports, along with any personal assets they wish to commit, to action spaces on the Nation Map.
-1. Second, players must allocate the general population to available action spaces, according to the population rules explained below. When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
+* First, players must individually assign their share of national assets, such as government workers and transports, along with any personal assets they wish to commit, to action spaces on the Nation Map.
+* Second, players must allocate the general population to available action spaces, according to the population rules explained below.
+
+When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
 
 ### Step 1: Assign National and Personal Assets
+Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map.
 
+Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
 
-### Districts
-The Nation Map is divided up into several independent Districts, marked by a border, each of which include special resources, population centers, action spaces. Each District must have the population assigned to action spaces, but players only assign the population of one District at a time. Begin with the Capitol District and proceed, in order of rank, until all Districts have had all population assigned.
+When a player has exhausted their share of national assets, even if they have personal assets still in hand, their turn is over and they may not place additional assets for the Assignment Phase.
 
-### Population Centers
-The Nation Map has centers of population, such as cities. Each of these Population Centers have their own supply of generic population, referred to as meeples, which count as one unit of work during the Production Phase, in the same way as a government Worker unit. Unlike government Workers, meeples choose their own assignments. 
+### Step 2: Assign General Population
+Starting with most populous the District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
-Meeples can only be assigned to action spaces or projects within the same district as that population center. Population size can rise if the population is healthy, or fall if calamities strike the populace.
+When all Districts have had their populations assigned to action spaces for the day, the Assignment Phase ends and play proceeds to the Production Phase.
 
-Meeples choose between all action spaces within the district of their population center, including national projects if available. Meeples will always choose the assignment with the highest Value integer. When more than one potential assignment are tied for the most value, the player with the highest influence in the region chooses which assignment is taken. Players continue in this manner until all meeples are assigned. When all meeples are assigned the Assignment Phase ends and the Production Phase begins.
+### How to Assign Population
+The Nation Map is divided into Districts, marked by borders, each with a population center, like a city. Each of these Population Centers have a number of units of general population, referred to as meeples, which count as one unit of work during the Production Phase, in the same way as a government Worker unit. Unlike government Workers, meeples choose their own assignments.
 
-### Action Spaces
-Action Spaces are any space on the board which a government Worker, Meeple, or Agent can be assigned to. These spaces provide some effect or an action during the Production Phase when they have the appropriate units assigned to them.
+Meeples will always assign themselves to the highest value action space, of any tile, including national projects, within their District. Seasons, conditions, wages, and the presence of certain player agents modify the value of all action spaces on a given tile, and meeples take such conditions into account when calculating value.
 
-### Action Space Value Rules
-Productive action space values may degrade by one for every meeple placed on the action space, and may have a maximum capacity. Non-Productive action spaces may not degrade for every meeple placed on them, and may not have a maximum capacity. Some action spaces may have special value adjustments to increase their value in certain circumstances, such as when there is Social Unrest, or during the Planting and Harvesting times of the year. This may or may not be represented by icons on the spaces.
+Meeples cannot claim action spaces occupied by government workers or player agents. When a Meeple claims an action space, place the meeple on the indicated action space to indicate that it is occupied. Some action tiles indicate an unlimited population capacity. In these cases, when population would be assigned to that tile, place the meeple anywhere on that tile.
 
-Players may be able to increase the value (or effective or perceived value) of an action space or project through the allocation of additional funds, modifying the conditions, or other effects. Some specific player Agents may also be able to modify the effective value of an action space.
+If a meeple is presented with two equal value assignments the players decide where the meeple goes.
 
-### Special Assets
-Players may assign their special assets (agents and project markers) to the Active District, but only to the current Active District. When all population have been assigned that District is closed and players choose a new Active District to assign population and assets to. When all Districts have been activated and resolved, the Assignment Phase ends and proceeds to the Production Phase.
+Players continue in this manner until all meeples are assigned. When all meeples are assigned the Assignment Phase ends and the Production Phase begins.
 
-### Leftovers
-players activate each national District in order, one at a time, and move all units of general population, hereafter referred to as meeples, to action spaces within that same District. Meeples are assigned according to simple rules, explained below.
-
-assign workers, agents, and the general population to action spaces on the board. Before proceeding to the Production Phase, players must assign all population to an action space.
+### Population Counts
+Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
 
 ### 2. PRODUCTION PHASE
 During the Production Phase, players resolve the consumption of existing resources, the production of new resources, and the progress of special missions and national projects.
