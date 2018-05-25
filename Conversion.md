@@ -73,9 +73,15 @@ Population counts increase naturally over time if prosperity goals are met, but 
 ### 2. PRODUCTION PHASE
 Players resolve action space production and national consumption.
 
-During the Production Phase, players resolve action space effects, such as production, as well as consumption and progress made on national projects.
+During the Production Phase, players resolve action spaces, including production spaces, as well as national consumption and progress made on national projects.
 
-Complete these steps in the following order:
+Complete steps in the following order:
+
+1. Production Spaces: Tally labor input, then exchange an appropriate amount of production material, including wages, for product. Place products on the tile where they were produced.
+
+1. National Projects: Tally labor input, then place an appropriate number of progress tokens on the project tile.
+
+1. Markets?
 
 1. Markets?
 
