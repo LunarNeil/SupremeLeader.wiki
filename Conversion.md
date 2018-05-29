@@ -52,7 +52,7 @@ Players may not pass their turn, but they may choose to stop placing any assets 
 If a player does not place an asset, personal or national, on their turn then they may not place additional assets for the remainder of the Assignment Phase.
 
 ### Step 2: Assign General Population
-Starting with most populous the District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
+Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
 When all Districts have had their populations assigned to action spaces for the day, the Assignment Phase ends and play proceeds to the Production Phase.
 
@@ -73,23 +73,20 @@ Population counts increase naturally over time if prosperity goals are met, but 
 ### 2. PRODUCTION PHASE
 Players resolve action space production and national consumption.
 
-During the Production Phase, players resolve action spaces, including production spaces, as well as national consumption and progress made on national projects.
+During the Production Phase, players resolve the effect of action spaces, including production spaces, as well as update national morale and national consumption.
 
-Complete steps in the following order:
+### Step 1: Resolve Action Spaces
+Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
 
-1. Production Spaces: Tally labor input, then exchange an appropriate amount of production material, including wages, for product. Place products on the tile where they were produced.
+To resolve an Action Tile, discard an appropriate amount of required resources, including wages and labor, to activate the Action Tile effect. If the Tile generates an output, such as influence cubes or a manufactured product, place the output on the tile and repeat the action until no new outputs can be placed. Leave new products, including vehicles and influence cubes, on the tile where they were produced this turn.
 
-1. National Projects: Tally labor input, then place an appropriate number of progress tokens on the project tile.
+Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
 
-1. Markets?
+### Step 2: Resolve Consumption
+Starting with the most populous District, and proceeding in order of population, players tally current population and discard the appropriate amount of consumption resources, following the rules for population consumption given below. 
 
-1. Markets?
-
-1. Resource Usage: Each population center (towns, cities) and production center (farm, labor camp, national project, or factory) consumes resources now. Production centers that consume adequate resources (money, labor) may produce assets, up to their production maximum. Population centers that cannot consume adequate resources will lose loyalty, resolve that and all resulting effects now.
-
-1. Calculate Profits: Each production center or marketplace has their profits calculated now. If any player-controlled businesses, markets, banks, or production facilities have generated profits, collect those funds now. If any non-player private enterprises have generated profits this turn, allocate those funds to the appropriate leaders now as well. Profits from state activities are moved to the treasury. 
-
-1. Deploy Units: Starting with the Rebel player, each player slides all units one space down his build queue (toward his edge of the board). Any units that slide from the “1” space off the board are ready to be deployed. The player deploys these units (places them) in systems that have his loyalty or subjugation markers. Each player can deploy a maximum of two units in each system. Resource Icons and Number Recruit Icon on the Track Build Icon on the Track The Rebel player may build units from, and deploy units in, the “Rebel Base” space as if it were a system. Systems that contain an opponent’s unit or a sabotage marker cannot build units during step 5 nor deploy units during step 6.
+### Step 2: Resolve Unrest
+Starting with the District that has the highest unrest, allocate all new unrest markers to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ### 3. NEGOTIATION PHASE
 During this phase, players prepare for the next round by following these steps:
