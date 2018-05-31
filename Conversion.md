@@ -114,7 +114,7 @@ Players continue in this manner until all meeples are assigned. When all meeples
 ### Population Counts
 Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
 
-### 3. PRODUCTION PHASE
+## 3. PRODUCTION PHASE
 During the Production Phase, players resolve the effect of action spaces, including production spaces, as well as update national morale and national consumption.
 
 ### Step 1: Resolve Action Spaces
