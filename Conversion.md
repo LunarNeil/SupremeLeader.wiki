@@ -131,34 +131,11 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
-The Imperial player immediately wins the game if he
-conquers the Rebel base’s system (e.g., there is an
-Imperial unit in the system and there are no Rebel units).
-This is such a major setback to the Rebellion that it
-ensures Imperial dominance.
-The Rebel player immediately wins the game if the
-reputation marker and time marker are in the same space
-of the time track. The Rebels garner enough sympathy
-and reputation within the galaxy to set the decline of the
-Empire into motion.
-The most common way for the Rebels to gain reputation
-is from objective cards.
-OBJECTIVE CARDS
-The Rebel player begins the game with one objective card
-and draws one more during each Refresh Phase.
-The Rebel player may play an
-objective card from his hand if he
-has fulfilled the card’s requirement
-at the specified time.
-He discards the card and gains the
-reputation shown in the top-left
-corner of the card. He moves the
-reputation marker that number of
-spaces toward the time marker.
-Only one objective can be played
-during each combat and each
-Refresh Phase.
+The Imperial player immediately wins the game if he conquers the Rebel base’s system (e.g., there is an Imperial unit in the system and there are no Rebel units). This is such a major setback to the Rebellion that it ensures Imperial dominance. The Rebel player immediately wins the game if the reputation marker and time marker are in the same space of the time track. The Rebels garner enough sympathy and reputation within the galaxy to set the decline of the Empire into motion. The most common way for the Rebels to gain reputation is from objective cards. 
 
+### OBJECTIVE CARDS
+The Rebel player begins the game with one objective card and draws one more during each Refresh Phase. The Rebel player may play an objective card from his hand if he has fulfilled the card’s requirement at the specified time. He discards the card and gains the reputation shown in the top-left corner of the card. He moves the reputation marker that number of
+spaces toward the time marker. Only one objective can be played during each combat and each Refresh Phase.
 
 #### Dumpbox
 To activate a system, the player takes one leader from his leader pool and places it in any system. When a system is activated, he can move any of his ships from adjacent systems to the activated system. A player cannot move units out of a system that already contains one of his faction’s leaders.
