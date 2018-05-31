@@ -36,15 +36,9 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players must tally up and appropriately allocate all new political capital, and make all necessary adjustments to faction political power. Players must also use this time to access the National Markets, advocate for National Policies, and exercise the power of their offices (if any) by voting, approving plans, or issuing orders to units.
+During the Negotiation Phase, players must tally up and appropriately allocate all political capital, and make all necessary adjustments to faction political power. Players must also use this time to access the National Markets, advocate for National Policies, and exercise the power of their offices (if any) by voting, approving plans, or issuing orders to units.
 
-Players must communicate with each other to discuss tactics and strategy, form alliances, and share intelligence or spread disinformation about mutual adversaries. Negotiations may be made public or kept private. Players are not bound to anything they say or promise during this period, and no agreements of any sort are enforceable.
-
-1. Advance Time: The player with the First Player token moves the Time Marker token to the next Time Track space. Each space on the Time Track specifies actions for the players to resolve that turn. Players must also add one progress token to any timed missions, events, or projects on the board.
-
-1. Tally Progress: Each project with adequate resources and labor gains a progress token now. If any missions, events, or projects have as many progress tokens as their time icon indicates, the completion effect occurs. Resolve those now, before taking any other actions.
-* Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
-* Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
+Players must communicate with each other to discuss tactics and strategy for the next turn, form political alliances, share intelligence or political capital or resources, and spread disinformation about mutual adversaries. Negotiations may be made public or kept private. Players are not bound to any agreements or promises made during this period of open negotiation, and no agreements of any sort are enforceable by game rules, though some contracts may be enforceable within the fictional legal framework of The Nation.
 
 1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
 
@@ -80,22 +74,27 @@ After a player declares where he is attempting a mission, his opponent has a cha
 Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
 
 ## 2. ASSIGNMENT PHASE
-During the Assignment Phase, players must complete two distinct tasks. 
+During the Assignment Phase, players must complete three distinct tasks. 
 
-* First, players must individually assign their share of national assets, such as government workers, along with any personal assets they wish to commit, to action spaces on the Nation Map.
+* First, players must advance the time tracker by one. If any time sensitive event expires as a result, resolve all effects now, before taking other actions.
 
-* Second, players must allocate the general population to available action spaces, according to the population rules explained below.
+* Second, players must individually assign their share of national assets, such as government workers, along with any personal assets they wish to commit, to action spaces on the Nation Map.
+
+* Third, players must allocate the general population to available action spaces, according to the population rules explained below.
 
 When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
 
-### Step 1: Assign National and Personal Assets
+### Step 1: Advance Time Tracker
+The player who holds the Active Player token moves the Time Tracker token to the next calendar space. If any time sensitive events are in play, put an appropriate progress marker on the event to mark the passage of time. If this new progress marker satisfies the completion requirements of the event, resolve the effect of the event now before proceeding.
+
+### Step 2: Assign National and Personal Assets
 Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map.
 
 Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
 
 If a player does not place an asset, personal or national, on their turn then they may not place additional assets for the remainder of the Assignment Phase.
 
-### Step 2: Assign General Population
+### Step 3: Assign General Population
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
 When all Districts have had their populations assigned to action spaces for the day, the Assignment Phase ends and play proceeds to the Production Phase.
