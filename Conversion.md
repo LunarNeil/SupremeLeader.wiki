@@ -35,7 +35,7 @@ Each of these phases are explained in detail in the following sections.
 
 Players continue resolving game rounds until one faction has won the game as explained later.
 
-### 1. NEGOTIATION PHASE
+## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players must tally up and appropriately allocate all new political capital, and make all necessary adjustments to faction political power. Players must also use this time to access the National Markets, advocate for National Policies, and exercise the power of their offices (if any) by voting, approving plans, or issuing orders to units.
 
 Players must communicate with each other to discuss tactics and strategy, form alliances, and share intelligence or spread disinformation about mutual adversaries. Negotiations may be made public or kept private. Players are not bound to anything they say or promise during this period, and no agreements of any sort are enforceable.
@@ -45,22 +45,20 @@ Players must communicate with each other to discuss tactics and strategy, form a
 1. Tally Progress: Each project with adequate resources and labor gains a progress token now. If any missions, events, or projects have as many progress tokens as their time icon indicates, the completion effect occurs. Resolve those now, before taking any other actions.
 * Activate a System: Use a leader from his leader pool to move units on the game board and possibly start combat.
 * Reveal a Mission: Use a leader on a mission card to reveal the card’s ability.
+
 1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
+
 2. Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
+
 3 . Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
+
 4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
 
 I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
 
 A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
 
-Finding the Rebel Base
-After Imperial ground units move into a system, the Rebel player must declare whether the Rebel base is in that system.
-
-If the Rebel base is in that system, the Rebel player must reveal the base before resolving a combat. Rules for revealing the Rebel base are explained in detail later.
-
-REVEALING A MISSION
-
+### REVEALING A MISSION
 To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud. 
 
 Most mission cards instruct the player to “attempt” or “resolve” the mission in a system. He must declare the system in which he is attempting the mission, but he does not make any other decisions at this time. Then he places his leader in the declared system. For example, if the card reads “Attempt in any system,” the player would immediately take the leader from this mission card and place it in any system on the game board. Important: If a mission is attempted or resolved in the “Rebel Base” space, the leader is placed in the “Rebel Base” space of the game board and not in the system where the Rebel base is hidden.
@@ -72,33 +70,14 @@ Missions use two different terms that dictate the outcome of the card:
 
 Important: After using a starting mission card, the player returns the card to his hand. All other mission cards are discarded after use. 
 
-Opposing a Mission
-
+### Opposing a Mission
 After a player declares where he is attempting a mission, his opponent has a chance to send one leader from his leader pool to oppose that mission. An opposing leader is placed in the system where the mission is being attempted. If both players have a leader in the system, the mission is opposed. Both players roll dice to determine whether the mission succeeds or fails. Each player rolls dice (of any color) equal to the combined number of skill icons on all of his leaders in the system. He rolls dice only for skill icons that match the mission’s skill requirement. Each 󲅐 and 󲅒 rolled is one success. Each 󲅑 rolled is two successes. If the player attempting the mission rolls more successes than his opponent, the mission succeeds and he performs the “If successful” ability on the card. If he rolls equal to or fewer successes than his opponent, the mission fails and he does not perform the ability on the card.
 
-Other Mission Rules:
-
+### Other Mission Rules:
 * When a mission is attempted “against a leader,” it is attempted in that leader’s system.
 *  Some mission cards have a leader’s image below the skill requirement. 
 
 Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
-
-Players resolve action space production and national consumption.
-
-During the Production Phase, players resolve the effect of action spaces, including production spaces, as well as update national morale and national consumption.
-
-### Step 1: Resolve Action Spaces
-Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
-
-To resolve an Action Tile, discard an appropriate amount of required resources, including wages and labor, to activate the Action Tile effect. If the Tile generates an output, such as influence cubes or a manufactured product, place the output on the tile and repeat the action until no new outputs can be placed. Leave new products, including vehicles and influence cubes, on the tile where they were produced this turn.
-
-Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
-
-### Step 2: Resolve Consumption
-Starting with the most populous District, and proceeding in order of population, players tally current population and discard the appropriate amount of consumption resources, following the rules for population consumption given below. 
-
-### Step 2: Resolve Unrest
-Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete two distinct tasks. 
