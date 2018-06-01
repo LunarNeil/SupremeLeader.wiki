@@ -40,15 +40,15 @@ During the Negotiation Phase, players must tally up and appropriately allocate a
 
 Players must communicate with each other to discuss tactics and strategy for the next turn, form political alliances, share intelligence or political capital or resources, and spread disinformation about mutual adversaries. Negotiations may be made public or kept private. Players are not bound to any agreements or promises made during this period of open negotiation, and no agreements of any sort are enforceable by game rules, though some contracts may be enforceable within the fictional legal framework of The Nation.
 
-1 . Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
+1. Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
 
-2. Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
+1. Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
 
-3 . Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
+1. Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
 
-4 . Draw Objective: The Rebel player draws one objective card and adds it to his hand.
+1. Draw Objective: The Rebel player draws one objective card and adds it to his hand.
 
-I. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
+1. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
 
 A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
 
