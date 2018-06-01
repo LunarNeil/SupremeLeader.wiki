@@ -2,7 +2,7 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
 
 ## GAME OVERVIEW
-In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
+In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight tto win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
 _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
 
@@ -39,6 +39,18 @@ Players continue resolving game rounds until one faction has won the game as exp
 During the Negotiation Phase, players must tally up and appropriately allocate all political capital, and make all necessary adjustments to faction political power. Players must also use this time to access the National Markets, advocate for National Policies, and exercise the power of their offices (if any) by voting, approving plans, or issuing orders to units.
 
 Players must communicate with each other to discuss tactics and strategy for the next turn, form political alliances, share intelligence or political capital or resources, and spread disinformation about mutual adversaries. Negotiations may be made public or kept private. Players are not bound to any agreements or promises made during this period of open negotiation, and no agreements of any sort are enforceable by game rules, though some contracts may be enforceable within the fictional legal framework of The Nation.
+
+1. Open Markets
+
+1. Divvy Political Capital
+
+1. Claim Political Offices
+
+1. Propose/Pass Legislation
+
+1. Negotiate
+
+1. Discuss Strategy
 
 1. Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
 
