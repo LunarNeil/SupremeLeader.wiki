@@ -40,7 +40,7 @@ During the Negotiation Phase, players must tally up and appropriately allocate a
 
 Players must communicate with each other to discuss tactics and strategy for the next turn, form political alliances, share intelligence or political capital or resources, and spread disinformation about mutual adversaries. Negotiations may be made public or kept private. Players are not bound to any agreements or promises made during this period of open negotiation, and no agreements of any sort are enforceable by game rules, though some contracts may be enforceable within the fictional legal framework of The Nation.
 
-1. Open Markets
+1. Black Markets
 
 1. Divvy Political Capital
 
@@ -136,7 +136,7 @@ To resolve an Action Tile, discard an appropriate amount of required resources, 
 Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
 
 ### Step 2: Resolve Consumption
-Starting with the most populous District, and proceeding in order of population, players tally current population and discard the appropriate amount of consumption resources, following the rules for population consumption given below. 
+Starting with the most populous District, and proceeding in order of population, players tally current population and discard the appropriate amount of consumption resources, following the rules for population consumption given below. Keep in mind, players must use the open market rates when handling consumption. 
 
 ### Step 2: Resolve Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
