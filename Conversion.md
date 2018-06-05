@@ -36,54 +36,15 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players must tally up and appropriately allocate all political capital, and make all necessary adjustments to faction political power. Players must also use this time to access the National Markets, advocate for National Policies, and exercise the power of their offices (if any) by voting, approving plans, or issuing orders to units.
+During the Negotiation Phase, players must communicate with each other to discuss strategy, share intelligence, spread disinformation, and rally political support for which national policies to enact at the end of this phase.
 
-Players must communicate with each other to discuss tactics and strategy for the next turn, form political alliances, share intelligence or political capital or resources, and spread disinformation about mutual adversaries. Negotiations may be made public or kept private. Players are not bound to any agreements or promises made during this period of open negotiation, and no agreements of any sort are enforceable by game rules, though some contracts may be enforceable within the fictional legal framework of The Nation.
+These policy decisions will determine what share of National Assets each player begins the next phase with, as well as change the apportionment of awards and penalties between the various interest groups, industries, and political factions of the Nation.
 
-1. Black Markets
+The Negotiation Phase is also when players collect, wager, or trade Influence tokens to shift the political power balance in the Nation.
 
-1. Divvy Political Capital
+Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. Players are not bound to any agreements or promises made during this period of "back-room" negotiation, except those enforceable through the in-fiction laws of the Nation.
 
-1. Claim Political Offices
-
-1. Propose/Pass Legislation
-
-1. Negotiate
-
-1. Discuss Strategy
-
-1. Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
-
-1. Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
-
-1. Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
-
-1. Draw Objective: The Rebel player draws one objective card and adds it to his hand.
-
-1. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
-
-A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
-
-### REVEALING A MISSION
-To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud. 
-
-Most mission cards instruct the player to “attempt” or “resolve” the mission in a system. He must declare the system in which he is attempting the mission, but he does not make any other decisions at this time. Then he places his leader in the declared system. For example, if the card reads “Attempt in any system,” the player would immediately take the leader from this mission card and place it in any system on the game board. Important: If a mission is attempted or resolved in the “Rebel Base” space, the leader is placed in the “Rebel Base” space of the game board and not in the system where the Rebel base is hidden.
-
-Missions use two different terms that dictate the outcome of the card: 
-
-* The term resolve means that the card’s ability automatically occurs and cannot be opposed.
-* The term attempt means that the card’s ability is only performed if the mission succeeds. The mission will automatically succeed unless it is opposed by an opponent’s leader, which is explained below.
-
-Important: After using a starting mission card, the player returns the card to his hand. All other mission cards are discarded after use. 
-
-### Opposing a Mission
-After a player declares where he is attempting a mission, his opponent has a chance to send one leader from his leader pool to oppose that mission. An opposing leader is placed in the system where the mission is being attempted. If both players have a leader in the system, the mission is opposed. Both players roll dice to determine whether the mission succeeds or fails. Each player rolls dice (of any color) equal to the combined number of skill icons on all of his leaders in the system. He rolls dice only for skill icons that match the mission’s skill requirement. Each 󲅐 and 󲅒 rolled is one success. Each 󲅑 rolled is two successes. If the player attempting the mission rolls more successes than his opponent, the mission succeeds and he performs the “If successful” ability on the card. If he rolls equal to or fewer successes than his opponent, the mission fails and he does not perform the ability on the card.
-
-### Other Mission Rules:
-* When a mission is attempted “against a leader,” it is attempted in that leader’s system.
-*  Some mission cards have a leader’s image below the skill requirement. 
-
-Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
+Some optional national laws allow players to enforce special rules for the Negotiation Phase, a variant which is discussed below.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
@@ -164,3 +125,48 @@ resolve political tasks, such as revealing completed missions, resolving outrage
 To assign an agent to an intrigue mission, the player takes an event card from their hand and places it facedown near their character card. They can then allocate, as normal for other asset assignments, agents and resources from their asset pool and place them on top of that card.
 
 Event cards have a skill and time requirements indicated in the upper left hand corner of the card. These are explained in detail later, in the “What are Skills?” sidebar. Once these requirements are met, a player can reveal that event card at any time during the Negotiation phase, putting the new event into play.
+
+1. Black Markets
+
+1. Divvy Political Capital
+
+1. Claim Political Offices
+
+1. Propose/Pass Legislation
+
+1. Negotiate
+
+1. Discuss Strategy
+
+1. Retrieve Leaders: Each player takes all of his leaders from the game board and returns them to his leader pool. If a leader is still on a mission card, it returns to the leader pool, and the card returns to the player’s hand.
+
+1. Draw Missions: Each player draws two mission cards and, if there are more than 10 cards in his hand, he discards down to 10 cards.
+
+1. Launch Probe Droids: The Imperial player draws two probe cards. Each probe card shows one system where the Rebel base is not located. The Imperial player keeps these cards secret.
+
+1. Draw Objective: The Rebel player draws one objective card and adds it to his hand.
+
+1. Recruit Icon: Each player draws two cards from his action deck, chooses one leader shown on either card, and places that leader in his leader pool. When playing your first game, the abilities on both cards are ignored and the cards are returned to the game box.
+
+A player can pass at any time. After a player has passed, his turn is skipped for the rest of the Command Phase. After all players have passed, players proceed to the Refresh Phase.
+
+### REVEALING A MISSION
+To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud. 
+
+Most mission cards instruct the player to “attempt” or “resolve” the mission in a system. He must declare the system in which he is attempting the mission, but he does not make any other decisions at this time. Then he places his leader in the declared system. For example, if the card reads “Attempt in any system,” the player would immediately take the leader from this mission card and place it in any system on the game board. Important: If a mission is attempted or resolved in the “Rebel Base” space, the leader is placed in the “Rebel Base” space of the game board and not in the system where the Rebel base is hidden.
+
+Missions use two different terms that dictate the outcome of the card: 
+
+* The term resolve means that the card’s ability automatically occurs and cannot be opposed.
+* The term attempt means that the card’s ability is only performed if the mission succeeds. The mission will automatically succeed unless it is opposed by an opponent’s leader, which is explained below.
+
+Important: After using a starting mission card, the player returns the card to his hand. All other mission cards are discarded after use. 
+
+### Opposing a Mission
+After a player declares where he is attempting a mission, his opponent has a chance to send one leader from his leader pool to oppose that mission. An opposing leader is placed in the system where the mission is being attempted. If both players have a leader in the system, the mission is opposed. Both players roll dice to determine whether the mission succeeds or fails. Each player rolls dice (of any color) equal to the combined number of skill icons on all of his leaders in the system. He rolls dice only for skill icons that match the mission’s skill requirement. Each 󲅐 and 󲅒 rolled is one success. Each 󲅑 rolled is two successes. If the player attempting the mission rolls more successes than his opponent, the mission succeeds and he performs the “If successful” ability on the card. If he rolls equal to or fewer successes than his opponent, the mission fails and he does not perform the ability on the card.
+
+### Other Mission Rules:
+* When a mission is attempted “against a leader,” it is attempted in that leader’s system.
+*  Some mission cards have a leader’s image below the skill requirement. 
+
+Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
