@@ -36,15 +36,19 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players must communicate with each other to discuss strategy, share intelligence, spread disinformation, and rally political support for which national policies to enact at the end of this phase.
+During the Negotiation Phase, players must communicate with each other to rally political support for national policies to enact at the end of this phase. These policy decisions will determine what objectives are set before the government, and share of National Assets each player begins the next phase with.
 
-These policy decisions will determine what share of National Assets each player begins the next phase with, as well as change the apportionment of awards and penalties between the various interest groups, industries, and political factions of the Nation.
+
+
+ as well as change the apportionment of awards and penalties between the various interest groups, industries, and political factions of the Nation.
+
+Players are not bound to any informal agreements or promises made during this period of "back-room" negotiation. Players who enter into formal contracts can enforce them through the in-fiction laws of the Nation.
+
+Some optional national laws allow players to enforce special rules for the Negotiation Phase, a variant which is discussed below.
 
 The Negotiation Phase is also when players collect, wager, or trade Influence tokens to shift the political power balance in the Nation.
 
-Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. Players are not bound to any agreements or promises made during this period of "back-room" negotiation, except those enforceable through the in-fiction laws of the Nation.
-
-Some optional national laws allow players to enforce special rules for the Negotiation Phase, a variant which is discussed below.
+Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. 
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
