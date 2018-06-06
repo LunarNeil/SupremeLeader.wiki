@@ -36,19 +36,17 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players must communicate with each other to rally political support for national policies to enact at the end of this phase. These policy decisions will determine what objectives are set before the government, and share of National Assets each player begins the next phase with.
+During the Negotiation Phase, players step away from the table to share information before returning to take part in two collaborative tasks at the end of the negotiation period: first, the claiming of power tokens, and second, the passing of one or more national policies.
 
+National Policies determine how national assets, such as work teams and funds, are distributed. Policies may also add national objectives, change rules, or alter the number or distribution of political power tokens.
 
+Policies can only be enacted once their high political capital requirements have been met. In practice, this requires players to pool political resources to ensure the passage of needed legislation, and players are free to use whatever deals or agreements they choose to build a sufficient consensus for passage.
 
- as well as change the apportionment of awards and penalties between the various interest groups, industries, and political factions of the Nation.
+Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. Players are not bound to any agreements made during the Negotiation phase. However, once a policy has been enacted, the terms of the policy will remain in effect until resolved.
 
-Players are not bound to any informal agreements or promises made during this period of "back-room" negotiation. Players who enter into formal contracts can enforce them through the in-fiction laws of the Nation.
+Failure to pass legislation means the game proceeds to the next Assignment phase without new policies.
 
-Some optional national laws allow players to enforce special rules for the Negotiation Phase, a variant which is discussed below.
-
-The Negotiation Phase is also when players collect, wager, or trade Influence tokens to shift the political power balance in the Nation.
-
-Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. 
+When the time runs out, or all business is complete, play continues to the Assignment Phase.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
