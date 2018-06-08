@@ -36,11 +36,18 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players step away from the table to share information and make deals before returning to take part the collaborative effort of passing of one or more national policies to address state concerns for the health of the nation.
+During the Negotiation Phase, players step away from the table to share information and strategies before returning to vote on one or more National Policies to adopt for the upcoming turn.
 
-National Policies determine how national assets, such as work teams and funds, are distributed. Policies may also add national objectives, change rules, or alter the number or distribution of political power tokens.
+National Policies are government objectives. Policies will have an activation effect, with a list conditions needed to activate the policy, and may also have a continuing effect for the duration they are adopted.
 
-Policies can only be enacted once their high political capital requirements have been met. In practice, this requires players to pool political resources to ensure the passage of needed legislation, and players are free to use whatever deals or agreements they choose to build a sufficient consensus for passage.
+All policies have an impact on popular support, with some factions favoring policies that cause others outrage. Some policies may provide an award for leaders for proposing or blocking passage.
+
+Some policies mandate that the players follow special rules, or allocate national assets in a specific way.
+
+### Policy Passage
+Policies can only be adopted with the approval of the Head of State, but drafting policy proposals is the responsibility of the many state appointments, and the right to choose which policies are funded lies with the Parliament.
+
+National Policies can only be enacted once their political capital requirements have been met. When no individual leader has enough political capital to force the passage of a policy on their own, players will be required to pool political resources to ensure the passage of needed legislation. Players are free to use whatever deals or agreements they choose to build a sufficient consensus for passage.
 
 Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. Players are not bound to any agreements made during the Negotiation phase. However, once a policy has been enacted, the terms of the policy will remain in effect until resolved.
 
