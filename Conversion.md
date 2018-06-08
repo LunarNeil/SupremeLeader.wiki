@@ -36,7 +36,7 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players step away from the table to share information before returning to take part in two collaborative tasks at the end of the negotiation period: first, the claiming of power tokens, and second, the passing of one or more national policies.
+During the Negotiation Phase, players step away from the table to share information and make deals before returning to take part the collaborative effort of passing of one or more national policies to address state concerns for the health of the nation.
 
 National Policies determine how national assets, such as work teams and funds, are distributed. Policies may also add national objectives, change rules, or alter the number or distribution of political power tokens.
 
