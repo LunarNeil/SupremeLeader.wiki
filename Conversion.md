@@ -38,7 +38,7 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table to share information and strategies before returning to vote on one or more National Policies to adopt for the upcoming turn.
 
-National Policies are government objectives. Policies will have a list conditions needed to activate the policy, with an effect that occurs once these conditions are met, and may also have a continuing effect for the duration they are adopted.
+National Policies are government objectives. Policies list conditions needed to activate the policy, with an effect that occurs once these conditions are met, and may also have a continuing effect for the duration they are adopted.
 
 Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy for their departments may face political retribution from backers and superiors, including the head of state. 
 
