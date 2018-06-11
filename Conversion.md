@@ -40,7 +40,7 @@ During the Negotiation Phase, players step away from the table to share informat
 
 National Policies are new objectives for the government. Once adopted and successfully implemented, policies will create a special effect, and may even carry an effect for the duration they remain in play, regardless of their implementation. Some policies mandate that the players follow special rules, or allocate national assets in a specific way
 
-Policies can only be adopted by the Head of State, but proposing and implementing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage of policy by using their personal influence to suggest policy to cabinet ministers, secure parliamentary votes, or tip the scales of royal approval.
+Policies can only be adopted by the Head of State, but proposing and implementing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage and implementation of policy by using their personal influence to suggest policy changes to cabinet ministers, to secure parliamentary votes, or to tip the scales of royal approval.
 
 Policies list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any leader to satisfy, requiring leaders to collaborate and pool resources.
 
