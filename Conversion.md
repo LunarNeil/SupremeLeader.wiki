@@ -44,9 +44,9 @@ Policies can only be adopted by the Head of State, but proposing and implementin
 
 Policies list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any individual leader to satisfy, requiring leaders to negotiate and pool resources.
 
-Failure to pass legislation means the game proceeds to the next Assignment phase without new policies. Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy for their departments may face political retribution from backers and superiors, including the head of state. 
+Failure to pass legislation means the game proceeds to the next Assignment phase without new policies. Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy may face political retribution from backers and superiors, including the head of state. 
 
-All policies will impact the morale of one or more political factiond. Some policies confer an award to leaders for proposing or blocking passage.
+All policies will impact the morale of one or more political factions. Some policies confer an award to leaders for proposing or blocking passage or implementation. 
 
 When the Negotiation timer runs out, or all business is complete, play continues to the Assignment Phase.
 
