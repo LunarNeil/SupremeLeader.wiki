@@ -36,7 +36,7 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players step away from the table to share information and strategies before returning to vote on one or more National Policies to adopt for the upcoming turn.
+During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
 National Policies are government objectives. Policies list conditions needed to activate the policy, with an effect that occurs once these conditions are met, and may also have a continuing effect for the duration they are adopted.
 
