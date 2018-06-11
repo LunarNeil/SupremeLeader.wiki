@@ -38,17 +38,17 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
+Policies can only be adopted by the Head of State, but drafting policy proposals for consideration is the responsibility of the cabinet level appointments. 
+
 National Policies are government objectives. Policies list conditions needed to activate the policy, with an effect that occurs once these conditions are met, and may also have a continuing effect for the duration they are adopted.
 
 Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy for their departments may face political retribution from backers and superiors, including the head of state. 
 
-All policies have supporters and detractors, and adopting policy will have an impact on support from these groups. Some policies confer an award to leaders for proposing or blocking passage.
+All policies will impact the morale of one or more political factiond. Some policies confer an award to leaders for proposing or blocking passage.
 
 Some policies mandate that the players follow special rules, or allocate national assets in a specific way.
 
 ### Adopting National Policy
-Policies can only be adopted by the Head of State, but drafting policy proposals for consideration is the responsibility of the cabinet level appointments. 
-
 Policies with high influence costs may be beyond the political capital of an individual leader, and to secure passage the leader will be required to pool resources with other leaders. 
 
 Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. Players are not bound to any agreements made during the Negotiation phase. However, once a policy has been enacted, the terms of the policy will remain in effect until resolved.
