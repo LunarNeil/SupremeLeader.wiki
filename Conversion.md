@@ -42,7 +42,7 @@ National Policies are new objectives for the government. Once adopted and succes
 
 Policies can only be adopted by the Head of State, but proposing and implementing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage and implementation of policy by using their personal influence to suggest policy changes to cabinet ministers, to secure parliamentary votes, or to tip the scales of royal approval.
 
-Policies list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any leader to satisfy, requiring leaders to collaborate and pool resources.
+Policies list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any individual leader to satisfy, requiring leaders to negotiate and pool resources.
 
 Failure to pass legislation means the game proceeds to the next Assignment phase without new policies. Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy for their departments may face political retribution from backers and superiors, including the head of state. 
 
