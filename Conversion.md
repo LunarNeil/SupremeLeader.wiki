@@ -46,8 +46,8 @@ All policies have supporters and detractors, and adopting policy will have an im
 
 Some policies mandate that the players follow special rules, or allocate national assets in a specific way.
 
-### Policy Passage
-Policies can only be adopted by the Head of State, but drafting policy proposals is the responsibility of the many state appointments and ministry officials.
+### Adopting National Policy
+Policies can only be adopted by the Head of State, but drafting policy proposals for consideration is the responsibility of the cabinet level appointments. 
 
 Policies with high influence costs may be beyond the political capital of an individual leader, and to secure passage the leader will be required to pool resources with other leaders. 
 
