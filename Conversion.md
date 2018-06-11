@@ -38,7 +38,7 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
-Policies can only be adopted by the Head of State, but drafting policy proposals for consideration is the responsibility of the cabinet level appointments. 
+Policies can only be adopted by the Head of State, but drafting policy proposals for consideration is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage of policy by using their influence to suggest policy to cabinet ministers, secure parliamentary votes, or tip the scales of royal approval.
 
 National Policies are government objectives. Policies list conditions needed to activate the policy, with an effect that occurs once these conditions are met, and may also have a continuing effect for the duration they are adopted.
 
