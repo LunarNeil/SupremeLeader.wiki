@@ -38,24 +38,20 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
-Policies can only be adopted by the Head of State, but drafting policy proposals for consideration is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage of policy by using their influence to suggest policy to cabinet ministers, secure parliamentary votes, or tip the scales of royal approval.
+National Policies are new objectives for the government. Once adopted and successfully implemented, policies will create a special effect, and may even carry an effect for the duration they remain in play, regardless of their implementation. Some policies mandate that the players follow special rules, or allocate national assets in a specific way
 
-National Policies are government objectives. Policies list conditions needed to activate the policy, with an effect that occurs once these conditions are met, and may also have a continuing effect for the duration they are adopted.
+Policies can only be adopted by the Head of State, but proposing and implementing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage of policy by using their personal influence to suggest policy to cabinet ministers, secure parliamentary votes, or tip the scales of royal approval.
 
-Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy for their departments may face political retribution from backers and superiors, including the head of state. 
+Policies list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any leader to satisfy, requiring leaders to collaborate and pool resources.
+
+Failure to pass legislation means the game proceeds to the next Assignment phase without new policies. Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy for their departments may face political retribution from backers and superiors, including the head of state. 
 
 All policies will impact the morale of one or more political factiond. Some policies confer an award to leaders for proposing or blocking passage.
 
-Some policies mandate that the players follow special rules, or allocate national assets in a specific way.
+When the Negotiation timer runs out, or all business is complete, play continues to the Assignment Phase.
 
-### Adopting National Policy
-Policies with high influence costs may be beyond the political capital of an individual leader, and to secure passage the leader will be required to pool resources with other leaders. 
-
-Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to secure the policies they prefer. Negotiations may be made public or kept private. Players are not bound to any agreements made during the Negotiation phase. However, once a policy has been enacted, the terms of the policy will remain in effect until resolved.
-
-Failure to pass legislation means the game proceeds to the next Assignment phase without new policies.
-
-When the time runs out, or all business is complete, play continues to the Assignment Phase.
+### Making Deals 
+Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to achieve their goals. Negotiations may be made public or kept private. Players are not bound to any agreements made during the Negotiation phase. However, once a policy has been enacted, the terms of the policy will remain in effect until resolved.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
