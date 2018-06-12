@@ -38,31 +38,16 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
-National Policy is how the government distributes national assets and sets national objectives before the Assignment Phase. Policies also create an effect once they are successfully implemented by the government. Some may even carry an effect, positive or negative, for the duration they remain in play, regardless of their implementation.
-
-These special effects make policy choice an important element of national strategy, and players must use all their influence to effect the passage and implementation of national policy that is beneficial to them and a hindrance to their rivals. 
+Players are not bound to any agreements made during the Negotiation phase. Negotiations may be made public or kept private. Players may use any tactics they choose to secure the support they desire.
 
 When the Negotiation timer runs out, or all business is complete, play continues to the Assignment Phase.
-
-### Adopting and Implementing National Policy
-Policies can only be adopted by the Head of State, but proposing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage of policy by using their personal influence against their rivals and in support of their allies.
-
-Once a policy has been adopted, the duty of implementing the policy once again falls to the cabinet appointees and their ministries. Each policy will list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any individual leader, or even their ministry, requiring leaders to negotiate and pool resources.
-
-Failure to pass legislation means the game proceeds to the next Assignment phase without new policies. Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy may face political retribution from backers and superiors, including the head of state. 
-
-### Making Deals 
-Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to achieve their goals. Negotiations may be made public or kept private. Players are not bound to any agreements made during the Negotiation phase. However, once a policy has been enacted, the terms of the policy will remain in effect until resolved.
-
-### Policy Awards
-All policies have bonuses and penalties to the morale of various political factions. Some policies confer an award to leaders for proposing or blocking passage or implementation. Players must take these into account when deciding what policies to support, and when resolving NPC support for policies.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
 
 * First, players must advance the time tracker by one. If any time sensitive event expires as a result, resolve all effects now, before taking other actions.
 
-* Second, players must individually assign their share of national assets, such as government workers, along with any personal assets they wish to commit, to action spaces on the Nation Map.
+* Second, players must individually assign their share of national assets along with any personal assets they wish to commit, to action spaces on the Nation Map.
 
 * Third, players must allocate the general population to available action spaces, according to the population rules explained below.
 
@@ -181,3 +166,19 @@ After a player declares where he is attempting a mission, his opponent has a cha
 *  Some mission cards have a leader’s image below the skill requirement. 
 
 Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
+
+### What is National Policy?
+National Policy is how the government distributes national assets and sets national objectives before the Assignment Phase. Policies also create an effect once they are successfully implemented by the government. Some may even carry an effect, positive or negative, for the duration they remain in play, regardless of their implementation.
+
+These special effects make policy choice an important element of national strategy, and players must use all their influence to effect the passage and implementation of national policy that is beneficial to them and a hindrance to their rivals. 
+
+### Adopting and Implementing National Policy
+Policies can only be adopted by the Head of State, but proposing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage of policy by using their personal influence against their rivals and in support of their allies.
+
+Once a policy has been adopted, the duty of implementing the policy once again falls to the cabinet appointees and their ministries. Each policy will list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any individual leader, or even their ministry, requiring leaders to negotiate and pool resources.
+
+Failure to pass legislation means the game proceeds to the next Assignment phase without new policies. Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy may face political retribution from backers and superiors, including the head of state. 
+
+### Policy Awards
+All policies have bonuses and penalties to the morale of various political factions. Some policies confer an award to leaders for proposing or blocking passage or implementation. Players must take these into account when deciding what policies to support, and when resolving NPC support for policies.
+
