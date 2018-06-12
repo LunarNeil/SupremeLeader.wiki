@@ -36,32 +36,32 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
+The Negotiation Phase is a timed period for players to step away from the table and share strategies before returning to resolve the adoption of one or more proposed National Policies.
 
 National Policies represent laws which give government ministries the use of national assets to pursue state objectives.
 
-Ministers may only propose policy that matches the purview of their ministry.
+To propose a policy, cabinet ministers take a policy card from the faction area and place it face up near the capitol map. The minister then places an opening bid of influence on top of that card. Other leaders may then place their own influence on the policy to support or reject the policy.
 
-To propose a policy, cabinet ministers take a policy card from the table and place it face up near the capitol map. Ministers then allocate an amount of influence and place it on top of that card.
+If the influence on the policy card at the end of the timed period is higher than the cost, the Head of State will adopt the new policy and put it in play.
 
-If the influence on the policy card at the end of the turn is higher than the cost, the Head of State will adopt the new policy and put it in play.
-
-Ministers can negotiate with other influential leaders to increase or decrease support for a policy. Policy Negotiations may be made public or kept private. Players are not bound to any agreements made during this phase.
+Ministers may propose a policy at any point during the Negotiation Phase. Ministers may only propose policy that matches the purview of their ministry.
 
 Players may make any deals they wish during this phase. However, the only resource that can change hands during the Negotiation Phase is cash in hand.
 
-Each policy has effects, political costs, and an implementation requirement. These are explained in detail later, in the “What are Policies?” sidebar.
+Policy Negotiations may be made public or kept private. Players are not bound to any agreements made during this phase.
 
-Any policies which are not proposed remain in the faction area. Proposed policies that fail to pass discard all influence and return to the faction area.
+Each policy has effects, political costs, and implementation requirements. These are explained in detail later, in the “What are Policies?” sidebar.
 
-When the Negotiation timer runs out, or all royal influence tokens are allocated, play continues to the Assignment Phase.
+Policies and Influence once placed may not be removed until the end of the phase. Proposed policies that fail to pass discard all influence and return to the faction area.
+
+When the Negotiation timer runs out, or all royal influence tokens are allocated, resolve all policies as they are and then play continues to the Assignment Phase.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
 
-* First, players must advance the time tracker by one. If any time sensitive event expires as a result, resolve all effects now, before taking other actions.
+* First, players must advance the time tracker by one. If any time sensitive event occurs as a result, resolve all effects now, before taking other actions.
 
-* Second, players must individually assign their share of national assets along with any personal assets they wish to commit, to action spaces on the Nation Map.
+* Second, players must individually assign their share of national assets, along with any personal assets they wish to commit, to action spaces on the Nation Map.
 
 * Third, players must allocate the general population to available action spaces, according to the population rules explained below.
 
