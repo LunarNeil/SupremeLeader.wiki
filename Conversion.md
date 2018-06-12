@@ -27,7 +27,7 @@ _The Galactic Empire is a vast, tyrannical regime that rules many systems throug
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* **Negotiation Phase:** Players negotiate to gain new assets for the next turn. 
+* **Negotiation Phase:** Players negotiate to gain support for policies and control of national assets.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
 * **Production Phase:** Players resolve action space production and national consumption.
 
@@ -38,11 +38,11 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
-National Policies are new objectives for the government. Once adopted and successfully implemented, policies will create a special effect, and may even carry an effect for the duration they remain in play, regardless of their implementation. Some policies mandate that the players follow special rules, or allocate national assets in a specific way
-
-Policies can only be adopted by the Head of State, but proposing and implementing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage and implementation of policy by using their personal influence to suggest policy changes to cabinet ministers, to secure parliamentary votes, or to tip the scales of royal approval.
+National Policies are objectives for the government, and may be anything from a simple asset allocation policy to a new rule to the game. Once adopted and successfully implemented, policies will activate their special effect. Some may even carry an effect, positive or negative, for the duration they remain in play, regardless of their implementation.
 
 Policies list the conditions needed to implement the policy and activate their intended effects. These requirements may be beyond the ability of any individual leader to satisfy, requiring leaders to negotiate and pool resources.
+
+Policies can only be adopted by the Head of State, but proposing and implementing policy is the responsibility of the cabinet level appointments. Players outside these key government posts can still effect the passage and implementation of policy by using their personal influence to suggest policy changes to cabinet ministers, to secure parliamentary votes, or to tip the scales of royal approval.
 
 Failure to pass legislation means the game proceeds to the next Assignment phase without new policies. Inability to activate policy once adopted carries no penalty, but ministry officials who fail to enact adopted policy may face political retribution from backers and superiors, including the head of state. 
 
