@@ -38,11 +38,11 @@ Players continue resolving game rounds until one faction has won the game as exp
 ## 1. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
-National Policies represent laws which empower the government ministries to accomplish important tasks.
+National Policies represent laws which give government ministries the use of national assets to pursue state objectives.
 
 Ministers may only propose policy that matches the purview of their ministry.
 
-To propose a policy, cabinet ministers take a policy card from the table and places it face up near the capitol map. Ministers then allocate an amount of influence and place it on top of that card.
+To propose a policy, cabinet ministers take a policy card from the table and place it face up near the capitol map. Ministers then allocate an amount of influence and place it on top of that card.
 
 If the influence on the policy card at the end of the turn is higher than the cost, the Head of State will adopt the new policy and put it in play.
 
