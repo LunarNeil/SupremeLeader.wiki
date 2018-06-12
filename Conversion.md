@@ -27,9 +27,9 @@ _The Galactic Empire is a vast, tyrannical regime that rules many systems throug
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
 
-* **Negotiation Phase:** Players negotiate to gain support for policies and control of national assets.
+* **Negotiation Phase:** Players negotiate to build support for favored national policies.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
-* **Production Phase:** Players resolve action space production and national consumption.
+* **Production Phase:** Players resolve actions and deduct national consumption.
 
 Each of these phases are explained in detail in the following sections.
 
