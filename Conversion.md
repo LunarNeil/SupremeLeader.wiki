@@ -29,7 +29,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 
 * **Negotiation Phase:** Players negotiate to build support for favored national policies.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
-* **Production Phase:** Players resolve actions and deduct national consumption.
+* **Production Phase:** Players resolve actions and end-of-turn housekeeping tasks.
 
 Each of these phases are explained in detail in the following sections.
 
