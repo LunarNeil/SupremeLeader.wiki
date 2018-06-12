@@ -36,11 +36,11 @@ Each of these phases are explained in detail in the following sections.
 Players continue resolving game rounds until one faction has won the game as explained later.
 
 ## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies. National Policy is how the government directs the distribution of national assets before the Assignment Phase.
+During the Negotiation Phase, players step away from the table to share information and strategies before returning to give their support to one or more National Policies.
 
-Policies also create an effect once they are successfully implemented by the government. Some may even carry an effect, positive or negative, for the duration they remain in play, regardless of their implementation. These special effects make policy choices an important element of national strategy, and players must use all their influence to effect the passage and implementation of national policy that is beneficial to them and a hindrance to their rivals. 
+National Policy is how the government distributes national assets and sets national objectives before the Assignment Phase. Policies also create an effect once they are successfully implemented by the government. Some may even carry an effect, positive or negative, for the duration they remain in play, regardless of their implementation.
 
-All policies will impact the morale of one or more political factions. Some policies confer an award to leaders for proposing or blocking passage or implementation. 
+These special effects make policy choice an important element of national strategy, and players must use all their influence to effect the passage and implementation of national policy that is beneficial to them and a hindrance to their rivals. 
 
 When the Negotiation timer runs out, or all business is complete, play continues to the Assignment Phase.
 
@@ -53,6 +53,9 @@ Failure to pass legislation means the game proceeds to the next Assignment phase
 
 ### Making Deals 
 Players are free to form voting blocs, give or solicit bribes, extort, threaten, and leverage their positions of power in order to achieve their goals. Negotiations may be made public or kept private. Players are not bound to any agreements made during the Negotiation phase. However, once a policy has been enacted, the terms of the policy will remain in effect until resolved.
+
+### Policy Awards
+All policies have bonuses and penalties to the morale of various political factions. Some policies confer an award to leaders for proposing or blocking passage or implementation. Players must take these into account when deciding what policies to support, and when resolving NPC support for policies.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
