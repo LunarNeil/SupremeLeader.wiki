@@ -52,7 +52,7 @@ Players may make any deals they wish during this phase. However, the only resour
 
 Each policy has effects, political costs, and an implementation requirement. These are explained in detail later, in the “What are Policies?” sidebar.
 
-Any policies which are not proposed remain in the faction area.
+Any policies which are not proposed remain in the faction area. Proposed policies that fail to pass discard all influence and return to the faction area.
 
 When the Negotiation timer runs out, or all royal influence tokens are allocated, play continues to the Assignment Phase.
 
