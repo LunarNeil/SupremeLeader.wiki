@@ -29,7 +29,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 
 * **Negotiation Phase:** Players negotiate to build support for favored national policies.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
-* **Production Phase:** Players resolve actions and end-of-turn housekeeping tasks.
+* **Production Phase:** Players resolve actions and collect resources earned that turn.
 
 Each of these phases are explained in detail in the following sections.
 
@@ -112,7 +112,16 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
+The game is immediately won by the Head of State if the Act of Supremacy is implemented.
+
+
 The Imperial player immediately wins the game if he conquers the Rebel base’s system (e.g., there is an Imperial unit in the system and there are no Rebel units). This is such a major setback to the Rebellion that it ensures Imperial dominance. The Rebel player immediately wins the game if the reputation marker and time marker are in the same space of the time track. The Rebels garner enough sympathy and reputation within the galaxy to set the decline of the Empire into motion. The most common way for the Rebels to gain reputation is from objective cards. 
+
+
+
+
+
+
 
 ### OBJECTIVE CARDS
 The Rebel player begins the game with one objective card and draws one more during each Refresh Phase. The Rebel player may play an objective card from his hand if he has fulfilled the card’s requirement at the specified time. He discards the card and gains the reputation shown in the top-left corner of the card. He moves the reputation marker that number of
