@@ -112,7 +112,7 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
-The game is immediately won by the Head of State if the Act of Supremacy is implemented.
+The game is immediately won by the Head of State when the Act of Supremacy is implemented.
 
 
 The Imperial player immediately wins the game if he conquers the Rebel base’s system (e.g., there is an Imperial unit in the system and there are no Rebel units). This is such a major setback to the Rebellion that it ensures Imperial dominance. The Rebel player immediately wins the game if the reputation marker and time marker are in the same space of the time track. The Rebels garner enough sympathy and reputation within the galaxy to set the decline of the Empire into motion. The most common way for the Rebels to gain reputation is from objective cards. 
