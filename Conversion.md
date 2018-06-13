@@ -114,7 +114,7 @@ Discarded resources return to the box. Discarded population return to the popula
 ### Step 2: Resolve Consumption
 Starting with the most populous District, and proceeding in order of population, players tally current population and discard the appropriate amount of consumption resources, following the rules for population consumption given below. Keep in mind, players must use the open market rates when handling consumption. 
 
-### Step 2: Resolve Unrest
+### Step 3: Resolve Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
