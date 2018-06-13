@@ -44,17 +44,22 @@ To propose a policy, cabinet ministers take a policy card from the faction area 
 
 If the influence on the policy card at the end of the timed period is higher than the cost, the Head of State will adopt the new policy and put it in play.
 
+When the Negotiation timer runs out, or all royal influence tokens are allocated, resolve all policies as they are and then play continues to the Assignment Phase. 
+
+### Step 1: Propose Policy
 Ministers may propose a policy at any point during the Negotiation Phase. Ministers may only propose policy that matches the purview of their ministry.
 
+### Step 2: Negotiate Support
 Players may make any deals they wish during this phase. However, the only resource that can change hands during the Negotiation Phase is cash in hand.
 
 Policy Negotiations may be made public or kept private. Players are not bound to any agreements made during this phase.
 
+### Step 3: Resolving Policy Adoption
+If the influence on the policy card at the end of the timed period is higher than the cost, the Head of State will adopt the new policy and put it in play.
+
 Each policy has effects, political costs, and implementation requirements. These are explained in detail later, in the “What are Policies?” sidebar.
 
 Policies and Influence once placed may not be removed until the end of the phase. Proposed policies that fail to pass discard all influence and return to the faction area.
-
-When the Negotiation timer runs out, or all royal influence tokens are allocated, resolve all policies as they are and then play continues to the Assignment Phase.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
