@@ -106,7 +106,7 @@ To resolve an Action Tile, discard an appropriate amount of required resources, 
 Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
 
 ### Step 2: Resolve Consumption
-Starting with the most populous District, and proceeding in order of population, players tally current population and discard the appropriate amount of consumption resources, following the rules for population consumption given below. Keep in mind, players must use the open market rates when handling consumption. 
+Starting with the most populous District, and proceeding in order of population, players tally current population and, using the open market rates, discard the appropriate amounts of currency and consumed resources, following the rules for population consumption given below.
 
 ### Step 3: Resolve Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
