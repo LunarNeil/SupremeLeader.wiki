@@ -112,9 +112,7 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
-The game ends once the Act of Succession or the Act of Supremacy are implemented by any leader.
-
-The player with the most power tokens is the winner.
+The game ends once the Act of Succession or the Act of Supremacy are implemented by any leader. The player with the most power tokens is the winner.
 
 The game does not end immediately if the nation plunges into chaos and civil warfare, but several optional scenarios allow for alternate endgame conditions.
 
