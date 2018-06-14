@@ -112,20 +112,61 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
-The game is immediately won by the Head of State when the Act of Supremacy is implemented.
+The game ends once the Act of Succession or the Act of Supremacy are implemented by any leader.
 
+The player with the most power tokens is the winner.
 
-The Imperial player immediately wins the game if he conquers the Rebel base’s system (e.g., there is an Imperial unit in the system and there are no Rebel units). This is such a major setback to the Rebellion that it ensures Imperial dominance. The Rebel player immediately wins the game if the reputation marker and time marker are in the same space of the time track. The Rebels garner enough sympathy and reputation within the galaxy to set the decline of the Empire into motion. The most common way for the Rebels to gain reputation is from objective cards. 
+The game does not end immediately if the nation plunges into chaos and civil warfare, but several optional scenarios allow for alternate endgame conditions.
 
+### The Chancellor
+The Chancellor is an optional non-player antagonist character with special scenario rules dictating his political behavior. These are explained in detail later, in the “Running the Chancellor” sidebar.
 
+Players using the "Chancellorship" rules have a possibility of losing the game to an ascendant non-player Chancellor that seizes the throne using either the Act of Supremacy or the War Powers policy.
 
-
-
-
-
-### OBJECTIVE CARDS
+## OBJECTIVE CARDS
 The Rebel player begins the game with one objective card and draws one more during each Refresh Phase. The Rebel player may play an objective card from his hand if he has fulfilled the card’s requirement at the specified time. He discards the card and gains the reputation shown in the top-left corner of the card. He moves the reputation marker that number of
 spaces toward the time marker. Only one objective can be played during each combat and each Refresh Phase.
+
+## ADDITIONAL RULES
+
+This section contains all remaining game rules needed to play the game.
+
+### The Rebel Base
+During setup, the Rebel player secretly chooses a system for his Rebel base, which starts the game hidden and can be revealed later. This section explains all rules for finding, revealing, and moving to and from the Rebel base. 
+
+While the Rebel base is hidden, the Rebel player can deploy units in the “Rebel Base” space of the game board without revealing the system in which his base is located. When an effect refers to the “Rebel Base” space, it is referring to this space of the game board and not the system where the Rebel base is hidden.
+
+#### Moving to and from the Rebel Base
+While the Rebel base is hidden, Rebel units can move between the “Rebel Base” space and systems adjacent to the system that contains the Rebel base. This means that moving to or from the “Rebel Base” space will identify one system that is adjacent to the base (or where the base itself is located). 
+
+A few missions allow Rebel units to move between the base and any system without revealing information.
+
+### Sabotage Markers
+Some Rebel missions place a sabotage marker in a system, which means that neither player can use its resource icons to build new units, and units cannot be deployed there. Sabotage markers can be removed by some Imperial missions.
+
+### Loyalty and Subjugation
+Neither faction can win the war without support from citizens across the galaxy. Factions achieve support by convincing star systems to join their cause, which is represented in the game by loyalty. The Empire can also occupy systems, subjugating the population and compelling them to aid their galactic dominion. 
+
+#### Loyalty
+Each populous system has loyalty, which represents whom the system’s population supports: Rebel, Imperial, or neutral. A system’s current loyalty is indicated by which loyalty marker is in the system. If a system does not have a loyalty marker, it is neutral.
+
+The main way that players gain loyalty in systems is by resolving diplomacy (󲅔) missions. The player who has loyalty in a system can use the system’s resources to build new units.
+
+When a player “gains 1 loyalty” in a system that is neutral, place his loyalty marker in that system; the system is now loyal to his faction. When a player “gains 1 loyalty” in a system that is loyal to the other player, remove that
+loyalty marker from the system; it is now neutral. 
+
+Each system that has an Imperial loyalty marker or subjugation marker is an Imperial system. Coruscant is always loyal to the Imperial player and cannot gain or lose loyalty.
+
+#### Subjugation
+The Imperial player can subjugate systems to compel the inhabitants to build Imperial units.
+
+When there is at least one Imperial ground unit in a system that does not have Imperial loyalty, the Empire subjugates the system. Place a subjugation marker in the system’s loyalty space.
+
+If the newly subjugated system had Rebel loyalty, place the marker on top of the Rebel loyalty marker. This denotes that the inhabitants are compelled to work for the Imperials. 
+
+If at any time there are no Imperial ground units in a subjugated system, the subjugation marker is discarded and the system’s loyalty returns to the Rebels (or neutral if no loyalty marker is beneath it).
+
+The Imperial player can use a subjugated system’s left-most resource icon to build new units. The Rebel player cannot build or deploy units in a subjugated system, even if a Rebel loyalty marker is under the subjugation marker.
 
 #### Dumpbox
 To activate a system, the player takes one leader from his leader pool and places it in any system. When a system is activated, he can move any of his ships from adjacent systems to the activated system. A player cannot move units out of a system that already contains one of his faction’s leaders.
@@ -203,4 +244,215 @@ Failure to pass legislation means the game proceeds to the next Assignment phase
 
 ### Policy Awards
 All policies have bonuses and penalties to the morale of various political factions. Some policies confer an award to leaders for proposing or blocking passage or implementation. Players must take these into account when deciding what policies to support, and when resolving NPC support for policies.
+
+### Extras
+
+ADVANCED RULES
+After players have played their first game, they should
+use the rules explained in this section, which includes
+variable setup rules and thematic action card abilities for
+each leader.
+ADVANCED SETUP
+When setting up the game, players can start with loyalty
+in different systems and choose where to place their units.
+When resolving step 8 of setup, follow these steps instead
+of using the “First Game Setup” on page 16.
+1 . Shuffle the probe deck and reveal cards from the
+top of the deck until three Rebel systems and five
+Imperial systems have been revealed.
+Place a Rebel loyalty marker in each
+of the three Rebel systems. Place a
+subjugation marker in the first two
+Imperial systems drawn and an Imperial
+loyalty marker in each of the other
+three Imperial systems drawn.
+Return the five Imperial probe cards
+to the game box. Then shuffle all other
+probe cards back into the probe deck.
+2 . The Imperial player receives 3 Star Destroyers, 3
+Assault Carriers, 12 TIE Fighters, 12 Stormtroopers,
+5 AT-STs, 1 AT-AT, and 1 Death Star. These units can
+be placed in any system that has an Imperial loyalty
+marker or subjugation marker. At least 1 ground unit
+must be placed in each Imperial system.
+3 . The Rebel player receives 1 Corellian Corvette,
+1 Rebel Transport, 2 X-wings, 2 Y-wings, 6 Rebel
+Troopers, and 2 Airspeeders. These units can be
+placed in the “Rebel Base” space of the game board
+and/or in any one Rebel or neutral system.
+4 . Each faction draws two random starting action cards
+(i.e., the action cards without a recruit icon on them).
+These cards provide special, once-per-game abilities
+(see “Action Cards” on the right).
+Players then resume the setup steps on page 5.
+ACTION CARDS
+Action cards provide special, hidden
+abilities to leaders. During setup, each
+player receives two random starting
+action cards and places them facedown
+near his faction sheet. Players can look
+at their own action cards at any time.
+The other starting action cards are
+returned to the game box; they are not
+used this game.
+Each action card can be used once per game. When a
+player wishes to use an action card, he flips the card
+faceup, resolves its ability, and then returns it to the
+game box.
+Action cards used during a mission or combat can
+only be used if one of the leaders shown on the card is
+already in the system.
+The bold phrase directly above the ability specifies
+when the card can be used.
+b Assignment: The card is used during the
+Assignment Phase. Instead of assigning a leader
+to a mission, a player can flip the card faceup and
+resolves its ability.
+b Start of Combat: The card is used immediately
+after step 1 (Add Leader) of combat.
+b Immediate: The card must be used as soon as
+the player gains the card, either during setup or
+after choosing it when recruiting a leader. The
+card is immediately revealed and resolved.
+b Special: The card is used when specified on the
+card.
+Players can gain additional action cards during the
+“Advance Time Marker” step of the Refresh Phase.
+When a player recruits a leader during this phase, he
+places the chosen action card facedown near his faction
+sheet, and he places the unchosen action card facedown
+at the bottom of his action deck.
+© LFL © FFG
+ONE IN A MILLION
+Special
+Use during either a combat
+or a mission. Instead of rolling
+up to 2 of your dice, place
+them on the table showing
+the results of your choice.
+Action Card
+© FFG © LFL
+MON CALAMARI
+Probe Card with
+Rebel Loyalty
+18
+Star Wars: Rebellion can be even more fun with three
+or four players. Up to two players can play on each
+team, collectively controlling either the Galactic Empire or
+the Rebel Alliance. Each player has certain responsibilities
+and controls half of his faction’s leaders.
+All rules in this booklet broadly apply to the team game
+with the following exceptions:
+CHOOSE ROLES
+When choosing factions during setup, each player chooses
+to play as either the Admiral or General for his team.
+The Admiral and General each control different leaders
+and have some slightly different responsibilities as
+explained later. A player makes all decisions for his
+leaders and rolls dice for them when resolving a mission.
+Both players can activate systems and move his team’s
+ships and/or ground units.
+FACTION SHEETS
+When playing with more than two players, use the “Team
+Game” side of each faction sheet. Each team has two
+leader pools, and all leaders are placed in the leader pool
+that matches their leader color (Admiral=blue;
+General=orange).
+During the Command Phase, players take turns following
+the initiative number shown next to their role’s name on
+their faction sheet (starting with #1, then #2, etc.). During
+a player’s turn, he can activate a system using one of his
+leaders, reveal a mission that one of his leaders is
+assigned to, or pass.
+2 3
+darTh Vader
+3
+General’s Leader
+2 1
+Grand Moff Tarkin
+1
+Admiral’s Leader
+4
+6
+8
+8
+2
+3
+1
+4
+1
+2
+2
+3
+6
+4
+2
+1 - 1
+1
+1
+2
+1 -
+- - - -
+1
+4
+1
+1
+3 2
+ASSAULT CARRIER
+TIE FIGHTER STORMTROOPER
+STAR DESTROYER
+AT-ST
+AT-AT
+SUPER STAR DEST.
+DEATH STAR
+GALACTIC EMPIRE TEAM GAME
+LEADER POOL LEADER POOL
+GENERAL ADMIRAL
+MISSION DECK
+ACTION DECK
+DEATH STAR
+UNDER CONSTRUCTION
+© & TM Lucasfilm Ltd. © FFG
+Initiative Number
+COMMUNICATION
+Players on the same team can share as much information as
+they like. They can show each other cards without showing
+the other team, but all discussion must take place openly in
+front of their opponents. They can talk in code or whisper,
+but they cannot leave the room to have private discussions.
+ADMIRAL’S RESPONSIBILITIES
+b Recruiting: When recruiting new leaders during
+the Refresh Phase, the Admiral draws two action
+cards and decides which leader to recruit. When he
+recruits a leader that belongs to the General (i.e.,
+an orange leader), he gives that player the card and
+leader to place in his leader pool.
+b Space Battles: The Admiral rolls dice, draws and
+plays space tactic cards, and makes all decisions
+during space battles.
+b Building and Deploying Units: The Admiral makes
+all decisions when building and deploying units.
+GENERAL’S RESPONSIBILITIES
+b Mission Cards: Both the Admiral and General can
+assign their leaders to mission cards. The General
+controls the hand of mission cards, and if players
+disagree on assignments, he can disallow the
+Admiral from assigning a leader to a mission.
+b Ground Battles: The General rolls dice, draws and
+plays ground tactic cards, and makes all decisions
+during ground battles.
+b Probes: The Imperial General is in charge of drawing
+and managing the hand of drawn probe cards.
+b Objectives: The Rebel General is in charge of
+drawing and managing the hand of objective cards.
+He makes all decisions regarding which cards to
+keep and when to play objective cards.
+THREE-PLAYER GAME
+During a three-player game, one player controls the Rebels
+while the other two split control of the Imperials (one
+Admiral, one General).
+The Rebel player also uses the “Team Game” side of his
+faction sheet. He has two turns each round, and he must
+use his orange and blue leaders separately (as if playing a
+four-player game).
 
