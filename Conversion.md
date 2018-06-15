@@ -112,7 +112,36 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
-The game ends once the Act of Succession or the Act of Supremacy are implemented by any leader. The player with the most power tokens is the winner.
+
+The object of the game is to score the highest Power at the end of the game. There are several ways to end the game:
+
+* **The Act of Succession:** Restoration of the Monarchy. The newly crowned Monarch takes command of the Royal Court at maximum Loyalty and claims all unspent Royal Influence. The game immediately ends and all Leaders score their Power to determine the winner.
+
+* **The Act of Supremacy:** The game ends immediately as the new Supreme Leader seizes total control of the nation and scores their Power. No other Leaders are permitted to score, but the are required to stand and applaud.
+
+* **The War Powers Policy:**
+
+Power is gained by increasing your Influence over political elites and securing the Loyalty of political factions.
+
+Each faction has its own objectives and policy goals to advance. Supporting these causes allows a leader to gain Loyalty with those factions.
+
+
+* 
+
+There are several ways to achieve an automatic victory in Twilight Struggle:
+• The instant one player reaches a score of 20 VP, the game is
+over and that player is the winner. NOTE: All VP awards (for
+both players) that are scored during an event or scoring card
+must be applied prior to determining automatic victory.
+• If either side Controls Europe, that side wins when the Europe
+Scoring card is played.
+• Nuclear War: A player may also win the instant his opponent
+causes the DEFCON level to reach 1.
+10.3.2 End Game Victory. If neither side has achieved victory
+of any kind by the end of turn 10, then every Region is scored
+as if its regional scoring card had just bee
+
+The game ends once the Act of Succession or the Act of Supremacy are implemented by any leader.
 
 The game does not end immediately if the nation plunges into chaos and civil warfare, but several optional scenarios allow for alternate endgame conditions.
 
@@ -120,6 +149,101 @@ The game does not end immediately if the nation plunges into chaos and civil war
 The Chancellor is an optional non-player antagonist character with special scenario rules dictating his political behavior. These are explained in detail later, in the “Running the Chancellor” sidebar.
 
 Players using the "Chancellorship" rules have a possibility of losing the game to an ascendant non-player Chancellor that seizes the throne using either the Act of Supremacy or the War Powers policy.
+
+
+10.1 SCORING
+The following terms are used during Regional Scoring:
+
+Control: A superpower has Control of a Region if it Controls more countries in that Region than its opponent, and Controls
+all of the Battleground countries in that Region. 
+
+Presence: A superpower has Presence in a Region if it Controls at least one country in that Region. 
+
+Domination: A superpower achieves Domination of a Region if it Controls more countries in that Region than its opponent, and it Controls more Battleground countries in that Region than its opponent. A superpower must Control at least one non-Battleground and one Battleground country in a Region in order to achieve Domination of that Region.
+
+10.1.2 Players score additional points during Regional Scoring,
+as follows:
+• +1 VP per country they Control in the scoring region that is
+adjacent to the enemy superpower
+• +1 VP per Battleground country that they Control in the scoring
+region.
+• Victory points are then cumulated for both players, and the net
+difference between the two scores is marked on the Victory
+Point Track.
+
+EXAMPLE: The USSR plays the Central American Scoring
+card. The USSR controls Cuba, Haiti and the Dominican Republic.
+The United States controls Guatemala, and has 1 point
+of influence in Panama. The USSR player would therefore get
+points for Dominating Central America (3 VPs) + 1 VP for control
+of a battleground country (Cuba). +1 VP for Cuba’s being
+adjacent to your opponent’s home nation for a total of 5 VPs.
+The United States would receive 1 VP for presence in Central
+America since he controls Guatemala. Since the United States
+only has 1 Influence point in Panama, he does not control it,
+and therefore controls no battleground countries. That is why
+the USSR player scores Dominance points. He controls more
+battleground countries (Cuba) and more countries overall. He
+also meets the “at least one non-battleground country” test
+through control of either Haiti or the Dominican Republic. Having
+calculated relative victory points, 5 VPs for the USSR, and
+1 VP for the US, you subtract the US VPs from the Soviets, and
+move the VP point track a net 4 spaces toward Soviet victory.
+
+10.1.3 Playing certain card Events may result in Victory Points
+being scored.
+
+10.1.4 Victory Points may be scored due to your opponent’s
+failure to perform the number of required military operations
+during the turn (8.2).
+10.1.5 A player may not be forced to Hold a Scoring Card through
+the effects of an Event(s).
+10.2 The Victory Point Track
+10.2.1 The Victory Point Track shows a range of scoring possibilities
+from US-20 (US automatic victory) to USSR-20 (USSR automatic
+victory). At the start of the game, place the VP marker in the
+center of the chart, on the box marked At Start. This box represents
+zero points, or total equilibrium of the two sides. This box should
+be counted as a space when players’ scores are adjusted.
+EXAMPLE: If the scoring marker is on the USSR-1 box, and
+the US player scores 2 VPs, the marker should move 2 spaces
+to the US-1 box.
+10.2.2 Wherever a card states that the player ‘gains’ a Victory
+Point, this means that the VP marker is moved that many spaces
+in that player’s favor, i.e., if the VP marker is on the 10 space
+(US winning) and the USSR player gains 2 VP, the marker is
+moved to the 8 space on the VP track.
+10.2.3 If both players earn Victory Points from the same card
+or Event play, apply only the difference in Victory Points
+awarded.
+10.3 VICTORY
+10.3.1 Automatic Victory. There are several ways to achieve an
+automatic victory in Twilight Struggle:
+• The instant one player reaches a score of 20 VP, the game is
+over and that player is the winner. NOTE: All VP awards (for
+both players) that are scored during an event or scoring card
+must be applied prior to determining automatic victory.
+• If either side Controls Europe, that side wins when the Europe
+Scoring card is played.
+• Nuclear War: A player may also win the instant his opponent
+causes the DEFCON level to reach 1.
+10.3.2 End Game Victory. If neither side has achieved victory
+of any kind by the end of turn 10, then every Region is scored
+as if its regional scoring card had just been played (these new
+VPs are added to the current score). Southeast Asia is not scored
+separately: it is included in the Asia scoring calculations. Every
+Region’s score must be calculated before final victory is determined.
+Reaching 20 VPs does not result in Automatic Victory
+during scoring at the end of turn 10; however, Control of Europe 
+Twilight Struggle —2nd Edition— 11
+© 2007 GMT Games, LLC
+does grant automatic victory to the controlling player, regardless
+of scoring elsewhere.
+Once all regions have been scored, victory goes to the player who
+has accrued most VPs. If the VP marker is on a positive number,
+the US wins; if the VP marker is on a negative number, the USSR
+wins. If the VP marker is on zero, the game ends in a draw.
+
 
 ## OBJECTIVE CARDS
 The Rebel player begins the game with one objective card and draws one more during each Refresh Phase. The Rebel player may play an objective card from his hand if he has fulfilled the card’s requirement at the specified time. He discards the card and gains the reputation shown in the top-left corner of the card. He moves the reputation marker that number of
