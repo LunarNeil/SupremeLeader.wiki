@@ -117,39 +117,18 @@ The object of the game is to score the highest Power at the end of the game. The
 
 * **The Act of Succession:** Restoration of the Monarchy. The newly crowned Monarch takes command of the Royal Court at maximum Loyalty and claims all unspent Royal Influence. The game immediately ends and all Leaders score their Power to determine the winner.
 
-* **The Act of Supremacy:** The game ends immediately as the new Supreme Leader seizes total control of the nation and scores their Power. No other Leaders are permitted to score, but the are required to stand and applaud.
+* **The Act of Supremacy:** The game ends immediately as the new Supreme Leader seizes total control of the nation and scores their Power. No other Leaders are permitted to score, but the are encouraged to stand and applaud.
 
-* **The War Powers Policy:**
+* **State Failure:** The game ends immediately if the Capitol is destroyed for any reason. The Royal Court is disbanded and all Royal Influence discarded. Leaders score their Power to determine the winner.
 
 Power is gained by increasing your Influence over political elites and securing the Loyalty of political factions.
 
 Each faction has its own objectives and policy goals to advance. Supporting these causes allows a leader to gain Loyalty with those factions.
 
-
-* 
-
-There are several ways to achieve an automatic victory in Twilight Struggle:
-• The instant one player reaches a score of 20 VP, the game is
-over and that player is the winner. NOTE: All VP awards (for
-both players) that are scored during an event or scoring card
-must be applied prior to determining automatic victory.
-• If either side Controls Europe, that side wins when the Europe
-Scoring card is played.
-• Nuclear War: A player may also win the instant his opponent
-causes the DEFCON level to reach 1.
-10.3.2 End Game Victory. If neither side has achieved victory
-of any kind by the end of turn 10, then every Region is scored
-as if its regional scoring card had just bee
-
-The game ends once the Act of Succession or the Act of Supremacy are implemented by any leader.
-
-The game does not end immediately if the nation plunges into chaos and civil warfare, but several optional scenarios allow for alternate endgame conditions.
-
 ### The Chancellor
 The Chancellor is an optional non-player antagonist character with special scenario rules dictating his political behavior. These are explained in detail later, in the “Running the Chancellor” sidebar.
 
 Players using the "Chancellorship" rules have a possibility of losing the game to an ascendant non-player Chancellor that seizes the throne using either the Act of Supremacy or the War Powers policy.
-
 
 10.1 SCORING
 The following terms are used during Regional Scoring:
