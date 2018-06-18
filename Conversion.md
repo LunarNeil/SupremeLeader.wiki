@@ -112,14 +112,22 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
+The object of the game is to score the highest Power when the game ends.
 
-The object of the game is to score the highest Power when the game ends. There are several ways to end the game:
+Power is scored from the Loyalty and Elite Influence of the ruling Political Faction at the time the game ends. The scoring for Loyalty and Influence is explained in detail later, in the “End Game Scoring” sidebar.
 
-* **The Act of Succession:** Restoration of the Monarchy. The newly crowned Monarch takes command of the Royal Court at maximum Loyalty and claims all unspent Royal Influence. The game immediately ends and all Leaders score their Power to determine the winner.
+Ending the game when your faction is Loyal and in power is a key element of strategy. There are several ways to end the game:
+
+* **The Act of Succession:** Restoration of the Monarchy. The newly crowned Monarch takes command of the Royal Court with maximum Loyalty and claims all unspent Royal Influence. The game immediately ends and all Leaders score their Power to determine the winner.
 
 * **The Act of Supremacy:** The game ends immediately as the new Supreme Leader seizes total control of the nation and scores their Power. The Royal Court and all Royal Influence is discarded. No other Leaders are permitted to score, but the are encouraged to stand and applaud.
 
 * **Revolution:** The game ends immediately if a majority of the Districts are controlled by armies of one faction. The Royal Court and all Royal Influence is discarded. Leaders score their Power to determine the winner, using the revolutionary faction in the place of the Royal Court.
+
+
+## OBJECTIVE CARDS
+The Rebel player begins the game with one objective card and draws one more during each Refresh Phase. The Rebel player may play an objective card from his hand if he has fulfilled the card’s requirement at the specified time. He discards the card and gains the reputation shown in the top-left corner of the card. He moves the reputation marker that number of
+spaces toward the time marker. Only one objective can be played during each combat and each Refresh Phase.
 
 ### Scoring Power
 Power is scored according to the leading Political Faction when the game ends. 
@@ -130,11 +138,6 @@ Power is gained by securing the Loyalty of political factions and increasing you
 
 * Influence: Faction follow Elite leaders. Maintaining influence on these Elites allows a leader to score Power when that faction is in control.
 
-
-
-## OBJECTIVE CARDS
-The Rebel player begins the game with one objective card and draws one more during each Refresh Phase. The Rebel player may play an objective card from his hand if he has fulfilled the card’s requirement at the specified time. He discards the card and gains the reputation shown in the top-left corner of the card. He moves the reputation marker that number of
-spaces toward the time marker. Only one objective can be played during each combat and each Refresh Phase.
 
 ## ADDITIONAL RULES
 
@@ -178,9 +181,6 @@ If at any time there are no Imperial ground units in a subjugated system, the su
 The Imperial player can use a subjugated system’s left-most resource icon to build new units. The Rebel player cannot build or deploy units in a subjugated system, even if a Rebel loyalty marker is under the subjugation marker.
 
 #### Dumpbox
-
-### The Chancellor
-The Chancellor is an optional non-player antagonist character with special scenario rules dictating his political behavior. These are explained in detail later, in the “Running the Chancellor” sidebar.
 
 Players using the "Chancellorship" rules have a possibility of losing the game to an ascendant non-player Chancellor that seizes the throne using either the Act of Supremacy or the War Powers policy.
 
