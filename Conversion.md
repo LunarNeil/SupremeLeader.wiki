@@ -125,9 +125,15 @@ Ending the game when your faction is Loyal and in power is a key element of stra
 * **Revolution:** The game ends immediately if a majority of the Districts are controlled by armies of one faction. The Royal Court and all Royal Influence is discarded. Leaders score their Power to determine the winner, using the revolutionary faction in the place of the Royal Court.
 
 
-## OBJECTIVE CARDS
-The Rebel player begins the game with one objective card and draws one more during each Refresh Phase. The Rebel player may play an objective card from his hand if he has fulfilled the card’s requirement at the specified time. He discards the card and gains the reputation shown in the top-left corner of the card. He moves the reputation marker that number of
-spaces toward the time marker. Only one objective can be played during each combat and each Refresh Phase.
+## TERMINOLOGY
+
+* **Term:** 
+
+## ADDITIONAL RULES
+
+This section contains all remaining game rules needed to play the game.
+
+## POWER AND POLITICS
 
 ### Scoring Power
 Power is scored according to the leading Political Faction when the game ends. 
@@ -138,10 +144,21 @@ Power is gained by securing the Loyalty of political factions and increasing you
 
 * Influence: Faction follow Elite leaders. Maintaining influence on these Elites allows a leader to score Power when that faction is in control.
 
+The object of the game is to score the highest Power when the game ends.
 
-## ADDITIONAL RULES
+Power is scored from the Loyalty and Elite Influence of the ruling Political Faction at the time the game ends. The scoring for Loyalty and Influence is explained in detail later, in the “End Game Scoring” sidebar.
 
-This section contains all remaining game rules needed to play the game.
+Ending the game when your faction is Loyal and in power is a key element of strategy. There are several ways to end the game:
+
+----------------------------------------
+
+----------------------------------------
+
+----------------------------------------
+
+----------------------------------------
+
+# DUMPBOX
 
 ### The Rebel Base
 During setup, the Rebel player secretly chooses a system for his Rebel base, which starts the game hidden and can be revealed later. This section explains all rules for finding, revealing, and moving to and from the Rebel base. 
@@ -179,8 +196,6 @@ If the newly subjugated system had Rebel loyalty, place the marker on top of the
 If at any time there are no Imperial ground units in a subjugated system, the subjugation marker is discarded and the system’s loyalty returns to the Rebels (or neutral if no loyalty marker is beneath it).
 
 The Imperial player can use a subjugated system’s left-most resource icon to build new units. The Rebel player cannot build or deploy units in a subjugated system, even if a Rebel loyalty marker is under the subjugation marker.
-
-#### Dumpbox
 
 Players using the "Chancellorship" rules have a possibility of losing the game to an ascendant non-player Chancellor that seizes the throne using either the Act of Supremacy or the War Powers policy.
 
