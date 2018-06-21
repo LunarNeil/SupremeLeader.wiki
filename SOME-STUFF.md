@@ -1,10 +1,11 @@
 ## WHAT IS POWER
-Power is the ability to Influence leaders and political factions.  Using your Power and Influence to manipulate events to your benefit is a central focus of the game.
+Power is the ability to Influence leaders and political factions. Using your Power and Influence to manipulate events to your benefit is a central focus of the game.
 
 The rules for exerting Influence is explained in detail later, in the “Influence” sidebar.
 
 When the game ends, the leaders will score Power for the Influence they have over the ruling Faction and ruling Elites. The leader with the highest Power score wins.
 
+## GAINING POWER
 In addition to end of game Power scoring, players can gain Power in the following ways:
 
 * Special Objectives award a Power token when first completed. No other leader can complete a Special Objective once the the token has been awarded. These tokens cannot be recovered if lost by negative effects.
