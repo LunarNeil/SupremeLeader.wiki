@@ -1,4 +1,4 @@
-## POWER
+## WHAT IS POWER
 Power is the ability to Influence leaders and political factions.  Using your Power and Influence to manipulate events to your benefit is a central focus of the game.
 
 The rules for exerting Influence is explained in detail later, in the “Influence” sidebar.
