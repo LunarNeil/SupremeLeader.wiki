@@ -1,31 +1,20 @@
 ## POWER
-Power is the ability to Influence others.
+Power is the ability to Influence leaders and political factions.  Using your Power and Influence to manipulate events to your benefit is a central focus of the game.
 
-Players can gain or lose power over the course of the game by competing for special objectives and rising to Elite leadership positions.
+The rules for exerting Influence is explained in detail later, in the “Influence” sidebar.
 
-Power is scored at the end of the game and won by competing in special Power objectives during the course of normal play. The leader with the highest Power score at the end of the game is the winner, but there are many important applications of Power that make it essential to get and use Power throughout the game.
+When the game ends, the leaders will score Power for the Influence they have over the ruling Faction and ruling Elites. The leader with the highest Power score wins.
 
-Power can be used to:
+In addition to end of game Power scoring, players can gain Power in the following ways:
 
-* Exert Influence over other Leaders
-* Support your favored National Policies
-* Advance your Rank in Factions
-* Increase your Funds and Resources
-* Claim various small game perks
+* Special Objectives award a Power token when first completed. No other leader can complete a Special Objective once the the token has been awarded. These tokens cannot be recovered if lost by negative effects.
 
-Players can also leverage their Power to place bets for "Social Standing" and gain even more Power. The betting and bluffing for Social Standing is explained in detail later, in the “Social Standing” sidebar.
+* Achievements grant a Power token while a player meets specific requirements. There is no restriction on the number of leaders who can complete an Achievement. These tokens cannot be lost, but must be returned if the leader no longer satisfies the requirements of the Achievement.
 
-### Gaining Power: Power Objectives
-Several special objectives allow players to claim Power and use it before the game ends.
-
-Power Objectives may be included on Event cards and National Policy cards. Political Factions also provide players with the opportunity to compete for several special objectives.
-
-When you succeed in one of these objectives you claim the Power token immediately. No other leader can complete the special power objective once the token has been claimed.
-
-### Gaining Power: Social Standing
-Social Standing is a way to use the appearance of importance to gain Power tokens temporarily.
+* Elite Status grants a number Power tokens while a leader can claim an Elite position in the government or a political faction. These tokens are returned to the organization if the leader loses their Elite position. The number of Power conferred by Elite Status is dependent upon the power of the backing organization. 
 
 
+### Power Concepts?
 
 * Losing Power
 * Scoring Power
@@ -87,3 +76,8 @@ The object of the game is to score the highest Power when the game ends.
 Power is scored from the Loyalty and Elite Influence of the ruling Political Faction at the time the game ends. The scoring for Loyalty and Influence is explained in detail later, in the “End Game Scoring” sidebar.
 
 Ending the game when your faction is Loyal and in power is a key element of strategy. There are several ways to end the game:
+
+
+------------------------------------
+
+Power is scored at the end of the game and won by competing in special Power objectives during the course of normal play. The leader with the highest Power score at the end of the game is the winner, but there are many important applications of Power that make it essential to get and use Power throughout the game.
