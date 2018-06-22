@@ -124,7 +124,7 @@ Power is scored from the Loyalty and Elite Influence of the ruling political fac
 ### Ending the Game
 Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
 
-* **The Act of Succession:** Restoration of the Monarchy. In addition to ending the game in favor of the ruling factions, the newly crowned Monarch rises to the head of the Royalist faction and claims all unallocated Royal Power tokens for themselves.
+* **The Act of Succession:** Restoration of the Monarchy. In addition to ending the game in favor of the ruling factions, the newly crowned Monarch rises to the head of the Royalist faction and claims all unassigned Royal Power tokens for themselves.
 
 * **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of a Scoring phase, the new Supreme Leader may encourage all other players to stand and applaud their sole victory.
 
@@ -137,21 +137,21 @@ If a Supreme Leader has been declared, they may instead cancel this Scoring phas
 
 Scoring requires players to finalize the state of play in the following order:
 
-* First, and without taking further action, award all Power from Reputations or Achievements whose criteria were met but whose tokens were not claimed. This includes Reputation and Achievement criteria that were only met as of that moment.
+* 1. Without taking further action, award all Power from Reputations or Achievements whose criteria were met but whose tokens were not claimed. This includes Reputation and Achievement criteria that were only met as of that moment.
 
-* Second, eliminate all factions outside the ruling coalition. Return any Elite status tokens, Loyalty tokens, and all other markers associated with those factions to their faction areas. Discard these and all accumulated faction Power tokens. Leaders may not score Power from Influence or Loyalty of these losing factions. 
+* 2. Eliminate all factions outside the winning coalition. Return any Elite status badges associated with these factions to their faction area and discard any Power tokens previously held through Elite status. 
 
-Third, for those factions in the winning coalition, score all Power as normal.
+* 3. The Monarch may now claim all unassigned Royal Power tokens. The Monarch also gains possession the Crown, if they did not previously. If the Monarch has any Influence markers against them, discard those now as well.
 
-* Score faction Power
-* Score faction Loyalties
-* Score all Elite Positions
-* Score all Influence
-* Reveal (or discard) final Intrigue cards, including any Power token wagers.
-* Final Tally (including all bonus stars)
-* Winner Declared
+* 4. Final Faction Housekeeping for the Winning Coalition. Players adjust the faction Power of all winning coalition members as normal, and then adjust the Elites of all winning coalition members as normal. This includes any last minute leadership changes demanded by the Monarch.
 
-Accumulate your final fortune—coins you had before the game end was triggered plus end-game coins—to determine the winner. You should have a mound of coins in front of you before announcing the total to the other players.To determine how many coins you earn for each of the three scoring categories, look at your level on the Popularity Track and pick up coins for that category (do this on your own—there is no need for a “banker”).
+* 5. Final Elite Power Housekeeping for the Winning Coalition. Players adjust the Power shares of all Winning Faction elites as normal.
+
+* 6. Final Intrigue Reveal. Resolve all remaining Intrigue cards as normal, including relevant effects and power grabs. Intrigues may place new Influence over the Monarch.
+
+* 7. Influence Scoring. Players may now claim one Power token from every leader they have Influence over.
+
+* 8. Final Tally. Players count out their share of Power and announce the total to determine the winner. If multiple players have the same total, the Monarch wins.
 
 SCORING CATEGORIESCOINS IN HAND: The coins you accumulated during the game count for end-game scoring.EVERY STAR TOKEN PLACED: Gain coins for every star token you placed during the game.EVERY TERRITORY CONTROLLED: Gain coins for every territory you control (including lakes). Home bases aren’t territories. You control each territory where you have a worker, mech, or character, or where you have a structure (but no enemy units).FACTORY: At the end of the game, the Factory is counted as 3 territories to the player who controls it.EVERY 2 RESOURCES CONTROLLED: Gain coins for every 2 resource tokens you control (e.g., if you control 13 resource tokens and have 10 popularity, you’ll gain a total of 12 coins). Workers are not resources. You control all resources on territories where you have a character, worker, mech, or a structure not occupied by an opponent’s unit.STRUCTURE BONUS TILE: Gain coins based on the number of structure bonuses you achieved. You gain this bonus even if you don’t control the territories your structures are on.DECLARING THE WINNERAnnounce your coin total, and the player with the most coins wins! If multiple players have the same total, use the following as tiebreakers (in order):1.  Number of workers, mechs, and structures2.  Power3.  Popularity4.  Number of resource tokens controlled5.  Number of territories controlled6.  Number of star tokens placed on boardACHIEVEMENT SHEET: The winner of the game may write their name up to 2 times on the achievement sheet to memorialize their victory. This document commemorates the first time any player wins under a certain condition (e.g., the first victory with a specific faction).
 
