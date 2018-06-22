@@ -1,32 +1,34 @@
-## WHAT IS POWER
-Power is the ability to Influence leaders and political factions. Using your Power and Influence to manipulate events to your benefit is a central focus of the game.
+## POWER
+Power is the ability to Influence leaders and political factions.
 
-The rules for exerting Influence is explained in detail later, in the “Influence” sidebar.
+Using your Power and Influence to manipulate events to your benefit is a central focus of the game.
 
 When the game ends, the leaders will score Power for the Influence they have over the ruling Faction and ruling Elites. The leader with the highest Power score wins.
 
 ## GAINING POWER
 In addition to end of game Power scoring, players can gain Power in the following ways:
 
-* Special Objectives award a Power token when first completed. No other leader can complete a Special Objective once the the token has been awarded. These tokens cannot be recovered if lost by negative effects.
+* Special Objectives award a Power token when first completed. No other leader can complete a Special Objective once the the token has been awarded. 
 
-* Achievements grant a Power token while a player meets specific requirements. There is no restriction on the number of leaders who can complete an Achievement. These tokens cannot be lost, but must be returned if the leader no longer satisfies the requirements of the Achievement.
+* Intrigues may sometimes allow a player to steal a Power token, if they are successful.
 
-* Elite Status grants a number Power tokens while a leader can claim an Elite position in the government or a political faction. These tokens are returned to the organization if the leader loses their Elite position. The number of Power conferred by Elite Status is dependent upon the power of the backing organization. 
+* Achievements grant a Power token while a player meets specific requirements. All leaders who satisfy the requirements of an Achievement may claim a Token. 
 
+* Elite leaders of powerful organizations may claim a number of the organization's Power tokens for themselves. The number of Power conferred by Elite positions are dependent upon the Power and Loyalty of the backing organization.
 
 ### Power Concepts?
 
-* Losing Power
 * Scoring Power
-* Uses of Power
-* Power Bluffing
 * Loyalty and Influence and Power
 
 Extra stuff:
 
 * The object of the game is to score the highest Power when the game ends.  
 * Power is scored from the Loyalty and Elite Influence of the ruling Political Faction at the time the game ends. Players will also have the opportunity during play to earn Power which can be added to their end of game Power score.
+
+These tokens cannot be recovered if lost as a result of Intrigues.
+
+These tokens cannot be lost, but must be returned if the leader no longer satisfies the requirements of the Achievement.
 
 ## LOYALTY
 * Political Factions, Ideologies, and Objectives
