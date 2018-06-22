@@ -2,7 +2,7 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
 
 ## GAME OVERVIEW
-In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight tto win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
+In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
 _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
 
@@ -33,7 +33,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 
 Each of these phases are explained in detail in the following sections.
 
-Players continue resolving game rounds until one faction has won the game as explained later.
+Players continue resolving game rounds until one of the end game scenarios occurs as explained later.
 
 ## 1. NEGOTIATION PHASE
 The Negotiation Phase is a timed period for players to step away from the table and share strategies before returning to lend support to one or more proposed National Policies.
@@ -114,20 +114,48 @@ Starting with the District that has the highest unrest, allocate all new unrest 
 ## [[SOME STUFF]]
 Where does this go?
 
+"The object of the game is to score the highest Power when the game ends."
+
 ## WINNING THE GAME
-The object of the game is to score the highest Power when the game ends.
+The game ends immediately when one of the endgame policies is implemented or the government is overthrown by revolution. No further action may be taken before moving to the Scoring phase, even if there were other things that could be done or would happen.
 
-Power is scored from the Loyalty and Elite Influence of the ruling Political Faction at the time the game ends. Players may also add any extra Power earned during the game to their end of game score.
+Power is scored from the Loyalty and Elite Influence of the ruling political factions at the time the game ends. Players may also add any extra Power earned during the game to their end of game score.
 
-The scoring for Loyalty and Influence is explained in detail later, in the “End Game Scoring” sidebar.
-
+### Ending the Game
 Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
 
-* **The Act of Succession:** Restoration of the Monarchy. The newly crowned Monarch takes command of the Royal Court with maximum Loyalty and claims all unspent Royal Influence. The game immediately ends and all Leaders score their Power to determine the winner.
+* **The Act of Succession:** Restoration of the Monarchy. In addition to ending the game in favor of the ruling factions, the newly crowned Monarch rises to the head of the Royalist faction and claims all unallocated Royal Power tokens for themselves.
 
-* **The Act of Supremacy:** The game ends immediately as the new Supreme Leader seizes total control of the nation and scores their Power. The Royal Court and all Royal Influence is discarded. No other Leaders are permitted to score, but the are encouraged to stand and applaud.
+* **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of a Scoring phase, the new Supreme Leader may encourage all other players to stand and applaud their sole victory.
 
-* **Revolution:** The game ends immediately if a majority of the Districts are controlled by armies of one faction. The Royal Court and all Royal Influence is discarded. Leaders score their Power to determine the winner, using the revolutionary faction in the place of the Royal Court.
+* **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and conduct Scoring as appropriate.
+
+## SCORING PHASE
+Once the game has ended, players must complete a final Scoring phase to determine the winner.
+
+If a Supreme Leader has been declared, they may instead cancel this Scoring phase and instead claim sole victory.
+
+Scoring requires players to finalize the state of play in the following order:
+
+* First, and without taking further action, award all Power from Reputations or Achievements whose criteria were met but whose tokens were not claimed. This includes Reputation and Achievement criteria that were only met as of that moment.
+
+* Second, eliminate all factions outside the ruling coalition. Return any Elite status tokens, Loyalty tokens, and all other markers associated with those factions to their faction areas. Discard these and all accumulated faction Power tokens. Leaders may not score Power from Influence or Loyalty of these losing factions. 
+
+Third, for those factions in the winning coalition, score all Power as normal.
+
+* Score faction Power
+* Score faction Loyalties
+* Score all Elite Positions
+* Score all Influence
+* Reveal (or discard) final Intrigue cards, including any Power token wagers.
+* Final Tally (including all bonus stars)
+* Winner Declared
+
+Accumulate your final fortune—coins you had before the game end was triggered plus end-game coins—to determine the winner. You should have a mound of coins in front of you before announcing the total to the other players.To determine how many coins you earn for each of the three scoring categories, look at your level on the Popularity Track and pick up coins for that category (do this on your own—there is no need for a “banker”).
+
+SCORING CATEGORIESCOINS IN HAND: The coins you accumulated during the game count for end-game scoring.EVERY STAR TOKEN PLACED: Gain coins for every star token you placed during the game.EVERY TERRITORY CONTROLLED: Gain coins for every territory you control (including lakes). Home bases aren’t territories. You control each territory where you have a worker, mech, or character, or where you have a structure (but no enemy units).FACTORY: At the end of the game, the Factory is counted as 3 territories to the player who controls it.EVERY 2 RESOURCES CONTROLLED: Gain coins for every 2 resource tokens you control (e.g., if you control 13 resource tokens and have 10 popularity, you’ll gain a total of 12 coins). Workers are not resources. You control all resources on territories where you have a character, worker, mech, or a structure not occupied by an opponent’s unit.STRUCTURE BONUS TILE: Gain coins based on the number of structure bonuses you achieved. You gain this bonus even if you don’t control the territories your structures are on.DECLARING THE WINNERAnnounce your coin total, and the player with the most coins wins! If multiple players have the same total, use the following as tiebreakers (in order):1.  Number of workers, mechs, and structures2.  Power3.  Popularity4.  Number of resource tokens controlled5.  Number of territories controlled6.  Number of star tokens placed on boardACHIEVEMENT SHEET: The winner of the game may write their name up to 2 times on the achievement sheet to memorialize their victory. This document commemorates the first time any player wins under a certain condition (e.g., the first victory with a specific faction).
+
+
 
 ## ADDITIONAL RULES
 
