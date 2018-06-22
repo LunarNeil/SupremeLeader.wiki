@@ -1,25 +1,22 @@
 ## POWER
-Power is the ability to Influence leaders and political factions.
+Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence are power.
 
-Using your Power and Influence to manipulate events to your benefit is a central focus of the game.
+Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
 
-When the game ends, the leaders will score Power for the Influence they have over the ruling Faction and ruling Elites. The leader with the highest Power score wins.
+When the game ends, the leaders will score Power for the influence they have over the ruling faction and ruling elites. The leader with the highest Power score wins the game.
 
 ## GAINING POWER
-In addition to end of game Power scoring, players can gain Power in the following ways:
+In addition to scoring Power at the end of the game, players can gain Power in the following ways:
 
-* Special Objectives award a Power token when first completed. No other leader can complete a Special Objective once the the token has been awarded. 
+* Achievements award a Power token when first completed. No other leader can complete an Achievements once the the token has been awarded. 
 
 * Intrigues allow a player to wager a Power token. If the Intrigue succeeds, the player may be awarded additional Power tokens as indicated on the card.
 
-* Achievements grant a Power token while a player meets specific requirements. All leaders who satisfy the requirements of an Achievement may claim a token. 
+* Reputations grant a Power token while a player meets specific criteria. All leaders who maintain the Reputation requirements may claim a token. 
 
 * Elite leaders of powerful organizations may claim a number of the Loyal organization's Power tokens for themselves. The number of Power conferred by Elite positions are dependent upon the Power and Loyalty of the backing organization.
 
-* Influence over a powerful leader allows a player to constrain the actions of that leader. This allows for an indirect increase to the effective Power of the influential player. 
-
-## SCORING POWER
-Insert math? 
+* Influence over powerful leaders or factions allows the influential player to control Power tokens they have not earned. This is explained in more detail later, in the "Influence" sidebar.
 
 Extra stuff:
 
