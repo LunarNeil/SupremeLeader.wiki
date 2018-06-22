@@ -10,16 +10,16 @@ In addition to end of game Power scoring, players can gain Power in the followin
 
 * Special Objectives award a Power token when first completed. No other leader can complete a Special Objective once the the token has been awarded. 
 
-* Intrigues may sometimes allow a player to steal a Power token, if they are successful.
+* Intrigues allow a player to wager a Power token. If the Intrigue succeeds, the player may be awarded additional Power tokens as indicated on the card.
 
-* Achievements grant a Power token while a player meets specific requirements. All leaders who satisfy the requirements of an Achievement may claim a Token. 
+* Achievements grant a Power token while a player meets specific requirements. All leaders who satisfy the requirements of an Achievement may claim a token. 
 
-* Elite leaders of powerful organizations may claim a number of the organization's Power tokens for themselves. The number of Power conferred by Elite positions are dependent upon the Power and Loyalty of the backing organization.
+* Elite leaders of powerful organizations may claim a number of the Loyal organization's Power tokens for themselves. The number of Power conferred by Elite positions are dependent upon the Power and Loyalty of the backing organization.
 
-### Power Concepts?
+* Influence over a powerful leader allows a player to constrain the actions of that leader. This allows for an indirect increase to the effective Power of the influential player. 
 
-* Scoring Power
-* Loyalty and Influence and Power
+## SCORING POWER
+Insert math? 
 
 Extra stuff:
 
