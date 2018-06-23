@@ -1,9 +1,3 @@
-## POWER
-Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence are power.
-
-Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
-
-When the game ends, the leaders will score Power for the influence they have over the ruling faction and ruling elites. The leader with the highest Power score wins the game.
 
 ## GAINING POWER
 In addition to scoring Power at the end of the game, players can gain Power in the following ways:
