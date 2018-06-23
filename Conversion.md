@@ -104,7 +104,7 @@ Starting with the most populous District, and proceeding in order of population,
 ### Step 3: Resolve Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
-## POWER 
+## POWER AND INFLUENCE 
 Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence are power.
 
 Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
