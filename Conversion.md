@@ -4,7 +4,7 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 ## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
-## POWER
+### What is Power? 
 Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence are power.
 
 Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
