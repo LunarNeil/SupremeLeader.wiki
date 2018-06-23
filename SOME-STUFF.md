@@ -1,17 +1,3 @@
-
-## GAINING POWER
-In addition to scoring Power at the end of the game, players can gain Power in the following ways:
-
-* Achievements award a Power token when first completed. No other leader can complete an Achievements once the the token has been awarded. 
-
-* Intrigues allow a player to wager a Power token. If the Intrigue succeeds, the player may be awarded additional Power tokens as indicated on the card.
-
-* Reputations grant a Power token while a player meets specific criteria. All leaders who maintain the Reputation requirements may claim a token. 
-
-* Elite leaders of powerful organizations may claim a number of the Loyal organization's Power tokens for themselves. The number of Power conferred by Elite positions are dependent upon the Power and Loyalty of the backing organization.
-
-* Influence over powerful leaders or factions allows the influential player to control Power tokens they have not earned. This is explained in more detail later, in the "Influence" sidebar.
-
 Extra stuff:
 
 * The object of the game is to score the highest Power when the game ends.  
