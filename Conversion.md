@@ -4,13 +4,6 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 ## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
-### What is Power? 
-Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence are power.
-
-Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
-
-When the game ends, the leaders will score Power for the influence they have over the ruling faction and ruling elites. The leader with the highest Power score wins the game
-
 ## COMPONENT LIST
 
 ## SETUP
@@ -111,6 +104,26 @@ Starting with the most populous District, and proceeding in order of population,
 ### Step 3: Resolve Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
+## POWER 
+Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence are power.
+
+Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
+
+When the game ends, the leaders will score Power for the influence they have over the ruling faction and ruling elites. The leader with the highest Power score wins the game. 
+
+### Gaining Power 
+In addition to scoring Power at the end of the game, players can gain Power in the following ways:
+
+* Achievements award a Power token when first completed. No other leader can complete an Achievements once the the token has been awarded. 
+
+* Intrigues allow a player to wager a Power token. If the Intrigue succeeds, the player may be awarded additional Power tokens as indicated on the card.
+
+* Reputations grant a Power token while a player meets specific criteria. All leaders who maintain the Reputation requirements may claim a token. 
+
+* Elite leaders of powerful organizations may claim a number of the Loyal organization's Power tokens for themselves. The number of Power conferred by Elite positions are dependent upon the Power and Loyalty of the backing organization.
+
+* Influence over powerful leaders or factions allows the influential player to control Power tokens they have not earned. This is explained in more detail later, in the "Influence" sidebar.
+
 ## [[SOME STUFF]]
 Where does this go?
 
@@ -129,6 +142,8 @@ Knowing how to force the game to end when your Power score will be higher than y
 * **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of a Scoring phase, the new Supreme Leader may encourage all other players to stand and applaud their sole victory.
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and conduct Scoring as appropriate.
+
+
 
 ## SCORING PHASE
 Once the game has ended, players must complete a final Scoring phase to determine the winner.
