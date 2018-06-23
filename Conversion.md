@@ -153,10 +153,6 @@ Scoring requires players to finalize the state of play in the following order:
 
 * 8. Final Tally. Players count out their share of Power and announce the total to determine the winner. If multiple players have the same total, the Monarch wins.
 
-SCORING CATEGORIESCOINS IN HAND: The coins you accumulated during the game count for end-game scoring.EVERY STAR TOKEN PLACED: Gain coins for every star token you placed during the game.EVERY TERRITORY CONTROLLED: Gain coins for every territory you control (including lakes). Home bases aren’t territories. You control each territory where you have a worker, mech, or character, or where you have a structure (but no enemy units).FACTORY: At the end of the game, the Factory is counted as 3 territories to the player who controls it.EVERY 2 RESOURCES CONTROLLED: Gain coins for every 2 resource tokens you control (e.g., if you control 13 resource tokens and have 10 popularity, you’ll gain a total of 12 coins). Workers are not resources. You control all resources on territories where you have a character, worker, mech, or a structure not occupied by an opponent’s unit.STRUCTURE BONUS TILE: Gain coins based on the number of structure bonuses you achieved. You gain this bonus even if you don’t control the territories your structures are on.DECLARING THE WINNERAnnounce your coin total, and the player with the most coins wins! If multiple players have the same total, use the following as tiebreakers (in order):1.  Number of workers, mechs, and structures2.  Power3.  Popularity4.  Number of resource tokens controlled5.  Number of territories controlled6.  Number of star tokens placed on boardACHIEVEMENT SHEET: The winner of the game may write their name up to 2 times on the achievement sheet to memorialize their victory. This document commemorates the first time any player wins under a certain condition (e.g., the first victory with a specific faction).
-
-
-
 ## ADDITIONAL RULES
 
 This section contains all remaining game rules needed to play the game.
