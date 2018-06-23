@@ -117,9 +117,9 @@ Where does this go?
 "The object of the game is to score the highest Power when the game ends."
 
 ## WINNING THE GAME
-The game ends immediately when one of the endgame policies is implemented or the government is overthrown by revolution. No further action may be taken before moving to the Scoring phase, even if there were other things that could be done or would happen.
+The game ends immediately when one of the endgame policies is implemented or the government is overthrown by revolution. No further action may be taken before moving to final scoring, even if there were other things that could be done or would happen.
 
-Power is scored from the Loyalty and Elite Influence of the ruling political factions at the time the game ends. Players may also add any extra Power earned during the game to their end of game score.
+Power is scored from the Elite positions and Influence held by the ruling political factions at the time the game ends. Players may also add any extra Power earned during the game to their end of game score.
 
 ### Ending the Game
 Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
