@@ -132,7 +132,7 @@ Where does this go?
 ## WINNING THE GAME
 The game ends immediately when one of the endgame policies is implemented or the government is overthrown by revolution. No further action may be taken before moving to final scoring, even if there were other things that could be done or would happen.
 
-Power is accumulated during play, and then additional Power is scored from the Influence over the winning political factions and leaders at the time the game ends.
+Power is accumulated during play, and additional Power is scored from the Influence held over the winning political factions and leaders at the time the game ends.
 
 ### Ending the Game
 Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
