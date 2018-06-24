@@ -109,10 +109,10 @@ Power is the ability to influence others. Influence can be exerted in many ways,
 
 Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
 
-When the game ends, the leaders will score Power for the influence they have over the ruling faction and ruling elites. The leader with the highest Power score wins the game. 
+When the game ends, the leader with the highest Power score wins the game. 
 
 ### Gaining Power 
-In addition to scoring Power at the end of the game, players can gain Power in the following ways:
+Players can gain Power in the following ways:
 
 * Achievements award a Power token when first completed. No other leader can complete an Achievements once the the token has been awarded. 
 
@@ -120,9 +120,9 @@ In addition to scoring Power at the end of the game, players can gain Power in t
 
 * Reputations grant a Power token while a player meets specific criteria. All leaders who maintain the Reputation requirements may claim a token. 
 
-* Elite leaders of powerful organizations may claim a number of the Loyal organization's Power tokens for themselves. The number of Power conferred by Elite positions are dependent upon the Power and Loyalty of the backing organization.
+* Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
 
-* Influence over powerful leaders or factions allows the influential player to control Power tokens they have not earned. This is explained in more detail later, in the "Influence" sidebar.
+* Influence over powerful leaders or factions scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
 
 ## [[SOME STUFF]]
 Where does this go?
@@ -132,7 +132,7 @@ Where does this go?
 ## WINNING THE GAME
 The game ends immediately when one of the endgame policies is implemented or the government is overthrown by revolution. No further action may be taken before moving to final scoring, even if there were other things that could be done or would happen.
 
-Power is scored from the Elite positions and Influence held by the ruling political factions at the time the game ends. Players may also add any extra Power earned during the game to their end of game score.
+Power is accumulated during play, and then additional Power is scored from the Influence over the winning political factions and leaders at the time the game ends.
 
 ### Ending the Game
 Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
@@ -143,16 +143,14 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and conduct Scoring as appropriate.
 
+## SCORING
+Once the game has ended, players must complete a final Scoring round to determine the winner.
 
+This round resembles a normal round of play in many ways, except that players may take no actions and most effects are ignored.
 
-## SCORING PHASE
-Once the game has ended, players must complete a final Scoring phase to determine the winner.
+If a Supreme Leader has been declared, they may instead cancel this Scoring round and instead claim sole victory.
 
-If a Supreme Leader has been declared, they may instead cancel this Scoring phase and instead claim sole victory.
-
-Scoring requires players to finalize the state of play in the following order:
-
-* 1. Without taking further action, award all Power from Reputations or Achievements whose criteria were met but whose tokens were not claimed. This includes Reputation and Achievement criteria that were only met as of that moment.
+Scoring requires players to finalize the state of game in the following order:
 
 * 2. Eliminate all factions outside the winning coalition. Return any Elite status badges associated with these factions to their faction area and discard any Power tokens previously held through Elite status. 
 
@@ -162,7 +160,9 @@ Scoring requires players to finalize the state of play in the following order:
 
 * 5. Final Elite Power Housekeeping for the Winning Coalition. Players adjust the Power shares of all Winning Faction elites as normal.
 
-* 6. Final Intrigue Reveal. Resolve all remaining Intrigue cards as normal, including relevant effects and power grabs. Intrigues may place new Influence over the Monarch.
+* 6. Final Intrigue Reveal. Resolve all remaining Intrigue cards as normal, including relevant effects and power grabs. Intrigues may place new Influence over the Monarch.Leaders
+
+* 1. Without taking further action, award all Power from Reputations or Achievements whose criteria were met but whose tokens were not claimed. This includes Reputation and Achievement criteria that were only met as of that moment.
 
 * 7. Influence Scoring. Players may now claim one Power token from every leader they have Influence over.
 
