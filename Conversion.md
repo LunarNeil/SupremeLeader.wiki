@@ -2,7 +2,7 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
 
 ## GAME OVERVIEW
-In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win the royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
+In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
 
 ## COMPONENT LIST
 
@@ -112,7 +112,7 @@ Strategically using resources to influence leaders and political factions to you
 When the game ends, the leader with the highest Power score wins the game. 
 
 ### Gaining Power 
-Players can gain Power in the following ways:
+Players gain Power in the following ways:
 
 * Achievements award a Power token when first completed. No other leader can complete an Achievements once the the token has been awarded. 
 
@@ -122,7 +122,7 @@ Players can gain Power in the following ways:
 
 * Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
 
-* Influence over powerful leaders or factions scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
+* Influence over winning factions and leaders scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
 
 ## [[SOME STUFF]]
 Where does this go?
