@@ -104,15 +104,12 @@ Starting with the most populous District, and proceeding in order of population,
 ### Step 3: Resolve Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
-## POWER AND INFLUENCE 
+## POWER
 Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence are power.
 
-Strategically using resources to influence leaders and political factions to your advantage is the central focus of the game.
+Power in this game also refers specifically to the Power tokens collected throughout the game. These tokens increase the influence of the player during the game and the player with the most Power tokens at the end of the game is the winner.
 
-When the game ends, the leader with the highest Power score wins the game. 
-
-### Gaining Power 
-Players gain Power in the following ways:
+Players gain Power tokens when their personal influence increases in one the following ways:
 
 * Achievements award a Power token when first completed. No other leader can complete an Achievements once the the token has been awarded. 
 
@@ -123,6 +120,15 @@ Players gain Power in the following ways:
 * Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
 
 * Influence over winning factions and leaders scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
+
+## INFLUENCE
+Influence is the degree to which someone can affect the actions of others. Power tokens are a measure of how universally recognized your personal importance is, but other leaders are also influenced by three other personal motivations: Wealth, Security, and Ideology.
+
+All leaders will have a number assigned to each of these motives. These numbers are the rate of exchange between each motive and the influence value of a single Power token.
+
+Influence exerted in this manner does not establish a lasting hold over the leader. The only way to establish lasting influence over a leader is to repeat the process as needed. This can be costly, so players are encouraged to seek out and advance the prospects of leaders whose personal weaknesses align best with influence the players are able to exert.
+
+Strategically using resources and intrigues to influence leaders and political factions at key moments is the central focus of the game.
 
 ## [[SOME STUFF]]
 Where does this go?
