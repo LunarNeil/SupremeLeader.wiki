@@ -1,12 +1,3 @@
-Extra stuff:
-
-* The object of the game is to score the highest Power when the game ends.  
-* Power is scored from the Loyalty and Elite Influence of the ruling Political Faction at the time the game ends. Players will also have the opportunity during play to earn Power which can be added to their end of game Power score.
-
-These tokens cannot be recovered if lost as a result of Intrigues.
-
-These tokens cannot be lost, but must be returned if the leader no longer satisfies the requirements of the Achievement.
-
 ## LOYALTY
 * Political Factions, Ideologies, and Objectives
 * How Serving Faction Ideology translates into Loyalty
