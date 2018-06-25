@@ -33,22 +33,4 @@ Unspent cubes may be used to generate additional resources, increase the effecti
 
 Influence comes from three sources: dependence, loyalty, and coercion. Dependence, in financial terms, is the simplest form of influence, and most leaders can be influenced for a sizable enough bribe or a lucrative enough position. Loyalty resists outside influence, and thus loyalties are an impediment to ambitious outsiders, and Coercion comes in many flavors, but always depends upon a threat of some sort.
 
-Players should seek to broker alliances between leaders with complimentary desires, as well as supporting the ambitions of the political faction are a part of. Ascending the ranks of power will allow you to appoint supporters to valuable positions of influence, keeping them in your control and expanding your reach. Build loyalty within your coalition by rewarding and protecting them, and weaken the coalition of rivals by undermining the efforts of their members. Do all this, and survive long enough, and you may find yourself in command of a conspiracy powerful enough to seize supreme power and win the game.)
-
-
-Power is gained by securing the Loyalty of political factions and increasing your Influence over the Elites of leading the faction.
-
-* Loyalty: Factions have objectives and policy goals to advance. Supporting these causes allows a leader to gain Loyalty with those factions.
-
-* Influence: Faction follow Elite leaders. Maintaining influence on these Elites allows a leader to score Power when that faction is in control.
-
-The object of the game is to score the highest Power when the game ends.
-
-Power is scored from the Loyalty and Elite Influence of the ruling Political Faction at the time the game ends. The scoring for Loyalty and Influence is explained in detail later, in the “End Game Scoring” sidebar.
-
-Ending the game when your faction is Loyal and in power is a key element of strategy. There are several ways to end the game:
-
-
-------------------------------------
-
-Power is scored at the end of the game and won by competing in special Power objectives during the course of normal play. The leader with the highest Power score at the end of the game is the winner, but there are many important applications of Power that make it essential to get and use Power throughout the game.
+Players should seek to broker alliances between leaders with complimentary desires, as well as supporting the ambitions of the political faction are a part of. Ascending the ranks of power will allow you to appoint supporters to valuable positions of influence, keeping them in your control and expanding your reach. Build loyalty within your coalition by rewarding and protecting them, and weaken the coalition of rivals by undermining the efforts of their members. Do all this, and survive long enough, and you may find yourself in command of a conspiracy powerful enough to seize supreme power and win the game.
