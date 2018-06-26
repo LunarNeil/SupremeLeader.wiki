@@ -122,13 +122,24 @@ Players gain Power tokens when their personal influence increases in one the fol
 * Influence over winning factions and leaders scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
 
 ## INFLUENCE
-Influence is the degree to which someone can affect the actions of others. Power tokens are a measure of how universally recognized your personal importance is, but other leaders are also influenced by three other personal motivations: Wealth, Security, and Ideology.
+Influence is the degree to which some thing can affect the decisions of others. Power tokens always count as one unit of influence, but there are several other social resources which can give you power over other leaders. These influences are Wealth, Threat, and Loyalty.
 
-All leaders will have a number assigned to each of these motives. These numbers are the rate of exchange between each motive and the influence value of a single Power token.
+All leader cards have a number of icons assigned to each influence category. Those icons are the amount of that matching resource it requires to buy the same influence as one Power token, the universal influence currency. The lower the number of icons, the lower the price, and the the easier it is to buy influence over that leader.
 
-Influence exerted in this manner does not establish a lasting hold over the leader. The only way to establish lasting influence over a leader is to repeat the process as needed. This can be costly, so players are encouraged to seek out and advance the prospects of leaders whose personal weaknesses align best with influence the players are able to exert.
+There are three influence types: 
 
-Strategically using resources and intrigues to influence leaders and political factions at key moments is the central focus of the game.
+* **Wealth:** Wealth influence is typically found as international economic goods like gold coins, investments, and foreign bank accounts. This is the most commonly available influence category. Some leaders will also score luxuries or large amounts of domestic currency as Wealth.
+
+* **Threat:** Threat influence typically comes from agents of the government, such as soldiers and secret police. Intrigues are another common source of Threat influence which can be applied directly.
+
+* **Loyalty:** Loyalty influence is typically found as signs of rank and authority, such as badges of Elite status. Leaders collect these as they rise in status, automatically increasing the value they place on conforming to the demands of the issuing organizations, and raising the price of asking them to work against their interests. This makes Loyalty operate as the "defensive" influence of the status quo against outside manipulations which could cause them social ruin.
+
+### The Web of Influence
+With the exception of Wealth it can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
+
+In this manner, players can use direct resources like Wealth to indirectly exert powerful ideological influence over key leaders.
+
+Strategically using resources and intrigues to build a powerful web of influence that includes many key leaders and political factions is a central focus of the game.
 
 ## [[SOME STUFF]]
 Where does this go?
