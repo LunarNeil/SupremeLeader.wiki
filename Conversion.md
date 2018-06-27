@@ -119,12 +119,12 @@ Players gain Power tokens when their personal influence increases in one the fol
 
 * Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
 
-* Influence over winning factions and leaders scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
+* Influence capture of winning coalition leaders scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
 
 ## INFLUENCE
-Influence is the degree to which some thing can affect the decisions of others. Power is a form of Social Resource which can be used to exert influence. The other social resources are Wealth, Threat, and Loyalty.
+Influence is the degree to which someone can affect the decisions of others. Power is a Social Resource that can be used to exert influence. The other social resources are Wealth, Threat, and Loyalty.
 
-All leader cards have a number of icons assigned to each of these social resources. Those icons are the amount of that matching resource it requires to buy the same influence as one Loyalty token, the universal influence currency. The lower the number of icons, the lower the price, and the the easier it is to sway the leader with your influence.
+All leader cards have a number of icons assigned to each of these social resources. Those icons are the amount of that matching resource it requires to buy the same influence as one Loyalty token, the universal influence currency. The lower the number of icons, the lower the price, and the easier it is to sway the leader with your influence.
 
 There are four social resource types: 
 
