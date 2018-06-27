@@ -24,9 +24,9 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
 * **Production Phase:** Players resolve actions and collect resources earned that turn.
 
-Each of these phases are explained in detail in the following sections.
+Each phase is explained in detail in the following sections.
 
-Players continue resolving game rounds until one of the end game scenarios occurs as explained later.
+Players continue resolving game rounds until the game reaches an end of game scenario as explained later.
 
 ## 1. NEGOTIATION PHASE
 The Negotiation Phase is a timed period for players to step away from the table and share strategies before returning to lend support to one or more proposed National Policies.
@@ -119,10 +119,12 @@ Players gain Power tokens when their personal influence increases in one the fol
 
 * Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
 
-* Influence capture of winning coalition leaders scores the influential player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
+* Loyalty of winning coalition leaders scores the influencing player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
 
 ## INFLUENCE
-Influence is the degree to which someone can affect the decisions of others. Power is a Social Resource that can be used to exert influence. The other social resources are Wealth, Threat, and Loyalty.
+Influence is the degree to which someone can affect the decisions of others. Influence is exerted by using one of four Social Resources to buy Influence over decisions?
+
+Power is a Social Resource that can be used to exert influence. The other social resources are Wealth, Threat, and Loyalty.
 
 All leader cards have a number of icons assigned to each of these social resources. Those icons are the amount of that matching resource it requires to buy the same influence as one Loyalty token, the universal influence currency. The lower the number of icons, the lower the price, and the easier it is to sway the leader with your influence.
 
@@ -137,7 +139,7 @@ There are four social resource types:
 * **Loyalty:** Loyalty is typically found as signs of rank and authority, such as badges of Elite status. Leaders collect these as they rise in status, automatically increasing the value of maintaining their place in the social order. Players must therefore exert that much more influence if the effect goes against the loyalties of that leader.
 
 ### The Web of Influence
-With the exception of Wealth it can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
+It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
 
 In this manner, players can use direct resources like Wealth to indirectly exert powerful ideological influence over key leaders.
 
@@ -163,29 +165,25 @@ Knowing how to force the game to end when your Power score will be higher than y
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and conduct Scoring as appropriate.
 
 ## SCORING
-Once the game has ended, players must complete a final Scoring round to determine the winner.
-
-This round resembles a normal round of play in many ways, except that players may take no actions and most effects are ignored.
+Once the game has ended, players must complete a final Scoring phase to determine the winner.
 
 If a Supreme Leader has been declared, they may instead cancel this Scoring round and instead claim sole victory.
 
 Scoring requires players to finalize the state of game in the following order:
 
-* 2. Eliminate all factions outside the winning coalition. Return any Elite status badges associated with these factions to their faction area and discard any Power tokens previously held through Elite status. 
+* 1. The Monarch takes possession of the Crown, if they had not previously. The Monarch may now claim all awards as appropriate for their new position at the head of the Monarchists faction.
 
-* 3. The Monarch may now claim all unassigned Royal Power tokens. The Monarch also gains possession the Crown, if they did not previously. If the Monarch has any Influence markers against them, discard those now as well.
+* 1. Players should now complete all pending faction leadership housekeeping tasks as normal.
 
-* 4. Final Faction Housekeeping for the Winning Coalition. Players adjust the faction Power of all winning coalition members as normal, and then adjust the Elites of all winning coalition members as normal. This includes any last minute leadership changes demanded by the Monarch.
+* 1. Reveal and resolve all Intrigue cards in play as normal, including relevant effects and power grabs.
 
-* 5. Final Elite Power Housekeeping for the Winning Coalition. Players adjust the Power shares of all Winning Faction elites as normal.
+* 1. Award all Power tokens from Reputations or Achievements whose criteria are met but whose tokens were not claimed for whatever reason. This includes Reputation and Achievement awards that were only earned as of this final Scoring phase.
 
-* 6. Final Intrigue Reveal. Resolve all remaining Intrigue cards as normal, including relevant effects and power grabs. Intrigues may place new Influence over the Monarch.Leaders
+* 1. Players may now claim one Power token from every leader they have Loyalty Influence over.
 
-* 1. Without taking further action, award all Power from Reputations or Achievements whose criteria were met but whose tokens were not claimed. This includes Reputation and Achievement criteria that were only met as of that moment.
+* 1. Final Tally. Players count out their share of Power and announce the total to determine the winner. If multiple players are tied for the most Power tokens, the Monarch may pick the winner.
 
-* 7. Influence Scoring. Players may now claim one Power token from every leader they have Influence over.
-
-* 8. Final Tally. Players count out their share of Power and announce the total to determine the winner. If multiple players have the same total, the Monarch wins.
+---
 
 ## ADDITIONAL RULES
 
