@@ -173,9 +173,9 @@ Scoring requires players to finalize the state of game in the following order:
 
 * 1. The Monarch takes possession of the Crown, if they had not previously. The Monarch may now claim all awards as appropriate for their new position at the head of the Monarchists faction.
 
-* 1. Players should now complete all pending faction leadership housekeeping tasks as normal.
-
 * 1. Reveal and resolve all Intrigue cards in play as normal, including relevant effects and power grabs.
+
+* 1. Players should now complete all pending faction leadership housekeeping tasks as normal. This includes appointing leaders to any vacant cabinet positions in the new government.
 
 * 1. Award all Power tokens from Reputations or Achievements whose criteria are met but whose tokens were not claimed for whatever reason. This includes Reputation and Achievement awards that were only earned as of this final Scoring phase.
 
