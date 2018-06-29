@@ -105,21 +105,7 @@ Starting with the most populous District, and proceeding in order of population,
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## POWER
-Power is the ability to influence others. Influence can be exerted in many ways, but all forms of influence become power.
-
-Power in this game also refers specifically to the Power tokens collected throughout the game. The player with the most Power tokens at the end of the game is the winner.
-
-Players gain Power tokens when their personal influence increases in one the following ways:
-
-* Achievements award a Power token when first completed. No other leader can complete an Achievements once the the token has been awarded. 
-
-* Intrigues allow a player to wager a Power token. If the Intrigue succeeds, the player may be awarded additional Power tokens as indicated on the card.
-
-* Reputations grant a Power token while a player meets specific criteria. All leaders who maintain the Reputation requirements may claim a token. 
-
-* Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
-
-* Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game. This is explained in more detail later, in the "Scoring" section.
+Power is the ability to influence others. The player with the highest Power score at the end of the game is the winner.
 
 ## INFLUENCE
 Influence is the degree to which someone can affect the decisions of others.
@@ -163,33 +149,23 @@ Where does this go?
 "The object of the game is to score the highest Power when the game ends."
 
 ## WINNING THE GAME
-The game ends immediately when one of the endgame policies is implemented or the government is overthrown by revolution. No further action may be taken before moving to final scoring, even if there were other things that could be done or would happen.
+The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
 
-Power is accumulated during play, and additional Power is scored from the Influence held over the winning political factions and leaders at the time the game ends.
+If any such endgame conditions are met and a scoring phase occurs, the game ends immediately and players score their Power scoring to determine the winner. The player with the highest Power score is the winner.
 
-### Ending the Game
+### Endgame Scenarios
 Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
 
-* **The Act of Succession:** Restoration of the Monarchy. In addition to ending the game in favor of the ruling factions, the newly crowned Monarch rises to the head of the Royalist faction and claims all unassigned Royal Power tokens for themselves.
+* **The Act of Succession:** Restoration of the Monarchy. In addition to ending the game in favor of the winning coalition, the crowning of a new Monarch unifies and pacifies the people under stable, traditional rulership.
 
-* **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of a Scoring phase, the new Supreme Leader may encourage all other players to stand and applaud their sole victory.
+* **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of Scoring power, the new Supreme Leader may claim sole victory, and all other players are encouraged to stand and applaud.
 
-* **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and conduct Scoring as appropriate.
+* **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
 
 ## SCORING
 Once the game has ended, players must complete a final Scoring phase to determine the winner.
 
-If a Supreme Leader has been declared, they may instead cancel this Scoring round and instead claim sole victory.
-
-Scoring requires players to finalize the state of game in the following order:
-
-* 1. The Monarch takes possession of the Crown, if they had not previously. The Monarch may now claim all awards as appropriate for their new position at the head of the Monarchists faction.
-
-* 1. Reveal and resolve all Intrigue cards in play as normal, including relevant effects and power grabs.
-
-* 1. Players should now complete all pending faction leadership housekeeping tasks as normal. This includes appointing leaders to any vacant cabinet positions in the new government.
-
-* 1. Award all Power tokens from Reputations or Achievements whose criteria are met but whose tokens were not claimed for whatever reason. This includes Reputation and Achievement awards that were only earned as of this final Scoring phase.
+* 1. Award all Influence resource tokens from Reputations or Achievements whose criteria have been met but whose tokens were not claimed for whatever reason. This includes Reputation and Achievement awards that were only earned as of this final Scoring phase.
 
 * 1. Players may now claim one Power token from every leader they have Loyalty Influence over.
 
@@ -204,6 +180,22 @@ This section contains all remaining game rules needed to play the game.
 ## TERMINOLOGY
 
 * **Term:** 
+
+## HM
+Players score Power from the Influence they accumulate. This is explained in more detail later, in the "Scoring" section.
+
+Players can earn in of the following ways:
+
+* Achievements award an Influence token when first completed. No other leader can complete an Achievements once the token has been awarded. 
+
+* Intrigues allow a player to wager an Influence token. If the Intrigue succeeds, the player may be awarded additional Influence tokens as indicated on the card.
+
+* Ranks grant an Influence token while the player meets specific criteria.
+
+* Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
+
+* Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
+
 
 ## [[DUMPBOX]]
 
