@@ -1,5 +1,5 @@
 ## INTRODUCTION
-SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 5 to 10 players.
+SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
 ## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
@@ -18,11 +18,12 @@ In SUPREME LEADER, you and your friends play influential leaders of a fictional 
 * Grey = Disengaged Peasantry, Traditionalists
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players resolve three phases in the following order:
+SUPREME LEADER is played over a number of game rounds. During each game round, players resolve the phases in the following order:
 
 * **Negotiation Phase:** Players negotiate to build support for favored national policies.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
 * **Production Phase:** Players resolve actions and collect resources earned that turn.
+* **Scoring Phase:** Players score the game state and collect resources earned that turn.
 
 Each phase is explained in detail in the following sections.
 
@@ -98,25 +99,27 @@ To resolve an Action Tile, discard an appropriate amount of required resources, 
 
 Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
 
-### Step 2: Resolve Consumption
+## 4. SCORING PHASE
+During the Scoring Phase, players update national morale and national consumption. If any of the endgame scenarios are satisfied when a Scoring phase occurs, the game ends.
+
+### Step 1: Score Consumption
 Starting with the most populous District, and proceeding in order of population, players tally current population and, using the open market rates, discard the appropriate amounts of currency and consumed resources, following the rules for population consumption given below.
 
-### Step 3: Resolve Unrest
+### Step 2: Score Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
-## POWER
-Power is the ability to influence others. The player with the highest Power score at the end of the game is the winner.
+## POWER AND INFLUENCE
+Players score power by gaining influence over important leaders and organizations directly or through their influence. Players will also earn additional power for building an influential reputation by competing for rank and achievements. At the end of the game, the player with the highest total Power score is the winner.
 
-## INFLUENCE
-Influence is the degree to which someone can affect the decisions of others.
+This is explained in more detail later, in the "Scoring" section.
 
-Influence requires the investment of one of four Social Resources. Power is one such Social Resource. The other social resources are Wealth, Threat, and Loyalty.
+### Influence
+Influence refers both to the degree of control something has over a leader and the four social resources which are used to get and exert influence. Those social resources are Wealth, Threat, Reputation, and Loyalty, which also operates as the standard that all other forms of influence are measured against. 
 
-All leader cards have a number of icons assigned to each of these social resources. Those icons are the amount of that matching resource it requires to buy the same influence as one Loyalty token, the universal influence currency. The lower the number of icons, the lower the price, and the easier it is to sway the leader with your influence.
+Leader cards display a number of icons to representing the amount of other Influence required to equal one unit of Loyalty.  The lower the number of icons listed, the lower the price of Loyalty, and the easier it is to sway the leader with your influence.
 
-There are four social resource types: 
-
-* **Power:** Power is earned throughout the game as detailed in the Power section. This is the most commonly available and universally applicable social resource.
+### The Social Resources
+* **Reputation:** Reputation is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is the most commonly available social resource and is also scored directly to your end of game Power total.
 
 * **Wealth:** Wealth is typically found as economic goods like gold coins, investments, and foreign bank accounts. Some leaders will also score luxuries or large amounts of domestic currency as Wealth.
 
@@ -141,7 +144,7 @@ Loyalty is a unique social resource because it does not get discarded at the end
 
 These badges not only mark who can claim benefits from an organization, they also exert a persistent influence over the leaders who collect them.
 
-In this way, even without needing to calculate all the specific social resource benefits of supporting or rejecting organizational influence, leaders will naturally influenced by the organizations that allow them to secure wealth, security, and power.
+In this way, even without needing to calculate all the specific social resource benefits of supporting or rejecting organizational influence, leaders are naturally influenced by the organizations that allow them to secure wealth, security, and power.
 
 ## [[SOME STUFF]]
 Where does this go?
