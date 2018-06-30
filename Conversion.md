@@ -18,7 +18,7 @@ In SUPREME LEADER, you and your friends play influential leaders of a fictional 
 * Grey = Disengaged Peasantry, Traditionalists
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players resolve the phases in the following order:
+SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
 * **Negotiation Phase:** Players negotiate to build support for favored national policies.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
@@ -27,20 +27,20 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 
 Each phase is explained in detail in the following sections.
 
-Players continue resolving game rounds until the game reaches an end of game scenario as explained later.
+Players continue resolving game rounds until reaching an endgame scenario as explained later.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and share strategies before returning to lend support to one or more proposed National Policies.
+The Negotiation Phase is a timed period for players to step away from the table and share strategies, build alliances, and spread disinformation before returning to lend their support to one or more National Policy proposals.
 
-National Policies represent laws which give government ministries the use of national assets to pursue state objectives.
+National Policies represent decrees which give government ministries the use of national assets to pursue state objectives.
 
-To propose a policy, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. The minister then places any number of royal influence tokens on top of that card. Other leaders may then place their own royal influence on the policy to support or reject the policy.
+To propose a policy, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. The minister then places any number of influence tokens on top of that card. Other leaders may then place their own influence on the policy to support or reject the policy.
 
 Each policy has implementation requirements, special effects, and political costs. These are explained in detail later, in the “What are Policies?” sidebar.
 
-If the royal influence on the policy card at the end of the timed period is higher than the cost, the Head of State will adopt the new policy and put it in play.
+If the influence on the policy card at the end of the timed period is higher than the cost, the Head of State will adopt the new policy and put it in play.
 
-When all royal influence tokens have been placed, or the Negotiation timer runs out, play continued to the Assignment Phase.
+When all influence tokens have been placed, or the Negotiation timer runs out, play continued to the Assignment Phase.
 
 ### Conducting Policy Negotiations
 Players should negotiate with other leaders in order to secure sufficient support to pass favored policies. Policy Negotiations may be made public or kept private. Players are not bound to any agreements made during this phase.
@@ -149,8 +149,6 @@ In this way, even without needing to calculate all the specific social resource 
 ## [[SOME STUFF]]
 Where does this go?
 
-"The object of the game is to score the highest Power when the game ends."
-
 ## WINNING THE GAME
 The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
 
@@ -184,7 +182,7 @@ This section contains all remaining game rules needed to play the game.
 
 * **Term:** 
 
-## HM
+## HMM
 Players score Power from the Influence they accumulate. This is explained in more detail later, in the "Scoring" section.
 
 Players can earn in of the following ways:
