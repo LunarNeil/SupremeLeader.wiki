@@ -173,13 +173,11 @@ Knowing how to force the game to end when your Power score will be higher than y
 ## SCORING
 Once the game has ended, players must complete a final Scoring phase to determine the winner.
 
-* 1. Award all Influence resource tokens from Reputations or Achievements whose criteria have been met but whose tokens were not claimed for whatever reason. This includes Reputation and Achievement awards that were only earned as of this final Scoring phase.
+* 1. Award all Influence resource tokens from Reputations or Achievements whose criteria have been met but whose tokens were not claimed for whatever reason.
 
-* 1. Players may now claim one Power token from every leader they have Loyalty Influence over.
+* 1. Players may now score one Power for every Loyalty token they control.
 
-* 1. Final Tally. Players count out their share of Power and announce the total to determine the winner. If multiple players are tied for the most Power tokens, the Monarch may pick the winner.
-
----
+Players count out their share of Power and announce the total to determine the winner. If multiple players are tied for the highest Power, the Monarch may pick the winner.
 
 ## ADDITIONAL RULES
 
@@ -203,6 +201,5 @@ Players can earn in of the following ways:
 * Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
 
 * Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
-
 
 ## [[DUMPBOX]]
