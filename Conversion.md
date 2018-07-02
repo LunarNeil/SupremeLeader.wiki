@@ -170,10 +170,14 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
 
-## SCORING
-Once the game has ended, players must complete a final Scoring phase to determine the winner.
+## SCORING POWER
+Once the game has ended, players must complete a final Scoring Phase. Accumulate your final Influence total . You should have a pile of tokens in front of you before announcing the total to the other players.
 
-* 1. Award all Influence resource tokens from Reputations or Achievements whose criteria have been met but whose tokens were not claimed for whatever reason.
+Accumulate your final fortune—coins you had before the game end was triggered plus end-game coins—to determine the winner. You should have a mound of coins in front of you before announcing the total to the other players.To determine how many coins you earn for each of the three scoring categories, look at your level on the Popularity Track and pick up coins for that category (do this on your own—there is no need for a “banker”).
+
+* First, conduct all Scoring Phase business normally. This includes collecting production, awarding social resources, and making adjustments to national morale.
+
+* Second, 
 
 * 1. Players may now score one Power for every Loyalty token they control.
 
