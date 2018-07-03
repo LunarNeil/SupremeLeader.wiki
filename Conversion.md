@@ -207,3 +207,11 @@ Players can earn in of the following ways:
 * Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
 
 ## [[DUMPBOX]]
+Power originates with the throne/crown/monarchy
+Power degrades/is stolen by others
+Power invested in Factions/Orgs
+Players get Power Share
+Players get Social Resources
+Players can use Social Resources to get Influence
+Influence allows Players to score Power/Manipulate Decisions
+Player with the highest Power wins, unless a different player gets an Overkill Victory
