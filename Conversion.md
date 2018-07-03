@@ -207,6 +207,10 @@ Players can earn in of the following ways:
 * Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
 
 ## [[DUMPBOX]]
+
+## POWER
+Power is the ability to influence others. 
+
 Power originates with the throne/crown/monarchy
 Power degrades/is stolen by others
 Power invested in Factions/Orgs
