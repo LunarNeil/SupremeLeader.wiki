@@ -209,7 +209,7 @@ Players can earn in of the following ways:
 ## [[DUMPBOX]]
 
 ## POWER
-Power is the ability to influence others. 
+
 
 Power originates with the throne/crown/monarchy
 Power degrades/is stolen by others
