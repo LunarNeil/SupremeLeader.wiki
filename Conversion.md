@@ -209,7 +209,7 @@ Players can earn in of the following ways:
 ## [[DUMPBOX]]
 
 ## POWER
-
+Power is a capacity to influence the actions of others. Leaders are said to gain Power when authority, social status, or access to resources enables them to direct the behavior of subordinates. Power originates 
 
 Power originates with the throne/crown/monarchy
 Power degrades/is stolen by others
