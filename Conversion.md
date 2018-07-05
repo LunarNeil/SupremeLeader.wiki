@@ -1,15 +1,20 @@
-## INTRODUCTION
+## DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
-## GAME OVERVIEW
-In SUPREME LEADER, you and your friends play influential leaders of a fictional nation fast approaching a succession crisis. The populace cowers in the shadow of an aging tyrant, but the chosen heir to the King is too young to rule. Powerful political factions fight to win royal favor while they covertly plot to seize power the moment the King dies, even if it means plunging the nation into chaos, ruin, and revolution. Who among you will have the foresight, skill, and dumb luck to seize power and become Supreme Leader?
-
+## STORY
 _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
 
 _Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics,_
 _and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
 
 _The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it._
+
+## GAME OVERVIEW
+In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence over other leaders, earn the support and loyalty of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
+
+SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in a political war for supremacy.
+
+The game progresses as players draw Event Cards and respond by implementing national policies and allocating state assets to the board. The game ends when a national policy appointing a new Monarch or Supreme Leader is implemented.
 
 ## GOAL
 The goal is to have the most power at the end of the game. You can accumulate power during the game, but you will gain most of your power from end-game scoring in the following categories:
@@ -18,11 +23,33 @@ The goal is to have the most power at the end of the game. You can accumulate po
 * Influence over the winning coalition
 * Royal Favor as bestowed by the Monarch
 
-The amount of power you can score depends on the power of the leaders or factions that support you. The higher their power, the more power you can earn from their support. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
+The amount of power you can score depends on the power of the leaders or factions that support you. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
 
 ## COMPONENT LIST
 
-## SETUP
+## IMPORTANT CONCEPTS
+
+### POWER
+Power is a measure of the social influence held by organizations and individuals. Leaders typically obtain their power by earning the loyalty of an organization. The greater the power of the organization, the more power they lend as support. Leaders who lose the support of an organization must return that share of power.
+
+Organizations gain or lose power as their social influence changes during the game. Players can shift the balance of power within the nation by promoting leaders and implementing policies that favor some groups over others. Concentrating national power within the groups that support you is key to increasing your power and winning the game.
+
+### INFLUENCE
+Influence is the ability to dictate the actions of others. Players gain influence over organizations and individuals through the application of social resources. Loyalty is one such resource, but there are four in total:
+
+* Loyalty
+* Wealth
+* Threat
+* Reputation
+
+Loyalty is the only resource which grants persistent influence, but loyalty may be overcome by the strategic use of other forms of influence. This social conflict dynamic is explained in more detail later.
+
+### LEADERS
+Leaders are notable individuals and all leaders are represented by a leader card. Leaders occupy positions of importance across the nation and can gain power and exert influence. Leaders can also have influence exerted upon them.
+
+Leaders will possess at least one skill and may be given a number of special attributes, such as families, titles, or personality traits. Leaders also typically have a card color that aligns them with one of the political ideologies. These card features relay important information used to automate leader choices and actions.
+
+Players choose a leader as their character at the beginning of the game. Player leaders have advantages over non-player leaders but otherwise still classify as a leader for all game purposes.
 
 ### Factions:
 * Purple = Nobles, Aristocracy, Landed Gentry
@@ -32,6 +59,8 @@ The amount of power you can score depends on the power of the leaders or faction
 * Red = Unionists, Revolutionaries, Socialists
 * Black = Nationalists, Authoritarians, Bureaucrats
 * Grey = Disengaged Peasantry, Traditionalists
+
+## SETUP
 
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
@@ -149,26 +178,10 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 This section contains all remaining game rules needed to play the game.
 
-## TERMINOLOGY
-
-* **Term:** 
-
-## HMM
-Players score Power from the Influence they accumulate. This is explained in more detail later, in the "Scoring" section.
-
-Players can earn in of the following ways:
-
-* Achievements award an Influence token when first completed. No other leader can complete an Achievements once the token has been awarded. 
-
-* Intrigues allow a player to wager an Influence token. If the Intrigue succeeds, the player may be awarded additional Influence tokens as indicated on the card.
-
-* Ranks grant an Influence token while the player meets specific criteria.
-
-* Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
-
-* Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
-
 ## [[DUMPBOX]]
+
+------
+------
 
 ## POWER AND INFLUENCE
 Players score power by gaining influence over important leaders and organizations directly or through their influence. Players will also earn additional power for building an influential reputation by competing for rank and achievements. At the end of the game, the player with the highest total Power score is the winner.
@@ -222,9 +235,7 @@ Accumulate your final fortune—coins you had before the game end was triggered 
 Players count out their share of Power and announce the total to determine the winner. If multiple players are tied for the highest Power, the Monarch may pick the winner.
 
 ## POWER
-Power is the share of social influence held by organizations and individuals.
-
-Individual Power is earned by the accumulation of social resources. Organizational Power is created when defined groups of individuals gain greater social influence. Each form of power serves to increase the other.
+Organizational Power is created when defined groups gain greater social influence. Individual Power is earned by the accumulation of social resources. Each form of power serves to increase the other.
 
 Players are special individuals, called leaders, who can increase their individual power by gaining influence over the organizations and individuals that hold power. The leader with the most Power at the end of the game is the winner. 
 
@@ -238,7 +249,6 @@ Leaders are said to gain Power when authority, social status, or access to resou
 
 Leaders who concentrate national power within their subordinate groups will control tremendous power.
 
-
 * Power originates with the throne/crown/monarchy
 * Power degrades/is stolen by others
 * Power invested in Factions/Orgs
@@ -247,3 +257,17 @@ Leaders who concentrate national power within their subordinate groups will cont
 * Players can use Social Resources to get Influence
 * Influence allows Players to score Power/Manipulate Decisions
 * Player with the highest Power wins, unless a different player gets an Overkill Victory
+
+Players score Power from the Influence they accumulate. This is explained in more detail later, in the "Scoring" section.
+
+Players can earn in of the following ways:
+
+* Achievements award an Influence token when first completed. No other leader can complete an Achievements once the token has been awarded. 
+
+* Intrigues allow a player to wager an Influence token. If the Intrigue succeeds, the player may be awarded additional Influence tokens as indicated on the card.
+
+* Ranks grant an Influence token while the player meets specific criteria.
+
+* Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
+
+* Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
