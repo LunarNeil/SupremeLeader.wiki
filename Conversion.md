@@ -11,6 +11,15 @@ _and diplomacy to undermine the Empire. The Rebels win the game by gaining enoug
 
 _The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it._
 
+## GOAL
+The goal is to have the most power at the end of the game. You can accumulate power during the game, but you will gain most of your power from end-game scoring in the following categories:
+
+* Influence over the winning coalition
+* Ranks and Titles attained
+* Royal Favor bestowed by the new Monarch
+
+The amount of power you can score depends greatly on the power of the leaders or factions that support you. The higher their power, the more power you can earn from their support. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
+
 ## COMPONENT LIST
 
 ## SETUP
@@ -209,11 +218,16 @@ Players can earn in of the following ways:
 ## [[DUMPBOX]]
 
 ## POWER
-Power is the share of social influence held by organizations and individuals. Individual Power is earned by the accumulation of social resources. Organizational Power is created when defined groups of individuals gain greater social influence. Each form of power serves to increase the other.
 
-Power in practice can be understood as "the will of the individual magnified by the agreement of others."
+
+Power is the share of social influence held by organizations and individuals.
+
+Individual Power is earned by the accumulation of social resources. Organizational Power is created when defined groups of individuals gain greater social influence. Each form of power serves to increase the other.
 
 Players are special individuals, called leaders, who can increase their individual power by gaining influence over the organizations and individuals that hold power. The leader with the most Power at the end of the game is the winner. 
+
+### What is Power?
+Power in practice can be understood as "the will of the individual magnified by the agreement of others."
 
 ### What are Leaders? 
 Leaders are individuals which occupy a position of importance within a group and can help to organize that group to increase their share of power. Leaders have their own motivations as well, which can help or hinder their leadership. This is explained in more detail later, in the "Influence" section. 
@@ -223,11 +237,11 @@ Leaders are said to gain Power when authority, social status, or access to resou
 Leaders who concentrate national power within their subordinate groups will control tremendous power.
 
 
-Power originates with the throne/crown/monarchy
-Power degrades/is stolen by others
-Power invested in Factions/Orgs
-Players get Power Share
-Players get Social Resources
-Players can use Social Resources to get Influence
-Influence allows Players to score Power/Manipulate Decisions
-Player with the highest Power wins, unless a different player gets an Overkill Victory
+* Power originates with the throne/crown/monarchy
+* Power degrades/is stolen by others
+* Power invested in Factions/Orgs
+* Players get Power Share
+* Players get Social Resources
+* Players can use Social Resources to get Influence
+* Influence allows Players to score Power/Manipulate Decisions
+* Player with the highest Power wins, unless a different player gets an Overkill Victory
