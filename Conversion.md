@@ -30,24 +30,24 @@ The amount of power you can score depends on the power of the leaders or faction
 ## IMPORTANT CONCEPTS
 
 ### POWER
-Power is a measure of the social influence held by organizations and individuals. Leaders typically obtain their power by earning the loyalty of an organization. The greater the power of the organization, the more power they lend as support. Leaders who lose the support of an organization must return that share of power.
+Power is a measure of the national influence held by organizations and individuals. Leaders typically obtain their power by earning the loyalty of an organization. The greater the power of the organization, the more power it can lend as support. Leaders who lose the support of an organization automatically return that share of power.
 
-Organizations gain or lose power as their social influence changes during the game. Players can shift the balance of power within the nation by promoting leaders and implementing policies that favor some groups over others. Concentrating national power within the groups that support you is key to increasing your power and winning the game.
+Organizations gain or lose power as their national influence changes during the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others. Concentrating power within the groups that support you is key to winning the game.
 
 ### INFLUENCE
-Influence is the ability to dictate the actions of others. Players gain influence over organizations and individuals through the application of social resources. Loyalty is one such resource, but there are four in total:
+Influence is the ability to direct the actions of others. Players gain influence over organizations and individuals through the application of social resources. Loyalty is one such resource, but there are four in total:
 
 * Loyalty
 * Wealth
 * Threat
 * Reputation
 
-Loyalty is the only resource which grants persistent influence, but loyalty may be overcome by the strategic use of other forms of influence. This social conflict dynamic is explained in more detail later.
+Loyalty is the only resource which lends persistent influence, but loyalty may be overcome by the strategic use of other resources. This social conflict dynamic is explained in more detail later.
 
 ### LEADERS
-Leaders are notable individuals and all leaders are represented by a leader card. Leaders occupy positions of importance across the nation and can gain power and exert influence. Leaders can also have influence exerted upon them.
+Leaders are notable individuals represented by a leader card. Leaders occupy positions of importance across the nation and can gain power and exert influence. Leaders can also have influence exerted upon them.
 
-Leaders will possess at least one skill and may be given a number of special attributes, such as families, titles, or personality traits. Leaders also typically have a card color that aligns them with one of the political ideologies. These card features relay important information used to automate leader choices and actions.
+Leaders will possess at least one skill and may be given a number of special attributes, such as families, titles, or personality traits. Leaders also typically have a card color that aligns them with one of the political ideologies. These card features relay important information used to automate leader actions.
 
 Players choose a leader as their character at the beginning of the game. Player leaders have advantages over non-player leaders but otherwise still classify as a leader for all game purposes.
 
