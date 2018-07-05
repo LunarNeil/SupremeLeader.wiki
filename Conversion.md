@@ -209,14 +209,14 @@ Players can earn in of the following ways:
 ## [[DUMPBOX]]
 
 ## POWER
-Power is the measure of national social influence held by organizations and individuals. Individual Power is earned by the accumulation of social resources. Organizational Power is created when defined groups of individuals gain greater social influence. Each form of power serves to increase the other.
+Power is the share of social influence held by organizations and individuals. Individual Power is earned by the accumulation of social resources. Organizational Power is created when defined groups of individuals gain greater social influence. Each form of power serves to increase the other.
 
-The key to this system are leaders. Leaders are individuals which occupy a position of importance within a group and can help to organize that group to increase their share of power. Leaders have their own motivations as well, which can help or hinder their leadership. This is explained in more detail later, in the "Influence" section. 
-
-Players are special leaders that can obtain Power by gaining influence over the organizations and individuals that hold power. The leader with the most Power at the end of the game is the winner. 
-
-### What is Power? 
 Power in practice can be understood as "the will of the individual magnified by the agreement of others."
+
+Players are special individuals, called leaders, who can increase their individual power by gaining influence over the organizations and individuals that hold power. The leader with the most Power at the end of the game is the winner. 
+
+### What are Leaders? 
+Leaders are individuals which occupy a position of importance within a group and can help to organize that group to increase their share of power. Leaders have their own motivations as well, which can help or hinder their leadership. This is explained in more detail later, in the "Influence" section. 
 
 Leaders are said to gain Power when authority, social status, or access to resources enables them to direct the behavior of subordinates. Organizations can provide their leadership greater power when the subordinates have power as individuals. Rights and privileges increase the power of the individual, which increases their organized power, which increases the power available to a leader of those people.
 
