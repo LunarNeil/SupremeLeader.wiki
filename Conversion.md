@@ -14,11 +14,11 @@ _The Galactic Empire is a vast, tyrannical regime that rules many systems throug
 ## GOAL
 The goal is to have the most power at the end of the game. You can accumulate power during the game, but you will gain most of your power from end-game scoring in the following categories:
 
-* Influence over the winning coalition
 * Ranks and Titles attained
-* Royal Favor bestowed by the new Monarch
+* Influence over the winning coalition
+* Royal Favor as bestowed by the Monarch
 
-The amount of power you can score depends greatly on the power of the leaders or factions that support you. The higher their power, the more power you can earn from their support. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
+The amount of power you can score depends on the power of the leaders or factions that support you. The higher their power, the more power you can earn from their support. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
 
 ## COMPONENT LIST
 
@@ -124,6 +124,52 @@ Starting with the most populous District, and proceeding in order of population,
 ### Step 2: Score Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
+
+
+## [[SOME STUFF]]
+Where does this go?
+
+## WINNING THE GAME
+The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
+
+If any such endgame conditions are met and a scoring phase occurs, the game ends immediately and players score their Power scoring to determine the winner. The player with the highest Power score is the winner.
+
+### Endgame Scenarios
+Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
+
+* **The Act of Succession:** Restoration of the Monarchy. In addition to ending the game in favor of the winning coalition, the crowning of a new Monarch unifies and pacifies the people under stable, traditional rulership.
+
+* **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of Scoring power, the new Supreme Leader may claim sole victory, and all other players are encouraged to stand and applaud.
+
+* **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
+
+
+
+## ADDITIONAL RULES
+
+This section contains all remaining game rules needed to play the game.
+
+## TERMINOLOGY
+
+* **Term:** 
+
+## HMM
+Players score Power from the Influence they accumulate. This is explained in more detail later, in the "Scoring" section.
+
+Players can earn in of the following ways:
+
+* Achievements award an Influence token when first completed. No other leader can complete an Achievements once the token has been awarded. 
+
+* Intrigues allow a player to wager an Influence token. If the Intrigue succeeds, the player may be awarded additional Influence tokens as indicated on the card.
+
+* Ranks grant an Influence token while the player meets specific criteria.
+
+* Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
+
+* Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
+
+## [[DUMPBOX]]
+
 ## POWER AND INFLUENCE
 Players score power by gaining influence over important leaders and organizations directly or through their influence. Players will also earn additional power for building an influential reputation by competing for rank and achievements. At the end of the game, the player with the highest total Power score is the winner.
 
@@ -162,23 +208,6 @@ These badges not only mark who can claim benefits from an organization, they als
 
 In this way, even without needing to calculate all the specific social resource benefits of supporting or rejecting organizational influence, leaders are naturally influenced by the organizations that allow them to secure wealth, security, and power.
 
-## [[SOME STUFF]]
-Where does this go?
-
-## WINNING THE GAME
-The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
-
-If any such endgame conditions are met and a scoring phase occurs, the game ends immediately and players score their Power scoring to determine the winner. The player with the highest Power score is the winner.
-
-### Endgame Scenarios
-Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
-
-* **The Act of Succession:** Restoration of the Monarchy. In addition to ending the game in favor of the winning coalition, the crowning of a new Monarch unifies and pacifies the people under stable, traditional rulership.
-
-* **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of Scoring power, the new Supreme Leader may claim sole victory, and all other players are encouraged to stand and applaud.
-
-* **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
-
 ## SCORING POWER
 Once the game has ended, players must complete a final Scoring Phase. Accumulate your final Influence total . You should have a pile of tokens in front of you before announcing the total to the other players.
 
@@ -192,34 +221,7 @@ Accumulate your final fortune—coins you had before the game end was triggered 
 
 Players count out their share of Power and announce the total to determine the winner. If multiple players are tied for the highest Power, the Monarch may pick the winner.
 
-## ADDITIONAL RULES
-
-This section contains all remaining game rules needed to play the game.
-
-## TERMINOLOGY
-
-* **Term:** 
-
-## HMM
-Players score Power from the Influence they accumulate. This is explained in more detail later, in the "Scoring" section.
-
-Players can earn in of the following ways:
-
-* Achievements award an Influence token when first completed. No other leader can complete an Achievements once the token has been awarded. 
-
-* Intrigues allow a player to wager an Influence token. If the Intrigue succeeds, the player may be awarded additional Influence tokens as indicated on the card.
-
-* Ranks grant an Influence token while the player meets specific criteria.
-
-* Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
-
-* Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
-
-## [[DUMPBOX]]
-
 ## POWER
-
-
 Power is the share of social influence held by organizations and individuals.
 
 Individual Power is earned by the accumulation of social resources. Organizational Power is created when defined groups of individuals gain greater social influence. Each form of power serves to increase the other.
