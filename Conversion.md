@@ -21,18 +21,18 @@ The goal is to have the most power at the end of the game. You can accumulate po
 
 * Ranks and Titles attained
 * Influence over the winning coalition
-* Royal Favor as bestowed by the Monarch
+* Royal Favor granted by the Monarch
 
-The amount of power you can score depends on the power of the leaders or factions that support you. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
+The amount of power you can score depends on the power of the leaders or factions that support you at the end of the game. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
 
 ## COMPONENT LIST
 
 ## IMPORTANT CONCEPTS
 
 ### POWER
-Power is a measure of the national influence held by organizations and individuals. Leaders typically obtain their power by earning the loyalty of an organization. The greater the power of the organization, the more power it can lend as support. Leaders who lose the support of an organization automatically return that share of power.
+Power is a measure of the national influence held by organizations and individuals. Leaders typically hold their power by maintaining the loyal support of a large organization. More powerful organizations can provide more power in exchange for leader loyalty.
 
-Organizations gain or lose power as their national influence changes during the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others. Concentrating power within the groups that support you is key to winning the game.
+Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
 ### INFLUENCE
 Influence is the ability to direct the actions of others. Players gain influence over organizations and individuals through the application of social resources. Loyalty is one such resource, but there are four in total:
@@ -40,16 +40,19 @@ Influence is the ability to direct the actions of others. Players gain influence
 * Loyalty
 * Wealth
 * Threat
-* Reputation
+* Prestige
 
-Loyalty is the only resource which lends persistent influence, but loyalty may be overcome by the strategic use of other resources. This social conflict dynamic is explained in more detail later.
+Loyalty is the only resource which grants persisting influence, but the benefit of loyalty may still be overcome by the strategic use of other resources.
 
 ### LEADERS
-Leaders are notable individuals represented by a leader card. Leaders occupy positions of importance across the nation and can gain power and exert influence. Leaders can also have influence exerted upon them.
+Leaders are notable individuals represented by a leader card. Leaders can occupy positions and can gain power and exert influence. Leaders can also have influence exerted upon them.
 
-Leaders will possess at least one skill and may be given a number of special attributes, such as families, titles, or personality traits. Leaders also typically have a card color that aligns them with one of the political ideologies. These card features relay important information used to automate leader actions.
+Leaders will display at least one skill icon and may be given a number of special attributes, such as families, titles, or personality traits. Leaders also typically have color coding that aligns them with one of the political ideologies. These card features relay important information used to automate leader actions.
 
 Players choose a leader as their character at the beginning of the game. Player leaders have advantages over non-player leaders but otherwise still classify as a leader for all game purposes.
+
+### IDEOLOGIES
+Political Ideologies are the several color-coded identifications that group leaders based on shared values and policy goals. Each of the ideologies has a section of the board where their power and special objectives are tracked.
 
 ### Factions:
 * Purple = Nobles, Aristocracy, Landed Gentry
