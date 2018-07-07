@@ -30,7 +30,7 @@ The amount of power you can score depends on the power of the leaders or faction
 ## IMPORTANT CONCEPTS
 
 ### POWER
-Power is a measure of the national influence held by organizations and individuals. Leaders typically hold their power by maintaining the loyal support of a large organization. More powerful organizations can provide more power in exchange for leader loyalty.
+Power is a measure of the national influence held by organizations and individuals. Leaders typically hold their power by maintaining the loyal support of a large organization. More powerful organizations can offer more support in exchange for leader loyalty.
 
 Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
@@ -51,10 +51,11 @@ Leaders will display at least one skill icon and may be given a number of specia
 
 Players choose a leader as their character at the beginning of the game. Player leaders have advantages over non-player leaders but otherwise still classify as a leader for all game purposes.
 
-### IDEOLOGIES
-Political Ideologies are the several color-coded identifications that group leaders based on shared values and policy goals. Each of the ideologies has a section of the board where their power and special objectives are tracked.
+### IDEOLOGY
+Ideologies are political groups with shared policy goals. Leaders can receive support from an ideology in exchange for loyalty, and can gain power by rising in rank within their ideology. Ideologies gain power when their leaders become more influential, when their special objectives are met, or when specific national policies favor the politics of one ideology over another. 
 
-### Factions:
+The following color coded ideologies are available by default:
+
 * Purple = Nobles, Aristocracy, Landed Gentry
 * Gold = Capitalists, Bankers, Free Marketeers
 * Blue = Liberals, Moderates, Politicians
