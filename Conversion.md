@@ -30,7 +30,7 @@ The amount of power you can score depends on the power of the leaders or faction
 ## IMPORTANT CONCEPTS
 
 ### POWER
-Power is a measure of the national influence held by organizations and individuals. Leaders typically hold their power by maintaining the loyal support of a large organization. More powerful organizations can offer more support in exchange for leader loyalty.
+Power is a measure of the national influence held by groups and individuals. Leaders typically hold their power by maintaining the loyal support of a large organization. More powerful organizations can offer more support in exchange for leader loyalty.
 
 Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
