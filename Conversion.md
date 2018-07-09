@@ -50,7 +50,6 @@ Leaders are notable individuals represented by a leader card. Leaders can occupy
 Leaders will display at least one skill icon and may be given a number of special attributes, such as families, titles, or personality traits. Leaders also typically have color coding that aligns them with one of the political ideologies. These card features relay important information used to automate leader actions.
 
 Players choose a leader as their character at the beginning of the game. Player leaders have advantages over non-player leaders but otherwise still classify as a leader for all game purposes.
-
 ### IDEOLOGY
 Ideologies are political groups with shared policy goals. Leaders can receive support from an ideology in exchange for loyalty, and can gain power by rising in rank within their ideology. Ideologies gain power when their leaders become more influential, when their special objectives are met, or when specific national policies favor the politics of one ideology over another. 
 
