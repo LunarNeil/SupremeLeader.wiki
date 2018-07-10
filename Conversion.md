@@ -190,6 +190,12 @@ Multiple sources of influence can be placed on a leader at the same time. When r
 
 Players gain influence over organizations and individuals through the application of social resources.
 
+### Political Conflicts
+
+* Cabinet Battles -- policy needs Y support to be approved by the head of state
+* Votes -- policy needs X votes to pass from a voting body, all present need to vote.
+* Recruitment?
+
 ## MISSIONS
 To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud.
 
