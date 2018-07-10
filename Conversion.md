@@ -165,11 +165,6 @@ Starting with the most populous District, and proceeding in order of population,
 ### Step 2: Score Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
-
-
-## [[SOME STUFF]]
-Where does this go?
-
 ## WINNING THE GAME
 The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
 
@@ -183,8 +178,6 @@ Knowing how to force the game to end when your Power score will be higher than y
 * **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of Scoring power, the new Supreme Leader may claim sole victory, and all other players are encouraged to stand and applaud.
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
-
-
 
 ## ADDITIONAL RULES
 
@@ -283,3 +276,6 @@ Players can earn in of the following ways:
 * Elite leaders of powerful organizations may claim a number of that organization's Power tokens for themselves. The number of Power conferred by Elite positions is dependent upon the Power and Loyalty of the backing organization.
 
 * Influence over winning coalition leaders scores the influencing player additional Power tokens at the end of the game.
+
+## [[SOME STUFF]]
+Where does this go?
