@@ -27,6 +27,10 @@ The amount of power you can score depends on the power of the leaders or faction
 
 ## COMPONENT LIST
 
+* Item
+* Item
+* Item
+
 ## IMPORTANT CONCEPTS
 
 ### POWER
@@ -65,6 +69,10 @@ The following color-coded ideologies are available by default:
 * Grey = Disengaged Peasantry, Traditionalists
 
 ## SETUP
+
+* First
+* Second
+* Third
 
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
