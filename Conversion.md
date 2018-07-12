@@ -45,11 +45,11 @@ The following color-coded ideologies are available by default:
 
 * Purple = Nobles, Aristocracy, Landed Gentry
 * Gold = Capitalists, Bankers, Free Marketeers
-* Blue = Liberals, Moderates, Politicians
 * Green = Officers, Soldiers
-* Red = Unionists, Revolutionaries, Socialists
+* Blue = Liberals, Moderates, Politicians
+* Red = Socialists, Revolutionaries, Unionists
 * Black = Nationalists, Authoritarians, Bureaucrats
-* Grey = Disengaged Peasantry, Traditionalists
+* Grey = Default Meeples Color, Nonideological
 
 ## SETUP
 
