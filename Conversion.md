@@ -39,7 +39,7 @@ Power is a measure of the national influence held by groups and individuals. The
 Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
 ### IDEOLOGY
-Ideologies are political groups with shared policy goals. Leaders can receive support from an ideology in exchange for loyalty and can gain power by rising in rank within their ideology. Ideologies gain power when their leaders become more prestigious, when their special objectives are met, or when specific national policies favor the politics of one ideology over another. 
+Ideologies are groups with shared policy goals. Leaders can receive support from an ideology in exchange for loyalty and can gain power by rising in rank within their ideology. Ideologies gain power when their leaders become more prestigious, when their special objectives are met, or when specific national policies favor the politics of one ideology over another. 
 
 The following color-coded ideologies are available by default:
 
