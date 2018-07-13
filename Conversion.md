@@ -39,16 +39,32 @@ Power is a measure of the national influence held by groups and individuals. The
 Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
 ### IDEOLOGY
-Ideologies are groups with shared policy goals. Leaders can receive support from an ideology in exchange for loyalty and can gain power by rising in rank within their ideology. Ideologies gain power when their leaders become more prestigious, when their special objectives are met, or when specific national policies favor the politics of one ideology over another. 
+Ideologies are groups with shared policy goals. 
 
 The following color-coded ideologies are available by default:
 
-* Purple = Nobles, Aristocracy, Landed Gentry
-* Gold = Capitalists, Bankers, Free Marketeers
-* Green = Officers, Soldiers
-* Blue = Liberals, Moderates, Politicians
-* Red = Socialists, Revolutionaries, Unionists
-* Black = Nationalists, Authoritarians, Bureaucrats
+* Purple - Nobility = Aristocracy, Monarchy, Landed Gentry
+* Blue - Liberalism = Parliamentarians, Centrists, Enlightenment Democrats
+* Gold - Capitalism = Industry, Finance, Trade, Free Marketeers
+* Red - Socialism = Communists, Socialists, Anarchists, Revolutionaries
+* Black - Nationalism = Fascists, Traditionalists, Nationalists, Authoritarians
+
+### NOBLE HOUSES
+Noble Houses are coalitions built around the power of a regional leader and legitimate successor to the throne. Leaders can receive support from a Noble House in exchange for loyalty and can gain power by rising in rank within that faction. Noble houses gain power when their leaders become more prestigious, when their leaders hold high office, when their special objectives are met, or when specific national policies are implemented.
+
+The following noble houses are available by default: 
+
+* House 1 = Lord One
+* House 2 = Lord Two
+* House 3 = Lord Three
+* House 4 = The Heir and The Duke
+
+### POLITICS
+Leaders can receive support from a political faction in exchange for loyalty and can gain power by rising in rank within that faction. Political factions gain power when their leaders become more prestigious, when their leaders hold high office, when their special objectives are met, or when specific national policies are implemented.
+
+* Blue = Liberals
+* Red = Socialists
+* Black = Fascists
 * Grey = Default Meeples Color, Nonideological
 
 ## SETUP
