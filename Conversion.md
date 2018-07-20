@@ -31,13 +31,6 @@ The amount of power you can score depends on the power of the leaders or faction
 * Item
 * Item
 
-## IMPORTANT CONCEPTS
-
-### POWER
-Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain their power by trading loyalty for the support of a powerful organization. More powerful organizations can offer more support in exchange for loyalty.
-
-Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
-
 ## SETUP
 
 * First
@@ -153,18 +146,25 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 This section contains all remaining game rules needed to play the game.
 
-## LEADERS
+## IMPORTANT CONCEPTS
+
+### POWER
+Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain their power by trading loyalty for the support of a powerful organization. More powerful organizations can offer more support in exchange for loyalty.
+
+Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
+
+### LEADERS
 Leaders are notable individuals represented by a leader card. Leaders can staff positions and can gain power and exert influence. Leaders can also have influence exerted upon them.
 
 Players choose a leader at the beginning of the game to be their character, but the vast majority of leaders are non-player leaders whose actions are automated according to the information on their card.
 
-### Leader Card Breakdown
+#### Leader Card Breakdown
 Leaders will display at least one skill icon and may be given a number of special attributes, such as families, titles, or personality traits. Leader cards are typically color coded to align them with one of the political ideologies. At the bottom of each leader card is the Influence section, where the social resource cost of influence is given.
 
-### Leader Automation
+#### Leader Automation
 Leaders 
 
-## INFLUENCE
+### INFLUENCE
 Influence determines the actions of non-player leaders and groups. Influence can be bought or scored by the application of social resources. Loyalty is one such resource, but there are four in total:
 
 * Loyalty
@@ -176,13 +176,13 @@ Multiple sources of influence can be placed on a leader at the same time. When r
 
 Players gain influence over organizations and individuals through the application of social resources.
 
-### Political Conflicts
+#### Political Conflicts
 
 * Cabinet Battles -- policy needs Y support to be approved by the head of state
 * Votes -- policy needs X votes to pass from a voting body, all present need to vote.
 * Recruitment?
 
-## NOBLE HOUSES
+### NOBLE HOUSES
 Noble Houses are coalitions built around the power of an important local family. Nobles are typically inheritors to titles, estates, and vast personal fortunes. The most powerful Nobles are those with a legitimate claim to the throne based upon lineage or historical record.
 
 Noble Houses are responsible for administering the regions they control. Leaders can earn valuable influence in exchange for useful service to the regional government of a Noble House or loyalty to the Noble family of the House.
@@ -194,7 +194,7 @@ The following noble houses are available by default:
 * House 4 = The Heir
 * House 2 = The Bastard
 
-## IDEOLOGY
+### IDEOLOGY
 Ideologies are systems of interlinking values and policy objectives which give a blueprint for how society should work. Leaders typically have an ideological alignment which influences their decisions and provides them with special advantages when that ideology is powerful.
 
 The following color-coded ideologies are available by default:
@@ -208,11 +208,13 @@ The following color-coded ideologies are available by default:
 
 Ideologies gain power when the state implements policies which benefit them, and when their prominent leaders control important government positions, or when aligned members of the populace are organized into political movements.
 
-### Political Movements
+#### Political Movements
 Movements arise when members of the populace organize around an ideology to protest against the state and advocate for social change. When an ideology develops a movement it gains assets and agents to allocate during the assignment phase. Powerful movements can also provide loyal leaders with valuable influence.
 
-### Revolutions
-National conditions can also lead to the growth of revolutionary political movements that seek to overthrow the government. Sufficiently powerful revolutionary movements will destabilize the nation and generate militia units to place Districts under martial law. If a majority of the Districts are controlled by the armies of any one faction, including Revolutionarie, the game immediately ends.
+#### Revolutions
+National conditions can also lead to the growth of revolutionary political movements that seek to overthrow the government. Sufficiently powerful revolutionary movements will destabilize the nation and generate militia units to place Districts under militia control.
+
+If a majority of the Districts are controlled by the armies of any one faction, including Revolutionaries, the game ends immediately.
 
 -------
 -------
