@@ -149,9 +149,9 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
 
-## POLITICS
 
-### LEADERS
+
+## LEADERS
 Leaders are notable individuals represented by a leader card. Leaders can staff positions and can gain power and exert influence. Leaders can also have influence exerted upon them.
 
 Players choose a leader at the beginning of the game to be their character, but the vast majority of leaders are non-player leaders whose actions are automated according to the information on their card.
@@ -162,7 +162,9 @@ Leaders will display at least one skill icon and may be given a number of specia
 #### Leader Automation
 Leaders 
 
-### INFLUENCE
+---
+
+## INFLUENCE
 Influence determines the actions of non-player leaders and groups. Influence can be bought or scored by the application of social resources. Loyalty is one such resource, but there are four in total:
 
 * Loyalty
@@ -179,6 +181,10 @@ Players gain influence over organizations and individuals through the applicatio
 * Cabinet Battles -- policy needs Y support to be approved by the head of state
 * Votes -- policy needs X votes to pass from a voting body, all present need to vote.
 * Recruitment?
+
+---
+
+## ADMINISTRATION
 
 ### NOBLE HOUSES
 Noble Houses are coalitions built around the hereditary title of a powerful local family. Nobles are typically inheritors to titles, estates, and vast personal fortunes. The most powerful Nobles are those with a legitimate claim to the throne based upon lineage or historical record.
@@ -213,6 +219,8 @@ Movements arise when members of the populace organize around an ideology to prot
 National conditions can also lead to the growth of revolutionary political movements that seek to overthrow the government. Sufficiently powerful revolutionary movements will destabilize the nation and generate militia units to place Districts under militia control.
 
 If a majority of the Districts are controlled by the armies of any one faction, including Revolutionaries, the game ends immediately.
+
+---
 
 ## ADDITIONAL RULES
 
