@@ -38,32 +38,6 @@ Power is a measure of the national influence held by groups and individuals. The
 
 Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
-### IDEOLOGY
-Ideologies are systems of interlinking values and policy objectives which give a blueprint for how society should work. Leaders typically have an ideological alignment which influences their decisions and provides them with special advantages when that ideology is powerful.
-
-Ideologies gain power when the state implements policies which benefit them, and when their prominent leaders control important government positions, or when aligned members of the populace are organized into political movements.
-
-Political movements arise when the people adopt an ideology as a way to protest the state and organize for social change. Several national conditions can lead to the growth of political movements. When an ideology develops a movement it gains assets and agents to provide important aligned leaders. Powerful movements can also provide loyal leaders with valuable influence.
-
-The following color-coded ideologies are available by default:
-
-* Purple - Nobility = Monarchy, Aristocracy, Landed Gentry
-* Blue - Liberalism = Parliamentarians, Centrists, Enlightenment Democrats
-* Gold - Capitalism = Industry, Finance, Trade, Free Marketeers
-* Red - Socialism = Communists, Anarchists, Revolutionaries
-* Black - Nationalism = Fascists, Authoritarians
-* Grey - Apathy = Default Meeples Color, Nonideological
-
-### NOBLE HOUSES
-Noble Houses are coalitions built around the power of a legitimate successor to the throne. Leaders can receive support from a Noble House in exchange for loyalty and can gain power by rising in rank within that faction. Noble houses gain power when their leaders become more prestigious, when their leaders hold high office, when their special objectives are met, or when specific national policies are implemented.
-
-The following noble houses are available by default: 
-
-* House 1 = Lord One
-* House 2 = Lord Two
-* House 3 = The Duke
-* House 4 = The Heir
-
 ## SETUP
 
 * First
@@ -208,6 +182,39 @@ Players gain influence over organizations and individuals through the applicatio
 * Cabinet Battles -- policy needs Y support to be approved by the head of state
 * Votes -- policy needs X votes to pass from a voting body, all present need to vote.
 * Recruitment?
+
+## IDEOLOGY
+Ideologies are systems of interlinking values and policy objectives which give a blueprint for how society should work. Leaders typically have an ideological alignment which influences their decisions and provides them with special advantages when that ideology is powerful.
+
+Ideologies gain power when the state implements policies which benefit them, and when their prominent leaders control important government positions, or when aligned members of the populace are organized into political movements.
+
+### Political Movements
+Movements arise when agitated members of the populace adopt an ideology and organize to protest the state and advocate for social change. Several national conditions can lead to the growth of several political movements. When an ideology develops a movement it gains assets and agents to allocate during the assignment phase. Powerful movements can also provide loyal leaders with valuable influence.
+
+The following color-coded ideologies are available by default:
+
+* Purple - Nobility = Monarchy, Aristocracy, Landed Gentry
+* Blue - Liberalism = Parliamentarians, Centrists, Enlightenment Democrats
+* Gold - Capitalism = Industry, Finance, Trade, Free Marketeers
+* Red - Socialism = Communists, Anarchists, Revolutionaries
+* Black - Nationalism = Fascists, Authoritarians
+* Grey - None = Default Meeples Color, Nonideological Leaders
+
+## NOBLE HOUSES
+Noble Houses are coalitions built around the power of an important local family. Nobles are typically inheritors to titles, estates, and vast personal fortunes. The most powerful Nobles are those with a legitimate claim to the throne based upon lineage or historical record.
+
+Noble Houses are responsible for administering the regions they control. Leaders can earn valuable influence in exchange for useful service to the regional government of a Noble House or loyalty to the Noble family of the House.
+
+The following noble houses are available by default: 
+
+* House 1 = Lord One
+* House 3 = The Duke
+* House 4 = The Heir
+* House 2 = The Bastard
+
+-------
+-------
+-------
 
 ## MISSIONS
 To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud.
