@@ -39,33 +39,30 @@ Power is a measure of the national influence held by groups and individuals. The
 Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
 ### IDEOLOGY
-Ideologies are groups with shared policy goals. 
+Ideologies are systems of interlinking values and policy objectives which give a blueprint for how society should work. Leaders typically have an ideological alignment which influences their decisions and provides them with special advantages when that ideology is powerful.
+
+Ideologies gain power when the state implements policies which benefit them, and when their prominent leaders control important government positions, or when aligned members of the populace are organized into political movements.
+
+Political movements arise when the people adopt an ideology as a way to protest the state and organize for social change. Several national conditions can lead to the growth of political movements. When an ideology develops a movement it gains assets and agents to provide important aligned leaders. Powerful movements can also provide loyal leaders with valuable influence.
 
 The following color-coded ideologies are available by default:
 
-* Purple - Nobility = Aristocracy, Monarchy, Landed Gentry
+* Purple - Nobility = Monarchy, Aristocracy, Landed Gentry
 * Blue - Liberalism = Parliamentarians, Centrists, Enlightenment Democrats
 * Gold - Capitalism = Industry, Finance, Trade, Free Marketeers
-* Red - Socialism = Communists, Socialists, Anarchists, Revolutionaries
-* Black - Nationalism = Fascists, Traditionalists, Nationalists, Authoritarians
+* Red - Socialism = Communists, Anarchists, Revolutionaries
+* Black - Nationalism = Fascists, Authoritarians
+* Grey - Apathy = Default Meeples Color, Nonideological
 
 ### NOBLE HOUSES
-Noble Houses are coalitions built around the power of a regional leader and legitimate successor to the throne. Leaders can receive support from a Noble House in exchange for loyalty and can gain power by rising in rank within that faction. Noble houses gain power when their leaders become more prestigious, when their leaders hold high office, when their special objectives are met, or when specific national policies are implemented.
+Noble Houses are coalitions built around the power of a legitimate successor to the throne. Leaders can receive support from a Noble House in exchange for loyalty and can gain power by rising in rank within that faction. Noble houses gain power when their leaders become more prestigious, when their leaders hold high office, when their special objectives are met, or when specific national policies are implemented.
 
 The following noble houses are available by default: 
 
 * House 1 = Lord One
 * House 2 = Lord Two
-* House 3 = Lord Three
-* House 4 = The Heir and The Duke
-
-### POLITICS
-Leaders can receive support from a political faction in exchange for loyalty and can gain power by rising in rank within that faction. Political factions gain power when their leaders become more prestigious, when their leaders hold high office, when their special objectives are met, or when specific national policies are implemented.
-
-* Blue = Liberals
-* Red = Socialists
-* Black = Fascists
-* Grey = Default Meeples Color, Nonideological
+* House 3 = The Duke
+* House 4 = The Heir
 
 ## SETUP
 
