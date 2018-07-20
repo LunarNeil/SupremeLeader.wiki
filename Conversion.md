@@ -164,7 +164,6 @@ Leaders will display at least one skill icon and may be given a number of specia
 ### Leader Automation
 Leaders 
 
-
 ## INFLUENCE
 Influence determines the actions of non-player leaders and groups. Influence can be bought or scored by the application of social resources. Loyalty is one such resource, but there are four in total:
 
@@ -183,23 +182,6 @@ Players gain influence over organizations and individuals through the applicatio
 * Votes -- policy needs X votes to pass from a voting body, all present need to vote.
 * Recruitment?
 
-## IDEOLOGY
-Ideologies are systems of interlinking values and policy objectives which give a blueprint for how society should work. Leaders typically have an ideological alignment which influences their decisions and provides them with special advantages when that ideology is powerful.
-
-Ideologies gain power when the state implements policies which benefit them, and when their prominent leaders control important government positions, or when aligned members of the populace are organized into political movements.
-
-### Political Movements
-Movements arise when agitated members of the populace adopt an ideology and organize to protest the state and advocate for social change. Several national conditions can lead to the growth of several political movements. When an ideology develops a movement it gains assets and agents to allocate during the assignment phase. Powerful movements can also provide loyal leaders with valuable influence.
-
-The following color-coded ideologies are available by default:
-
-* Purple - Nobility = Monarchy, Aristocracy, Landed Gentry
-* Blue - Liberalism = Parliamentarians, Centrists, Enlightenment Democrats
-* Gold - Capitalism = Industry, Finance, Trade, Free Marketeers
-* Red - Socialism = Communists, Anarchists, Revolutionaries
-* Black - Nationalism = Fascists, Authoritarians
-* Grey - None = Default Meeples Color, Nonideological Leaders
-
 ## NOBLE HOUSES
 Noble Houses are coalitions built around the power of an important local family. Nobles are typically inheritors to titles, estates, and vast personal fortunes. The most powerful Nobles are those with a legitimate claim to the throne based upon lineage or historical record.
 
@@ -211,6 +193,26 @@ The following noble houses are available by default:
 * House 3 = The Duke
 * House 4 = The Heir
 * House 2 = The Bastard
+
+## IDEOLOGY
+Ideologies are systems of interlinking values and policy objectives which give a blueprint for how society should work. Leaders typically have an ideological alignment which influences their decisions and provides them with special advantages when that ideology is powerful.
+
+The following color-coded ideologies are available by default:
+
+* Purple - Nobility = Monarchy, Aristocracy, Landed Gentry
+* Blue - Liberalism = Parliamentarians, Centrists, Enlightenment Democrats
+* Gold - Capitalism = Industry, Finance, Trade, Free Marketeers
+* Red - Socialism = Communists, Anarchists, Revolutionaries
+* Black - Nationalism = Fascists, Authoritarians
+* Grey - None = Default Meeples Color, Nonideological Leaders
+
+Ideologies gain power when the state implements policies which benefit them, and when their prominent leaders control important government positions, or when aligned members of the populace are organized into political movements.
+
+### Political Movements
+Movements arise when members of the populace organize around an ideology to protest against the state and advocate for social change. When an ideology develops a movement it gains assets and agents to allocate during the assignment phase. Powerful movements can also provide loyal leaders with valuable influence.
+
+### Revolutions
+National conditions can also lead to the growth of revolutionary political movements that seek to overthrow the government. Sufficiently powerful revolutionary movements will destabilize the nation and generate militia units to place Districts under martial law. If a majority of the Districts are controlled by the armies of any one faction, including Revolutionarie, the game immediately ends.
 
 -------
 -------
