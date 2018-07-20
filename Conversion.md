@@ -149,18 +149,25 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
 
-
-
 ## LEADERS
-Leaders are notable individuals represented by a leader card. Leaders can staff positions and can gain power and exert influence. Leaders can also have influence exerted upon them.
+Leaders are notable individuals who can staff important positions and can gain power and exert influence. Leaders can also have influence exerted upon them. Leaders are represented by a leader card.
 
-Players choose a leader at the beginning of the game to be their character, but the vast majority of leaders are non-player leaders whose actions are automated according to the information on their card.
+Players choose one leader at the beginning of the game to be their character. The remainder have their actions automated according to the information on their card.
 
-#### Leader Card Breakdown
-Leaders will display at least one skill icon and may be given a number of special attributes, such as families, titles, or personality traits. Leader cards are typically color coded to align them with one of the political ideologies. At the bottom of each leader card is the Influence section, where the social resource cost of influence is given.
+### Leader Card Breakdown
+Leader Cards have the following major elements:
 
-#### Leader Automation
+* Name
+* Portrait
+* Title
+* Action Icons
+* Colored Ideology Frame
+* Influence
+
+### Leader Automation
 Leaders 
+
+
 
 ---
 
