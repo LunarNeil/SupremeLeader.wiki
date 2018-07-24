@@ -38,6 +38,14 @@ The amount of power you can score depends on the power of the leaders or faction
 * Third
 
 ## IMPORTANT CONCEPTS
+### Politics
+### Power
+### Leaders
+### Influence
+### Administration
+
+## POWER
+Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain power by trading loyalty for the support of a powerful organization. 
 
 ## LEADERS
 Leaders are notable individuals who can staff important positions and can gain power and exert influence. Leaders can also have influence exerted upon them. Leaders are represented by a leader card.
@@ -110,11 +118,6 @@ Movements arise when members of the populace organize around an ideology to prot
 National conditions can also lead to the growth of revolutionary political movements that seek to overthrow the government. Sufficiently powerful revolutionary movements will destabilize the nation and generate militia units to place Districts under militia control.
 
 If a majority of the Districts are controlled by the armies of any one faction, including Revolutionaries, the game ends immediately.
-
-## POWER
-Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain their power by trading loyalty for the support of a powerful organization. More powerful organizations can offer more support in exchange for loyalty.
-
-Organizations gain or lose power as their national influence changes throughout the game. Players can shift the balance of power by promoting leaders and implementing policies that favor some groups over others.
 
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
