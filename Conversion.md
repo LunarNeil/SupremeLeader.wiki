@@ -38,11 +38,19 @@ The amount of power you can score depends on the power of the leaders or faction
 * Third
 
 ## IMPORTANT CONCEPTS
-### Politics
+The following are important concepts and their definitions as used within the game of SUPREME LEADER.
+
 ### Power
+Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain power by trading loyalty for the support of a powerful organization. 
+
 ### Leaders
+Leaders are notable individuals who can fill positions and who can gain power and exert influence. Leaders can also have influence exerted upon them. Leaders are represented by a leader card that contains the information needed to automate their actions.
+
+### Positions
+Leaders can be assigned to vacant positions within the government or other organizations in order to improve the capabilities of those organizations. Positions are represented by a Portfolio card that describes the job demands... or maybe by a Job Badge that can be flipped when work has been done? Positions provide leaders with social resources such as Wealth and Prestige in exchange for their loyalty and hard work. 
+
 ### Influence
-### Administration
+Influence is the capacity to affect the decisions of others. Influence is represented by tokens placed on the leader card automation area. Influence can be scored on a leader by employing them or applied directly using social resources such as Wealth or Prestige. When multiple sources of influence conflict Leaders always resolve in favor of the higher influence score.
 
 ## POWER
 Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain power by trading loyalty for the support of a powerful organization. 
