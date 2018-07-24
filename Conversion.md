@@ -237,6 +237,11 @@ This section contains all remaining game rules needed to play the game.
 -------
 -------
 
+## [[DUMPBOX]]
+
+## [[SOME STUFF]]
+Where does this go?
+
 ## MISSIONS
 To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud.
 
@@ -255,8 +260,3 @@ Other Mission Rules:
 When a mission is attempted “against a leader,” it is attempted in that leader’s system.
 Some mission cards have a leader’s image below the skill requirement.
 Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
-
-## [[DUMPBOX]]
-
-## [[SOME STUFF]]
-Where does this go?
