@@ -263,5 +263,7 @@ Any leader can attempt these missions. However, if the indicated leader attempts
 
 ## [[DUMPBOX]]
 
+## [[MAP OF COURT]]
+
 ## [[SOME STUFF]]
 Where does this go?
