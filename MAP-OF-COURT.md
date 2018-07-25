@@ -1,4 +1,3 @@
-### Map of the Court
 The Court is a complex web of alliances, authorities, privileges, and responsibilities. The path to power within the Court lies with the favor of those above you, especially the King, and the obedience of those you depend upon to do your own duties to the satisfaction of management. This structure is not made simpler by the overlapping responsibilities of each appointment and the fluid nature of Royal favor. The following is a rough hierarchical map of the power structure of the Court, including all the notable positions and ignoring the various clerks and menials that each major appointment requires to fully staff the government.
 
 * Royal Family - At the top of the pyramid is the royal family itself. Only the King wields any real power, though all of them posses substantial influence and some may even have important titles and appointments. They give the orders.
@@ -34,3 +33,18 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 * High Servants - These are menial positions which could be handed to commoners, but are often given to lower nobility or their relations because these High Servants are, by their very nature, in the proximity of powerful individuals. That access is precisely what a courtier desires, so a High Servant may be of low rank, but still treated with deference by courtiers and low nobles because High Servants act as an extension of those they serve.
 
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
+
+## BREAKDOWN
+These are the roles most important to maintaining a functioning national government:
+
+* The Royal Court: state administration, royal chancery, intelligence, and constabulary
+* The Royal Chamber: the monarchal privileges and prerogatives of the chamber
+* Parliament (or Imperial/Royal Council): taxation and legislative co-approval
+* Council of Governors (may be just part of the parliament)
+* New Parliament (with a lower house or State Council)
+* Ministry of Justice: police, prisons, censorship, trials, etc
+* Ministry of War: defense, national security, etc
+* Ministry of Trade: economy, commerce, industry, foreign trade, etc
+* Ministry of Estates: royal and noble lands, agriculture, housing, etc
+* The Royal Treasury: national taxation and disbursement 
+* (too odd to delete) Ministry of National Enlightenment: education and religion, maybe expansion?
