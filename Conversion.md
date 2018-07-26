@@ -144,34 +144,11 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
 
----
-
 ## ADDITIONAL RULES
 
 This section contains all remaining game rules needed to play the game.
 
 -------
--------
--------
-
-## MISSIONS
-To reveal a mission, the player chooses a facedown mission card that one of his leaders is assigned to. He flips the card faceup and reads the card aloud.
-
-Most mission cards instruct the player to “attempt” or “resolve” the mission in a system. He must declare the system in which he is attempting the mission, but he does not make any other decisions at this time. Then he places his leader in the declared system. For example, if the card reads “Attempt in any system,” the player would immediately take the leader from this mission card and place it in any system on the game board. Important: If a mission is attempted or resolved in the “Rebel Base” space, the leader is placed in the “Rebel Base” space of the game board and not in the system where the Rebel base is hidden.
-
-Missions use two different terms that dictate the outcome of the card:
-
-The term resolve means that the card’s ability automatically occurs and cannot be opposed.
-The term attempt means that the card’s ability is only performed if the mission succeeds. The mission will automatically succeed unless it is opposed by an opponent’s leader, which is explained below.
-Important: After using a starting mission card, the player returns the card to his hand. All other mission cards are discarded after use.
-
-Opposing a Mission
-After a player declares where he is attempting a mission, his opponent has a chance to send one leader from his leader pool to oppose that mission. An opposing leader is placed in the system where the mission is being attempted. If both players have a leader in the system, the mission is opposed. Both players roll dice to determine whether the mission succeeds or fails. Each player rolls dice (of any color) equal to the combined number of skill icons on all of his leaders in the system. He rolls dice only for skill icons that match the mission’s skill requirement. Each 󲅐 and 󲅒 rolled is one success. Each 󲅑 rolled is two successes. If the player attempting the mission rolls more successes than his opponent, the mission succeeds and he performs the “If successful” ability on the card. If he rolls equal to or fewer successes than his opponent, the mission fails and he does not perform the ability on the card.
-
-Other Mission Rules:
-When a mission is attempted “against a leader,” it is attempted in that leader’s system.
-Some mission cards have a leader’s image below the skill requirement.
-Any leader can attempt these missions. However, if the indicated leader attempts this mission, he adds two successes to his dice roll. If the mission is resolved instead of attempted, the card’s ability will list an additional effect if the matching leader resolves this mission. The color of the leader’s frame is relevant only in the team game.
 
 ## [[DUMPBOX]]
 
