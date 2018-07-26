@@ -37,14 +37,19 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 ## BREAKDOWN
 These are the roles most important to maintaining a functioning national government:
 
-* The Royal Court: state administration, royal chancery, intelligence, and constabulary
+### State Administration
+* The Royal Court: bureaucracy, chancery, intelligence, and Court Constabulary
 * The Royal Chamber: the monarchal privileges and prerogatives of the chamber
-* Parliament (or Imperial/Royal Council): taxation and legislative co-approval
-* Council of Governors (may be just part of the parliament)
-* New Parliament (with a lower house or State Council)
+* The Royal Treasury: taxation organization and disbursement 
+
+### District Administration
+* Governors, Knights, Judges, Tax Collectors
+
+### Parliament
+* Parliament (or Imperial/Royal Council before a Council of Commons is enacted): taxation and legislative co-approval
+
+### Government
 * Ministry of Justice: police, prisons, censorship, trials, etc
 * Ministry of War: defense, national security, etc
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
-* The Royal Treasury: national taxation and disbursement 
-* (too odd to delete) Ministry of National Enlightenment: education and religion, maybe expansion?
