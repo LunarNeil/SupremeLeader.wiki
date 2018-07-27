@@ -55,11 +55,21 @@ These are the roles most important to maintaining a functioning national governm
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
 ### What are Jobs?
-Jobs allow organizations to organize the labor, skills, or abilities of several individuals into a single effort. The kind of Jobs we care about in the game are Influential Positions which are held by Leaders.
+`Jobs are Positions. Most of these are permanent Government infrastructure, but some might be created mid-game by the growth of movements and corporations. Jobs funnel power up a hierarchy in exchange for organizational loyalty and rewards, typically salary.`
 
-`Jobs allow organizations to organize the labor, skills, or abilities of several individuals into a single effort. The kind of Jobs we care about in the game are Influential Positions which are held by Leaders.`
+Jobs allow organizations to organize the labor, skills, or abilities of several individuals into a single effort. The kind of Jobs we care about in the game are Influential Positions which are held by Leaders. There are both Senior and Subordinate Positions and the creation of a Position should require both.
+
+Position Openings must also be staffed before they can provide Actions. Anyone who holds a position gain a small staffing salary or other bonus. Several factors can change the allocation of positions within the government. Positions need to be filled for them to perform actions.
+
+If a superior position is left empty (or staffed by rank incompetent) then the automation should trigger the nomination of a replacement. The nomination of an inferior position should only be done at the bare minimum.
+
+It may be that a Superior Position comes with a target number of subordinates and total skills for efficiency or some other metric helps adjust the disposition of the state apparatus. Money should also be involved. Deliberately understaffing an agency makes perfect sense, as does starving it of funds, or reorganizing it with new staffers.
+
+There may be an 'ideal trend' for this to follow but I do not yet know what it is.
 
 #### Getting a Job
+`Senior Positions cannot be erased or left vacant when they have filled Subordinate Positions. Subordinates will automatically advance to fill vacant Senior positions. When more than one qualified subordinates apply for a position, or when none of the subordinates are qualified, or when it is explicitly an 'open' vacancy, the Nomination process is used. Nominations should have simple checklist automation and resolve the same turn they begin.`
+
 Leaders gain positions when organization leadership approves a nomination on their behalf. Many positions will have application guidelines that restrict nominations to a select few. Some positions allow leaders to nominate themselves and others require nominations to be issued by the existing leadership. Nominations are given final selection according to the rules of the organization and the leadership in charge.
 
 When the organization approves the nomination and the leader accepts the nomination (these should generally happen in coordination with one another) then the leader is given the position at the end of the turn and begins the next turn with that position held.
