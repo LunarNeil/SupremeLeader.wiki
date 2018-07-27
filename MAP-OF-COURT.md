@@ -54,8 +54,72 @@ These are the roles most important to maintaining a functioning national governm
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
+### What are Jobs?
+Jobs allow organizations to organize the labor, skills, or abilities of several individuals into a single effort. The kind of Jobs we care about in the game are Influential Positions which are held by Leaders.
+
+#### Getting a Job
+Leaders gain positions when organization leadership approves a nomination on their behalf. Many positions will have application guidelines that restrict nominations to a select few. Some positions allow leaders to nominate themselves and others require nominations to be issued by the existing leadership. Nominations are given final selection according to the rules of the organization and the leadership in charge.
+
+When the organization approves the nomination and the leader accepts the nomination (these should generally happen in coordination with one another) then the leader is given the position at the end of the turn and begins the next turn with that position held.
+
+Some positions, such as positions of higher rank in the organization, may require that the leader already have one or more loyalty tokens from that organization. See below. This mechanic operates to effectively limit some jobs to members of that organization with experience and good standing within that organization.
+
+#### Keeping a Job
+Holding an "Influential Position" puts a Leader into the hierarchy of that organization. Rank and Prestige may be among the benefits they receive. Leaders gain rewards as long as they perform up to the expectations of their Leadership. Performing up to the expectations may allow a leader to advance upward in the hierarchy when a position opens up (for any reason) and failing to perform may result in a leader being replaced or removed.
+
+Organizations evaluate performance according to their own special rules. Performance is typically tracked with "loyalty" bonus points, which may also be called approval or favor or such. Certain behaviors may carry a loyalty cost while others grant a loyalty bonus. Some of these will be basic rules that guide the non-player characters and others may be complex gambits only available with ambitious player interference. 
+
+For example, to use Star Wars Rebellion rules, there could be a penalty for failing a mission. Imperial Leaders who fail a mission or a combat would lose an Imperial Favor token. In our game Loyalty tokens could be revoked for supporting hostile policy.
+
+If we can make most decisions in the game a "Yes/No" choice then it is easier to track when a leader votes Yes or No and it is easy to understand how Leadership responds to subordinates who vote No on their directives.
+
+#### Losing a Job
+Organizations may have special rules which trigger an expulsion when a leader exhausts their bonus loyalty from bad performance or improper conduct. This would allow leaders who perform badly (or are sabotaged) to be knocked out of their positions in an easily automated fashion.
+
+Leaders who have no Leadership (those at the top of their org chart) would not get removed for doing a bad job, but may still have backers essential to keep power that they must serve, or require organizational support to maintain power, and may still be able to be removed by assassination, arrest, or replacement (coup).
+
+#### Performing a Job
+Jobs will send you tasks and performing those tasks requires an action. Leadership positions may also require leaders to perform specific actions (such as allocating certain numbers of units in such a way on the map) in response to other tasks. This is common in the government where orders come from the King and move down the chain of command.
+
+Performing a Job may be the simplest form of Yes/No choice for tracking loyalty bonuses.
+
+I think that the benefits for holding a position should be passive (such as a salary) but the actions taken are active. Positions that grant benefits for action should be restricted. Actions require simulation and simulation requires influence evaluation so prompting actions should be something done to key leadership and not subordinates, unless ambitious players intervene using intrigues or influence campaigns.
+
+#### Resolving Job Performance
+Job performance may require randomization to resolve. It may not. In either case donating the abilities of the leader to the leadership or organization is an action and when possible should be done in whatever manner already exists for tracking action expenditure.
+
+Donating abilities or skills might be simply "tapping" themselves to grant a bonus to the task or the leadership for resolution. It may be more complex. It might be either, depending on circumstance.
+
+In any case, leaders who are not players should generally always accept a request from leadership to perform a task, and when they perform the task they provide a benefit toward the completion or advancement of a task. If the benefit is within desired parameters then the expectations have been met and the leader maintains their current loyalty.
+
+These benefits should be designed in such a manner that some leaders are better for some positions than for others. Some leaders may also be more incompetent than others. But some leaders may still be attractive, despite incompetence, for the ease with which they are influenced.
+
+It seems that the best way to do this is to provide "Skill Points" which are resolved ala missions in Rebellion, which are pooled with other active leaders and resolved. The daily routine Jobs may require different skill points than special Tasks (Intrigues or Challenges, or Missions) and may lead to interesting situations.
+
+Performing a daily task may be necessary to maintain the flow of government or business. This may be related to long-term goals or some form of daily upkeep. Making this more interesting would be nice.
+
 ### Jobs
 * Leaders
-* * Test
-* * Test
-* Actions 
+* * How to Slot a Job
+* * Holding a Job
+* * Leader Skills
+* * Job Requirements
+* * Job Failures
+* * Job Benefits
+* * Influence from Jobs
+* * Dynamics of Getting, Losing, Influencing in Employment
+* Actions
+* * Automating Job Filling
+* * Automating Acceptance or Rejection
+* * Automating the Job Negotiation
+* * Job Action Economy
+* * Applying for a Job
+* * Applying for Major Jobs
+* * Applying for an Open Job
+* * Applying for a New or Unknown Job
+* * Applying for Leadership or Founding a Company
+* Government
+* * Resolving National Effects of Government Action
+* * Simulating Job Performance
+* * Simulating Hierarchical Perspectives on Job Performance
+* * Allocating Favor/Prestige/Threats to allow for action constraint
