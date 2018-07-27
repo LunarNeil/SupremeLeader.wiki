@@ -53,3 +53,9 @@ These are the roles most important to maintaining a functioning national governm
 * Ministry of War: defense, national security, etc
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
+
+### Jobs
+* Leaders
+* * Test
+* * Test
+* Actions 
