@@ -57,6 +57,8 @@ These are the roles most important to maintaining a functioning national governm
 ### What are Jobs?
 Jobs allow organizations to organize the labor, skills, or abilities of several individuals into a single effort. The kind of Jobs we care about in the game are Influential Positions which are held by Leaders.
 
+`Jobs allow organizations to organize the labor, skills, or abilities of several individuals into a single effort. The kind of Jobs we care about in the game are Influential Positions which are held by Leaders.`
+
 #### Getting a Job
 Leaders gain positions when organization leadership approves a nomination on their behalf. Many positions will have application guidelines that restrict nominations to a select few. Some positions allow leaders to nominate themselves and others require nominations to be issued by the existing leadership. Nominations are given final selection according to the rules of the organization and the leadership in charge.
 
