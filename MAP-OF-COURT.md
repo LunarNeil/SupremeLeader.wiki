@@ -35,10 +35,22 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
 
 ## BREAKDOWN
+Positions are handed out according to the 'Rules of Patronage' or the 'Rules of Merit' depending upon the organization and rules in play. These positions may have Nobility requirements and Ability recommendations which restrict their possible applicant pool. Positions come in Senior and Subordinate flavors.
+
+Senior Positions lead an organization. Senior Positions suffer consequences for failures of their organization. Senior Positions can also mark their favored Subordinates to succeed them.
+
+Subordinate Positions provide their abilities to an organization. Subordinate Positions may exist for a single specific task or role. Subordinate Positions include 'non-essential' positions such as Personal Secretaries which have no organizational role.
+
+* Jobs may have Nobility requirements
+* Jobs may have Ability recommendations
+* Check 1: Promote Favorite
+* Check 2: Appoint Loyalist
+* Check 3: Hire Specialist
+
 These are the roles most important to maintaining a functioning national government:
 
 ### State Administration
-* The Royal Court: bureaucracy, chancery, intelligence, and Court Constabulary
+* The Royal Court: bureaucracy, military, chancery, intelligence, and Court Constabulary
 * The Royal Chamber: the monarchal privileges and prerogatives of the chamber
 * The Royal Treasury: taxation organization and disbursement 
 
@@ -54,49 +66,19 @@ These are the roles most important to maintaining a functioning national governm
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
-### Job Selection Criteria
-There's three 'tiers' of jobs that we care about.
-
-First are the Noble Appointments made by the King and other fancy individuals. These are jobs filled by loyalists and friends to that individual and they're basically insulated from their own successes or failures. These are top-level management positions.
-
-Second are the mid-management positions held by people who need to do actual work. These jobs are filled by slightly more qualified individuals _in general_ but more importantly is their loyalty to the organization and the people who sit in the top-level management spots. They are insulated from the people who are above their bosses, so their "job performance" is less about "pleasing the king" and more about "doing the job they're asked to."
-
-Third are the work leaders who actually do most of the missions and duties. These are the 'X-COM Soldiers' that you slot into a mission, and their primary responsibility is to their middle-management bosses who need to get jobs done to keep their own jobs. This makes skill more valuable than loyalty, because they're really only there because they can't be higher up.
-
-So the way it works is this:
-
-* The King appoints Favorites to top posts as a reward for being his favorites. These posts may be banned for anyone not of a noble stature. Favorites may have posts they favor the most, which influence the King's reward logic. The King may also choose not to bother with anything but top-level head appointments.
-* Heads hire or appoint their own staff if none exists. Heads also choose based on favor. Heads may only have like one personal secretary and a few department leads. They may also be the only go-between between the operatives who do stuff and the King.
-* Operatives are hired to fill out these organizations with qualified workers. There may some sense of seniority, such as loyalty tracking, which may be as simple as "one of the workers is the 'favorite worker' and that badge passes between operatives" and that would let us have big staffs without needing to specify each posting.
-
-### What are Jobs?
-`Jobs are Positions. Most of these are permanent Government infrastructure, but some might be created mid-game by the growth of movements and corporations. Jobs funnel power up a hierarchy in exchange for organizational loyalty and rewards, typically salary.`
-
-Jobs allow organizations to organize the labor, skills, or abilities of several individuals into a single effort. The kind of Jobs we care about in the game are Influential Positions which are held by Leaders. There are both Senior and Subordinate Positions and the creation of a Position should require both.
-
-Position Openings must also be staffed before they can provide Actions. Anyone who holds a position gain a small staffing salary or other bonus. Several factors can change the allocation of positions within the government. Positions need to be filled for them to perform actions.
-
-If a superior position is left empty (or staffed by rank incompetent) then the automation should trigger the nomination of a replacement. The nomination of an inferior position should only be done at the bare minimum.
-
 It may be that a Superior Position comes with a target number of subordinates and total skills for efficiency or some other metric helps adjust the disposition of the state apparatus. Money should also be involved. Deliberately understaffing an agency makes perfect sense, as does starving it of funds, or reorganizing it with new staffers.
 
 There may be an 'ideal trend' for this to follow but I do not yet know what it is.
 
 #### Getting a Job
-`Senior Positions cannot be erased or left vacant when they have filled Subordinate Positions. Subordinates will automatically advance to fill vacant Senior positions. When more than one qualified subordinates apply for a position, or when none of the subordinates are qualified, or when it is explicitly an 'open' vacancy, the Nomination process is used. Nominations should have simple checklist automation and resolve the same turn they begin.`
+Senior Positions cannot be erased or left vacant when they have filled Subordinate Positions. Subordinates will automatically advance to fill vacant Senior positions. When more than one qualified subordinates apply for a position, or when none of the subordinates are qualified, or when it is explicitly an 'open' vacancy, the Nomination process is used. Nominations should have simple checklist automation and resolve the same turn they begin.
 
 Leaders gain positions when organization leadership approves a nomination on their behalf. Many positions will have application guidelines that restrict nominations to a select few. Some positions allow leaders to nominate themselves and others require nominations to be issued by the existing leadership. Nominations are given final selection according to the rules of the organization and the leadership in charge.
 
 When the organization approves the nomination and the leader accepts the nomination (these should generally happen in coordination with one another) then the leader is given the position at the end of the turn and begins the next turn with that position held.
 
-Some positions, such as positions of higher rank in the organization, may require that the leader already have one or more loyalty tokens from that organization. See below. This mechanic operates to effectively limit some jobs to members of that organization with experience and good standing within that organization.
-
 #### Keeping a Job
-Holding an "Influential Position" puts a Leader into the hierarchy of that organization. Rank and Prestige may be among the benefits they receive. Leaders gain rewards as long as they perform up to the expectations of their Leadership. Performing up to the expectations may allow a leader to advance upward in the hierarchy when a position opens up (for any reason) and failing to perform may result in a leader being replaced or removed.
-
 Organizations evaluate performance according to their own special rules. Performance is typically tracked with "loyalty" bonus points, which may also be called approval or favor or such. Certain behaviors may carry a loyalty cost while others grant a loyalty bonus. Some of these will be basic rules that guide the non-player characters and others may be complex gambits only available with ambitious player interference. 
-
-For example, to use Star Wars Rebellion rules, there could be a penalty for failing a mission. Imperial Leaders who fail a mission or a combat would lose an Imperial Favor token. In our game Loyalty tokens could be revoked for supporting hostile policy.
 
 If we can make most decisions in the game a "Yes/No" choice then it is easier to track when a leader votes Yes or No and it is easy to understand how Leadership responds to subordinates who vote No on their directives.
 
@@ -107,23 +89,6 @@ Leaders who have no Leadership (those at the top of their org chart) would not g
 
 #### Performing a Job
 Jobs will send you tasks and performing those tasks requires an action. Leadership positions may also require leaders to perform specific actions (such as allocating certain numbers of units in such a way on the map) in response to other tasks. This is common in the government where orders come from the King and move down the chain of command.
-
-Performing a Job may be the simplest form of Yes/No choice for tracking loyalty bonuses.
-
-I think that the benefits for holding a position should be passive (such as a salary) but the actions taken are active. Positions that grant benefits for action should be restricted. Actions require simulation and simulation requires influence evaluation so prompting actions should be something done to key leadership and not subordinates, unless ambitious players intervene using intrigues or influence campaigns.
-
-#### Resolving Job Performance
-Job performance may require randomization to resolve. It may not. In either case donating the abilities of the leader to the leadership or organization is an action and when possible should be done in whatever manner already exists for tracking action expenditure.
-
-Donating abilities or skills might be simply "tapping" themselves to grant a bonus to the task or the leadership for resolution. It may be more complex. It might be either, depending on circumstance.
-
-In any case, leaders who are not players should generally always accept a request from leadership to perform a task, and when they perform the task they provide a benefit toward the completion or advancement of a task. If the benefit is within desired parameters then the expectations have been met and the leader maintains their current loyalty.
-
-These benefits should be designed in such a manner that some leaders are better for some positions than for others. Some leaders may also be more incompetent than others. But some leaders may still be attractive, despite incompetence, for the ease with which they are influenced.
-
-It seems that the best way to do this is to provide "Skill Points" which are resolved ala missions in Rebellion, which are pooled with other active leaders and resolved. The daily routine Jobs may require different skill points than special Tasks (Intrigues or Challenges, or Missions) and may lead to interesting situations.
-
-Performing a daily task may be necessary to maintain the flow of government or business. This may be related to long-term goals or some form of daily upkeep. Making this more interesting would be nice.
 
 ### Jobs
 * Leaders
@@ -149,4 +114,4 @@ Performing a daily task may be necessary to maintain the flow of government or b
 * * Resolving National Effects of Government Action
 * * Simulating Job Performance
 * * Simulating Hierarchical Perspectives on Job Performance
-* * Allocating Favor/Prestige/Threats to allow for action constraint
+* * Allocating Favor/Prestige/Threats to allow for action constraints
