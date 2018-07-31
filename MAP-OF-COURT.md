@@ -54,6 +54,21 @@ These are the roles most important to maintaining a functioning national governm
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
+### Job Selection Criteria
+There's three 'tiers' of jobs that we care about.
+
+First are the Noble Appointments made by the King and other fancy individuals. These are jobs filled by loyalists and friends to that individual and they're basically insulated from their own successes or failures. These are top-level management positions.
+
+Second are the mid-management positions held by people who need to do actual work. These jobs are filled by slightly more qualified individuals _in general_ but more importantly is their loyalty to the organization and the people who sit in the top-level management spots. They are insulated from the people who are above their bosses, so their "job performance" is less about "pleasing the king" and more about "doing the job they're asked to."
+
+Third are the work leaders who actually do most of the missions and duties. These are the 'X-COM Soldiers' that you slot into a mission, and their primary responsibility is to their middle-management bosses who need to get jobs done to keep their own jobs. This makes skill more valuable than loyalty, because they're really only there because they can't be higher up.
+
+So the way it works is this:
+
+* The King appoints Favorites to top posts as a reward for being his favorites. These posts may be banned for anyone not of a noble stature. Favorites may have posts they favor the most, which influence the King's reward logic. The King may also choose not to bother with anything but top-level head appointments.
+* Heads hire or appoint their own staff if none exists. Heads also choose based on favor. Heads may only have like one personal secretary and a few department leads. They may also be the only go-between between the operatives who do stuff and the King.
+* Operatives are hired to fill out these organizations with qualified workers. There may some sense of seniority, such as loyalty tracking, which may be as simple as "one of the workers is the 'favorite worker' and that badge passes between operatives" and that would let us have big staffs without needing to specify each posting.
+
 ### What are Jobs?
 `Jobs are Positions. Most of these are permanent Government infrastructure, but some might be created mid-game by the growth of movements and corporations. Jobs funnel power up a hierarchy in exchange for organizational loyalty and rewards, typically salary.`
 
