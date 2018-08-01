@@ -34,20 +34,10 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
 
-## BREAKDOWN
-Positions are handed out according to the 'Rules of Patronage' or the 'Rules of Merit' depending upon the organization and rules in play. These positions may have Nobility requirements and Ability recommendations which restrict their possible applicant pool. Positions come in Senior and Subordinate flavors.
+## ORGANIZATIONS
+Organizations are the groups, like ministries or political movements, that perform most of the big national actions.
 
-Senior Positions lead an organization. Senior Positions suffer consequences for failures of their organization. Senior Positions can also mark their favored Subordinates to succeed them.
-
-Subordinate Positions provide their abilities to an organization. Subordinate Positions may exist for a single specific task or role. Subordinate Positions include 'non-essential' positions such as Personal Secretaries which have no organizational role.
-
-* Jobs may have Nobility requirements
-* Jobs may have Ability recommendations
-* Check 1: Promote Favorite
-* Check 2: Appoint Loyalist
-* Check 3: Hire Specialist
-
-These are the roles most important to maintaining a functioning national government:
+These are the organizations most important to maintaining a functioning national government:
 
 ### State Administration
 * The Royal Court: bureaucracy, military, chancery, intelligence, and Court Constabulary
@@ -66,9 +56,24 @@ These are the roles most important to maintaining a functioning national governm
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
-It may be that a Superior Position comes with a target number of subordinates and total skills for efficiency or some other metric helps adjust the disposition of the state apparatus. Money should also be involved. Deliberately understaffing an agency makes perfect sense, as does starving it of funds, or reorganizing it with new staffers.
+Organizations track morale/support and exert a degree of institutional influence over their leadership. This influence allows organizations to pressure leaders to fill vacant positions, to follow the rules of the organization, and to perform adequately in their position. Failure results in decreasing institutional morale and may trigger an oversight organization (parliament or the monarch) to replace senior leadership.
 
-There may be an 'ideal trend' for this to follow but I do not yet know what it is.
+### Filling or Vacating Positions
+Leadership Positions come in Senior and Subordinate flavors. Senior positions lead the organization and have greater influence over organization actions. Subordinate positions provide their abilities to accomplish organization goals.
+
+Organizations nominate successors for Senior Leadership
+
+Vacant positions draft a list of applicants according to the rules of the organization. Most organizations give final approval to the Senior leadership. This does mean influence can be applied to Senior leaders in order to buy an appointment, despite the merits of the applicant.
+
+Organizations tend to promote from within and hire new entry-level candidates from the Royal Houses and those appearing at Court.
+
+This is the 'Logic' used to fill a vacant position:
+
+* Attempt in the following order for each vacant position
+* 1) Nominate the most immediate Subordinate, then
+* 2) Nominate the most skilled Subordinate, then
+* 3) Nominate the most qualified Courtier
+* Check for Qualifications: Applicants must meet the Salary, Nobility, and Ability recommendations
 
 #### Getting a Job
 Senior Positions cannot be erased or left vacant when they have filled Subordinate Positions. Subordinates will automatically advance to fill vacant Senior positions. When more than one qualified subordinates apply for a position, or when none of the subordinates are qualified, or when it is explicitly an 'open' vacancy, the Nomination process is used. Nominations should have simple checklist automation and resolve the same turn they begin.
