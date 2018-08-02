@@ -45,26 +45,32 @@ The value of institutional benefits allows an organization to influence their le
 
 These are the organizations most important to maintaining a functioning national government:
 
-### State Administration
+#### State Administration
 * The Royal Court: bureaucracy, military, chancery, intelligence, and Court Constabulary
 * The Royal Chamber: the monarchal privileges and prerogatives of the chamber
 * The Royal Treasury: taxation organization and disbursement 
 
-### District Administration
+#### District Administration
 * Governors, Knights, Judges, Tax Collectors
 
-### Parliament
+#### Parliament
 * Parliament (or Imperial/Royal Council before a Council of Commons is enacted): taxation and legislative co-approval
 
-### Government
+#### Government
 * Ministry of Justice: police, prisons, censorship, trials, etc
 * Ministry of War: defense, national security, etc
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
-Organizations are formed by rules which specify what positions are available, what the evaluation criteria for qualified leadership is, what the goals of the organization are, what are the powers of leadership, and when the leadership gains or loses institutional benefits.
-
 ### Organization Rules and Norms
+Organization rules must specify what social barometers are tracked and how success is evaluated. These success metrics should include mechanics to unlock benefits such as institutional loyalty or institutional morale.
+
+It must also give setup instructions for the hierarchy of positions. These instructions should also include guidelines for evaluating potential staffers and feedback mechanics to influence leaders to staff in that way.
+
+Rules must also have explicit instructions on how organizations set objectives and provide feedback to leaders, as well as react via the influence mechanics to steer non-player characters toward organizational goals.
+
+`DEEP DIVE
+Test`
 
 ### Creating Hierarchies
 
