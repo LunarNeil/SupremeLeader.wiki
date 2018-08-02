@@ -34,8 +34,14 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
 
+-------------
+
 ## ORGANIZATIONS
-Organizations are the groups, like ministries or political movements, that perform most of the big national actions.
+Organizations are groups, like ministries or political movements, that perform most of the big national actions.
+
+Organizations are formed by rules which specify what positions are available, what the evaluation criteria for qualified leadership is, what the goals of the organization are, what are the powers of leadership, and when the leadership gains or loses institutional benefits.
+
+The value of institutional benefits allows an organization to influence their leaders. Leaders can also be punished, either directly using benefits removal or with removal by an oversight organization, for incompetent leadership.
 
 These are the organizations most important to maintaining a functioning national government:
 
@@ -56,16 +62,16 @@ These are the organizations most important to maintaining a functioning national
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
-Organizations track morale/support and exert a degree of institutional influence over their leadership. This influence allows organizations to pressure leaders to fill vacant positions, to follow the rules of the organization, and to perform adequately in their position. Failure results in decreasing institutional morale and may trigger an oversight organization (parliament or the monarch) to replace senior leadership.
+Organizations are formed by rules which specify what positions are available, what the evaluation criteria for qualified leadership is, what the goals of the organization are, what are the powers of leadership, and when the leadership gains or loses institutional benefits.
 
-### Filling or Vacating Positions
-Leadership Positions come in Senior and Subordinate flavors. Senior positions lead the organization and have greater influence over organization actions. Subordinate positions provide their abilities to accomplish organization goals.
+### Organization Rules and Norms
 
-Organizations nominate successors for Senior Leadership
+### Creating Hierarchies
 
-Vacant positions draft a list of applicants according to the rules of the organization. Most organizations give final approval to the Senior leadership. This does mean influence can be applied to Senior leaders in order to buy an appointment, despite the merits of the applicant.
+### Evaluating Qualified Leadership and Staffing Positions
+Organizations have guidelines for estimating the value of applicant qualifications. Employing an unqualified applicant may break organization rules or norms and as a result lower institutional morale and reduce institutional loyalty to the senior leadership.
 
-Organizations tend to promote from within and hire new entry-level candidates from the Royal Houses and those appearing at Court.
+Under the rules of rank and patronage, Senior leaders appoint Subordinate positions. 
 
 This is the 'Logic' used to fill a vacant position:
 
@@ -74,6 +80,16 @@ This is the 'Logic' used to fill a vacant position:
 * 2) Nominate the most skilled Subordinate, then
 * 3) Nominate the most qualified Courtier
 * Check for Qualifications: Applicants must meet the Salary, Nobility, and Ability recommendations
+
+### Setting Goals and Steering Actions
+
+### Leadership Powers
+
+### Insitutional Benefits and Influence
+
+### Oversight
+
+----------
 
 #### Getting a Job
 Senior Positions cannot be erased or left vacant when they have filled Subordinate Positions. Subordinates will automatically advance to fill vacant Senior positions. When more than one qualified subordinates apply for a position, or when none of the subordinates are qualified, or when it is explicitly an 'open' vacancy, the Nomination process is used. Nominations should have simple checklist automation and resolve the same turn they begin.
