@@ -69,8 +69,7 @@ It must also give setup instructions for the hierarchy of positions. These instr
 
 Rules must also have explicit instructions on how organizations set objectives and provide feedback to leaders, as well as react via the influence mechanics to steer non-player characters toward organizational goals.
 
-`DEEP DIVE
-Test`
+`Central Feedback Engine must have 'paths' that define the default behavior and treat a deviation from that path as a conflict, 'hooks' that pull an actor in certain direction and require an evaluation, 'sticks' that instantly respond to deviation from a followed path via a conflict resolution mechanic which prompts particpants to evaluate the cost of the stick versus the potential gain, and 'carrots' which increase the value of paths (including alternate paths) or hooks.`
 
 ### Creating Hierarchies
 
