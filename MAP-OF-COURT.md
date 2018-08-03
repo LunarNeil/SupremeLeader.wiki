@@ -87,18 +87,24 @@ Rules must also have explicit instructions on how organizations set objectives a
 * * Personal Beliefs (Identities, which are parts of yourself which can be threatened)
 
 * **Contracts**
-* * Gifting -- You pay a leader for their favor when there is no action or conflict.
-* * Bribery -- You pay a leader for their favor when there is an action but no conflict.
 * * Lobbying -- You pay a leader for an action and favor when there is no conflict.
 * * Conspiracy -- You pay a leader for an action and favor when there is a conflict.
 * * Treachery -- You pay a leader for an action and favor and loyalty when there is a conflict.
-* * Poaching -- You pay a leader for their loyalty when there is no conflict
+* * Poaching -- You pay a leader for their loyalty when there is no conflict.
+* * Deserting -- You lose a leader who you had the favor of.
+* * Commanding -- You make use of a leader who you have the favor of.
 * * Allegiances (Loyalties to an individual)
 * * Commitments (Loyalties to an organization or movement)
 
 * **Card Stuff**
 * * Passive Needs (Ranks of things which you need)
 * * Passive Desires (Resources you value)
+
+#### Card AI Inputs
+Requests for Actions
+
+#### Card AI Outputs
+Actions
 
 ### Creating Hierarchies
 
