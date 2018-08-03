@@ -71,6 +71,35 @@ Rules must also have explicit instructions on how organizations set objectives a
 
 `Central Feedback Engine must have 'paths' that define the default behavior and treat a deviation from that path as a conflict, 'hooks' that pull an actor in certain direction and require an evaluation, 'sticks' that instantly respond to deviation from a followed path via a conflict resolution mechanic which prompts particpants to evaluate the cost of the stick versus the potential gain, and 'carrots' which increase the value of paths (including alternate paths) or hooks.`
 
+* Ideology (and Identity) -- Weak pull but defines how you evaluate much of the following influences 
+* Loyalty --
+* Wealth (Cash + Luxury)
+* Threat
+* Rank (Title + Position)
+* Reputation
+
+**Paths** are the automatic 'first choices' made by a leader. Paths should be set out by Identity and Ideology in broad terms and specific terms by Social Constraints and the desire for Social Resources. When possible we should avoid overlapping paths.
+
+**Overlapping Paths** should be allegiances or loyalties. When your allegiances conflict you should end up having to choose one. Identity should maybe restrict the Allegiances you make and Allegiances should override Ideology.
+
+* **Outside Stuff**
+* * Societal Beliefs (Ideologies, which frame how you value certain things and society)
+* * Personal Beliefs (Identities, which are parts of yourself which can be threatened)
+
+* **Contracts**
+* * Gifting -- You pay a leader for their favor when there is no action or conflict.
+* * Bribery -- You pay a leader for their favor when there is an action but no conflict.
+* * Lobbying -- You pay a leader for an action and favor when there is no conflict.
+* * Conspiracy -- You pay a leader for an action and favor when there is a conflict.
+* * Treachery -- You pay a leader for an action and favor and loyalty when there is a conflict.
+* * Poaching -- You pay a leader for their loyalty when there is no conflict
+* * Allegiances (Loyalties to an individual)
+* * Commitments (Loyalties to an organization or movement)
+
+* **Card Stuff**
+* * Passive Needs (Ranks of things which you need)
+* * Passive Desires (Resources you value)
+
 ### Creating Hierarchies
 
 ### Evaluating Qualified Leadership and Staffing Positions
