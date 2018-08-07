@@ -62,6 +62,10 @@ These are the organizations most important to maintaining a functioning national
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
+
+
+
+
 ### Organization Rules and Norms
 Organization rules must specify what social barometers are tracked and how success is evaluated. These success metrics should include mechanics to unlock benefits such as institutional loyalty or institutional morale.
 
