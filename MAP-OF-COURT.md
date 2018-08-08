@@ -62,10 +62,6 @@ These are the organizations most important to maintaining a functioning national
 * Ministry of Trade: economy, commerce, industry, foreign trade, etc
 * Ministry of Estates: royal and noble lands, agriculture, housing, etc
 
-
-
-
-
 ### Organization Rules and Norms
 Organization rules must specify what social barometers are tracked and how success is evaluated. These success metrics should include mechanics to unlock benefits such as institutional loyalty or institutional morale.
 
@@ -82,6 +78,29 @@ Rules must also have explicit instructions on how organizations set objectives a
 * Rank (Title + Position)
 * Reputation
 
+## Paths
+I think it makes sense to associate consumptions/attractors with paths because it makes sense that the most stable pathways are the ones that keep a leader onboard. Leaders cannot actively seek to fulfill their needs so we may want a "Leader Marketplace" that adds tension to leaders being left unsatisfied. We may also need to simply make a leader who has unsatisfied needs more likely to be swayed by intrigues.
+
+### Pathways
+Having a fewer number of different needs would do a good job of advancing this:
+
+* Demands Path = Safety Threshold = What Leader Can Do For Food = Social Requirements = Required Consumption = Demands
+* Positions Path = Demand Filling Activity = Desired Social Status = Ranks = Positions
+* Power Path = Position Advancing Activity = Desired Consumption = Ambition = Greed = Power
+
+**Demands, Offers, and Required Consumption** as a default pathway would do a nice job of establishing a 'safety threshold' for leaders that, below which, renders them basically pliant to whatever influence is put against them. When a leader is just naturally below this level then they are not meeting their "required consumption" and will take whatever option is available to meet demands before looking to their next needs. I think this is very basic 'self selling' pathfinding.
+
+**Social Roles, Ranks, and Positions** as the basic pathway allows leaders to have their normal behavior dictated by the things that satisfy their basic demands. So long as the access to that satisfaction is controlled by an entity, that entity will control behavior. This is the most complicated area.
+
+**Power, Desired Consumption, and Ambition** as the topmost path would give leaders something they do when their demands are met and their positions are secure. Once they achieve stability they will still desire extra, and some more than others. This to me sounds like an openness to bribes and power but ambition is beyond the purview of an NPC.
+
+### Social Position Pathways
+Built upon demands:
+* Wealth (Luxury/Status)
+* Prestige (Fame/Status/Social Tree)
+* Is that it? Is it wealth and prestige?
+
+### Infostuff?
 **Paths** are the automatic 'first choices' made by a leader. Paths should be set out by Identity and Ideology in broad terms and specific terms by Social Constraints and the desire for Social Resources. When possible we should avoid overlapping paths.
 
 **Overlapping Paths** should be allegiances or loyalties. When your allegiances conflict you should end up having to choose one. Identity should maybe restrict the Allegiances you make and Allegiances should override Ideology.
