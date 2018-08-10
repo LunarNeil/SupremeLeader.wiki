@@ -36,6 +36,17 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 
 -------------
 
+# Action Tokens
+Dice or Action Tokens equal to the management skill of the Minister are placed on the Ministry. The reverse of an action token indicates if the action is _good_ or _bad_ effort.
+
+Leaders with high ability place many action tokens. Motivated leaders place _good effort_ tokens. Corrupt leaders may place more _bad effort_ tokens and may place their _good effort_ tokens on projects that benefit them, or sell their actions instead.
+
+Contested actions need enough good efforts to succeed. Corruption and Intrigue may be able to move tokens on or off an action, as well as let people change the quality of effort.
+
+# Action Tokens
+Dice or Action Tokens equal to the management skill of the Minister are placed on the Ministry. The reverse of an action token indicates if the action is _good_ or _bad_ effort. Contested actions need enough good efforts to succeed. Corruption and Intrigue may be able to move tokens on or off an action, as well as let people change the quality of effort.
+
+
 ## ORGANIZATIONS
 Organizations are groups, like ministries or political movements, that perform most of the big national actions.
 
