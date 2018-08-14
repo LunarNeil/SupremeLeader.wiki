@@ -142,3 +142,19 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 * High Servants - These are menial positions which could be handed to commoners, but are often given to lower nobility or their relations because these High Servants are, by their very nature, in the proximity of powerful individuals. That access is precisely what a courtier desires, so a High Servant may be of low rank, but still treated with deference by courtiers and low nobles because High Servants act as an extension of those they serve.
 
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
+
+## IMPORTANT LEADER/ORGANIZATION INTERACTIONS
+Organizations require Leaders to staff positions. Once positions are staffed it allows them to perform actions. However, the number and quality of action performed each day is dependent upon the ability and motivation of the leadership.
+
+*Ability* increases the number of 'action tokens' available.
+
+*Motivation* refers to the degree to which a leader is adequately compensated and not corrupt, selling actions, or sabotaging efforts. Motivated leaders would provide good quality actions. Unmotivated leaders may provide a number of bad quality actions AND may also be vulnerable to influence/action selling/slacking (sabotaging of their own efforts).
+
+It is not essential that this second mechanic be well developed, but the structure of the game suggests it should exist in some form.
+
+### Organization Action Economy
+Dice or Action Tokens equal to the ability (management skill) of the Minister are placed on their Ministry OR drafted by the Ministry. These represent the total action that can be done by that ministry. Actions require an Action Token to activate their effect. Leaders with high ability will grant many action tokens. 
+
+The reverse of an action token indicates if the action is _good_ or _bad_ effort. Contested actions need enough good efforts to succeed. Corruption and Intrigue may be able to move tokens on or off an action, as well as let people change the quality of effort.
+
+Motivated leaders place _good effort_ tokens. Corrupt leaders may place more _bad effort_ tokens and may place their _good effort_ tokens on projects that benefit them, or sell their actions instead.
