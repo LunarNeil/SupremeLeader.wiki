@@ -144,7 +144,13 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
 
 ## IMPORTANT LEADER/ORGANIZATION INTERACTIONS
-Organizations require Leaders to staff positions. Once positions are staffed it allows them to perform actions. However, the number and quality of action performed each day is dependent upon the ability and motivation of the leadership.
+Organizations have, under their command, the administration of important and necessary Tasks.
+
+Tasks are housekeeping activities on top of other randomizing jobs. 
+
+Organizations divide these Tasks among Positions which are staffed by Leaders.
+
+Organizations require Leaders to staff Positions and Positions require a certain number of a c Once positions are staffed it allows them to perform actions. However, the number and quality of action performed each day are dependent upon the ability and motivation of the leadership.
 
 *Ability* increases the number of 'action tokens' available.
 
@@ -161,7 +167,8 @@ Motivated leaders place _good effort_ tokens. Corrupt leaders may place more _ba
 
 ## NATIONAL ECONOMY
 
-* Foreign Loans
+* Foreign Investment
+* Foreign Loans (Debt)
 * Currency Value
 * Currency Investment
 * Economic Overheating
