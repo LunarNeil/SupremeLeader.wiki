@@ -146,19 +146,21 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 ## IMPORTANT LEADER/ORGANIZATION INTERACTIONS
 Organizations have, under their command, the administration of important and necessary Tasks.
 
-Tasks are housekeeping activities on top of other randomizing jobs. 
+Tasks are housekeeping activities on top of other randomizing jobs. There may also be a bunch of 'cheap little events' that you pile on people and the board. These can be opportunities for gain that also have a cost, and maybe also a cost for _not_ doing anything about them. Divergent CYOA events? In any case this happens.
 
 Organizations divide these Tasks among Positions which are staffed by Leaders.
 
-Organizations require Leaders to staff Positions and Positions require a certain number of a c Once positions are staffed it allows them to perform actions. However, the number and quality of action performed each day are dependent upon the ability and motivation of the leadership.
+It may be that Tasks have notes on them as to Priority (the way an Event may) which helps to dictate which ones get priority.
 
+However, the number and quality of action depend on the ability and motivation of the leadership.
+
+### Organization Action Economy
 *Ability* increases the number of 'action tokens' available.
 
 *Motivation* refers to the degree to which a leader is adequately compensated and not corrupt, selling actions, or sabotaging efforts. Motivated leaders would provide good quality actions. Unmotivated leaders may provide a number of bad quality actions AND may also be vulnerable to influence/action selling/slacking (sabotaging of their own efforts).
 
 It is not essential that this second mechanic be well developed, but the structure of the game suggests it should exist in some form.
 
-### Organization Action Economy
 Dice or Action Tokens equal to the ability (management skill) of the Minister are placed on their Ministry OR drafted by the Ministry. These represent the total action that can be done by that ministry. Actions require an Action Token to activate their effect. Leaders with high ability will grant many action tokens. 
 
 The reverse of an action token indicates if the action is _good_ or _bad_ effort. Contested actions need enough good efforts to succeed. Corruption and Intrigue may be able to move tokens on or off an action, as well as let people change the quality of effort.
