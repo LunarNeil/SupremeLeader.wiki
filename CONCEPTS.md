@@ -162,7 +162,6 @@ It is possible that the "setup instructions" for the game actually exist in-game
 ### Tasks in World Context
 Tasks may be flavored as Titles in the world of the game. Holding a Title nets you obvious benefits. Those Titles may typically be tied to Offices within an Organization but making them all "Titles" would probably unify the concept.
 
-
 ## TITLES
 Action Economy may come into play with regard to the actual carrying-out of certain tasks. There is probably a cost associated with most actions (such as repairing a bridge) as well as a bureaucratic or administrative 'action economy' cost to having staff dedicated to managing those jobs.
 
