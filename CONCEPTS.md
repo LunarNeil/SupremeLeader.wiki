@@ -148,19 +148,20 @@ Organizations are essentially budgets and a hierarchy which contain, under their
 
 Tasks are typically housekeeping activities (move trucks, allocate workers, divide funds, etc) which allow the task-doers to claim some rewards or dictate how things are done. This allows a player to enrich themselves through strategic task completion.
 
+### Tasks in World Context
+Tasks may be flavored as Titles in the world of the game. Titles are easy to understand, especially within a monarchy, and it would unify the concept across all uses.
+
 ### Tasks on the Table
 Tasks will probably be a card that says the job that needs to be done, tell how often it needs to be done, specify what skills/abilities are recommended for success as well as what resolution mechanic is used, and list any 'innate' bonuses (rank or prestige for example) come from administering that task.
 
 This means that a Task is similar to a mission that does not end. There is risk but also much more reward than is found in quiet unemployment.
 
 ### Task Distribution
+Tasks may sit under leader cards on the game board. The arrangement of tasks may help map out Ministries. Players may be encouraged to fan out any tasks they administer, or to actually move their avatar card to a spot on the Board.
+
 These offices and Tasks are not directly inherent to the organization. I can see a situation where a Ministry of Justice establishes a new office to administer a new task, such as Censorship. I am not certain how easily tasks will be moved from one Ministry to another, but I assume it is harder to reorganize a ministry than inherit a new task.
 
 It is possible that the "setup instructions" for the game actually exist in-game as a kind of _Magna Carta_ for organizing the government. Beyond that, there may be no special instruction as to how to allocate them, allowing players to re-organize the ministries later on. This would probably require an act of Parliament or a Royal Order.
-
-
-### Tasks in World Context
-Tasks may be flavored as Titles in the world of the game. Holding a Title nets you obvious benefits. Those Titles may typically be tied to Offices within an Organization but making them all "Titles" would probably unify the concept.
 
 ## TITLES
 Action Economy may come into play with regard to the actual carrying-out of certain tasks. There is probably a cost associated with most actions (such as repairing a bridge) as well as a bureaucratic or administrative 'action economy' cost to having staff dedicated to managing those jobs.
