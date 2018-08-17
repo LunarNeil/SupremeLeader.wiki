@@ -143,29 +143,55 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
 
-## IMPORTANT LEADER/ORGANIZATION INTERACTIONS
-Organizations have, under their command, the administration of important and necessary Tasks.
+## TITLES AND TASKS: IMPORTANT LEADER/ORGANIZATION INTERACTIONS
+Organizations are essentially budgets and a hierarchy which contain, under their command, leaders in offices for the administration of important and necessary Tasks.
 
-Tasks are housekeeping activities on top of other randomizing jobs. There may also be a bunch of 'cheap little events' that you pile on people and the board. These can be opportunities for gain that also have a cost, and maybe also a cost for _not_ doing anything about them. Divergent CYOA events? In any case this happens.
+Tasks are typically housekeeping activities (move trucks, allocate workers, divide funds, etc) which allow the task-doers to claim some rewards or dictate how things are done. This allows a player to enrich themselves through strategic task completion.
 
-Organizations divide these Tasks among Positions which are staffed by Leaders.
+Tasks will probably be a card that says the job that needs to be done, tell how often it needs to be done, specify what skills/abilities are recommended for success as well as what resolution mechanic is used, and list any 'innate' bonuses (rank or prestige for example) come from administering that task.
 
-It may be that Tasks have notes on them as to Priority (the way an Event may) which helps to dictate which ones get priority.
+Tasks may sit under leader cards on the game board. The arrangement of tasks may help map out Ministries. Players may be encouraged to fan out any tasks they administer, or to actually move their avatar card to a spot on the Board.
 
-However, the number and quality of action depend on the ability and motivation of the leadership.
+Action Economy may come into play with regard to the actual carrying-out of certain tasks. There is probably a cost associated with most actions (such as repairing a bridge) as well as a bureaucratic or administrative 'action economy' cost to having staff dedicated to managing those jobs.
 
-### Organization Action Economy
-*Ability* increases the number of 'action tokens' available.
+Presumably, there is some interplay between Management and Staff with regard to task completion, task budgets, and office-holder compensation, as well as action economy usage.
 
-*Motivation* refers to the degree to which a leader is adequately compensated and not corrupt, selling actions, or sabotaging efforts. Motivated leaders would provide good quality actions. Unmotivated leaders may provide a number of bad quality actions AND may also be vulnerable to influence/action selling/slacking (sabotaging of their own efforts).
+### Tasks in World Context
+Tasks may be flavored as Titles in the world of the game. Holding a Title nets you obvious benefits. Those Titles may typically be tied to Offices within an Organization but making them all "Titles" would probably unify the concept.
 
-It is not essential that this second mechanic be well developed, but the structure of the game suggests it should exist in some form.
+It is possible that the "setup instructions" for the game actually exist in-game as a kind of _Magna Carta_ for organizing the government. Beyond that, there may be no special instruction as to how to allocate them, allowing players to re-organize the ministries later on. This would probably require an act of Parliament or a Royal Order.
 
-Dice or Action Tokens equal to the ability (management skill) of the Minister are placed on their Ministry OR drafted by the Ministry. These represent the total action that can be done by that ministry. Actions require an Action Token to activate their effect. Leaders with high ability will grant many action tokens. 
+### Other Jobs
+Other Jobs give the task-holders some variety and give ministries more interesting business. It may be that 'other jobs' come from Events and it may further be that major Events should be broken down into 'Headlines' which can be handed out, completed, or failed to address fast enough to avoid blowback.
 
-The reverse of an action token indicates if the action is _good_ or _bad_ effort. Contested actions need enough good efforts to succeed. Corruption and Intrigue may be able to move tokens on or off an action, as well as let people change the quality of effort.
+It is also possible that cards are still 'events' but that most 'events' spawn an additional "Headline" which creates a national or regional effect if they are not addressed or censored in time. Events may enter the game face-down except to players in a position to know about them (certain ministries, intelligence officials, etc) and addressing these events, covering them up, or censoring the headlines would allow players (and the government) to quash most of the public effects of an event.
 
-Motivated leaders place _good effort_ tokens. Corrupt leaders may place more _bad effort_ tokens and may place their _good effort_ tokens on projects that benefit them, or sell their actions instead.
+This could even allow a small a hidden information game, with players using their influence to keep certain Events face down, even from other players, because those headlines would be damaging to that player or a political faction that player supports. Bringing news of a damaging event to the press could be a way of attacking a rival player.
+
+### Task Action Economy
+Tasks and Events may both compete for funds and action economy requirements. There may also be a number of 'action sinks' that are purely beneficial, which compete with actual work for action usage. Furthermore, there may be ways to 'complete' a task or event in a half-hearted way that allows a leader to allocate more of their actions towards personal gain.
+
+These action points may come from a variety of sources but the root source of the action point pool of an Organization should probably be the "Ability" of the leadership. This allows a 'good' leader to do more things, do things better, and be more canny and strategic with action management.
+
+It also allows us to model the effort or dedication of the leader in other ways. Leaders that are poorly motivated may spend their actions on gain, or in wasteful ways, or they may have the option of allocating 'bad' action tokens that sabotage the result.
+
+The least invasive option might be to say that a leader can nearly always squander their actions in ways that satisfy needs or allow them personal gain, so a badly compensated or poorly motivated leader may automatically allocate more of their actions toward corrupt or compensatory goals.
+
+### Action Points
+Action Points may be dice, or meeples, or tokens, such as letters to represent orders. Dice allocation would make task resolution easy since you just roll that number of dice. Meeple allocation would make it easy to contextualize ways for your action points to interact in an interesting way with other systems, like police or soldiers or assassination.
+
+Tokens would be the least complex way of tracking the number of available actions. It also offers the most potential for hidden information via the creation of 'counterfeit' action tokens that can be placed on a task but which do not actually count as a success, they would count as an action spent on personal gain. This would allow a leader to avoid looking selfish until after the turn was being resolved, which makes it easier to hide corrupt action in the same way that _Secret Hitler_ obfuscates the line between 'no choice' and 'bad choice'.
+
+Such a system may be useful for players but it may be hard to model or difficult to justify when using it with NPCs. The other ideas, dice or meeples, are also attractive for different reasons and the final choice will have to wait.
+
+### Corruption
+Corruption should be inevitable, especially since the cost of holding office and exerting influence should trend higher than payment. Leaders should also be unsatisfied with being paid poorly or living below their expectations. All of these factors should lead leaders to seek gain in other ways than merely doing their job.
+
+One way I see of modeling corruption is allowing an outsider to move the action points or assign new tasks/events to that leader. This would allow a corrupt leader to make more money than simply squandering it on gain, so it becomes advantageous, but it also becomes potentially more destructive.
+
+But establishing this mechanic would also establish how Management or the King is able to set policy through payments and force subordinate leaders to complete tasks.
+
+These unsatisfied leaders should be more vulnerable to influence and corruption. How corruption operates is yet undefined, but it may be so ubiqutitous that there's no need for a special mechanic. It may be that some leaders are more corrupt than others, and are easier to influence, but that could be done via the influence market mechanics.
 
 ## NATIONAL ECONOMY
 
