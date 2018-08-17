@@ -143,23 +143,30 @@ The Court is a complex web of alliances, authorities, privileges, and responsibi
 
 * Courtiers - The lowest level of the elite is not a bad place to be, but the Courtiers are still merely the roadies and hangers-on of true power and influence. These people have no authority whatsoever, but their wealth, or family connections, or standing in society is great enough that they make the cut to enter Court even if they are not interesting, powerful, or valuable enough to earn an appointment. Despite their low social status, a Courtier may be important enough in their own circle that they maintain a retinue of staff and servants at Court, and have assigned chambers to stay, often at great personal cost. Courtiers are often low ranking nobility or the extended families of higher nobles, but they can also be famous painters, musicians, philosophers, and even master craftsmen, fencing instructors, and so on. Diplomats and Ambassadors are counted as Courtiers, and foreign guests of good standing may be invited to Court as well. Courtiers can lose their good standing and be forced out of the Court, though this is not the same as being arrested or exiled, it merely is an exclusion from the central place of power and employment.
 
-## TITLES AND TASKS: IMPORTANT LEADER/ORGANIZATION INTERACTIONS
+## ORGANIZATIONS
 Organizations are essentially budgets and a hierarchy which contain, under their command, leaders in offices for the administration of important and necessary Tasks.
 
 Tasks are typically housekeeping activities (move trucks, allocate workers, divide funds, etc) which allow the task-doers to claim some rewards or dictate how things are done. This allows a player to enrich themselves through strategic task completion.
 
+### Tasks on the Table
 Tasks will probably be a card that says the job that needs to be done, tell how often it needs to be done, specify what skills/abilities are recommended for success as well as what resolution mechanic is used, and list any 'innate' bonuses (rank or prestige for example) come from administering that task.
 
-Tasks may sit under leader cards on the game board. The arrangement of tasks may help map out Ministries. Players may be encouraged to fan out any tasks they administer, or to actually move their avatar card to a spot on the Board.
+This means that a Task is similar to a mission that does not end. There is risk but also much more reward than is found in quiet unemployment.
 
-Action Economy may come into play with regard to the actual carrying-out of certain tasks. There is probably a cost associated with most actions (such as repairing a bridge) as well as a bureaucratic or administrative 'action economy' cost to having staff dedicated to managing those jobs.
+### Task Distribution
+These offices and Tasks are not directly inherent to the organization. I can see a situation where a Ministry of Justice establishes a new office to administer a new task, such as Censorship. I am not certain how easily tasks will be moved from one Ministry to another, but I assume it is harder to reorganize a ministry than inherit a new task.
 
-Presumably, there is some interplay between Management and Staff with regard to task completion, task budgets, and office-holder compensation, as well as action economy usage.
+It is possible that the "setup instructions" for the game actually exist in-game as a kind of _Magna Carta_ for organizing the government. Beyond that, there may be no special instruction as to how to allocate them, allowing players to re-organize the ministries later on. This would probably require an act of Parliament or a Royal Order.
+
 
 ### Tasks in World Context
 Tasks may be flavored as Titles in the world of the game. Holding a Title nets you obvious benefits. Those Titles may typically be tied to Offices within an Organization but making them all "Titles" would probably unify the concept.
 
-It is possible that the "setup instructions" for the game actually exist in-game as a kind of _Magna Carta_ for organizing the government. Beyond that, there may be no special instruction as to how to allocate them, allowing players to re-organize the ministries later on. This would probably require an act of Parliament or a Royal Order.
+
+## TITLES
+Action Economy may come into play with regard to the actual carrying-out of certain tasks. There is probably a cost associated with most actions (such as repairing a bridge) as well as a bureaucratic or administrative 'action economy' cost to having staff dedicated to managing those jobs.
+
+Presumably, there is some interplay between Management and Staff with regard to task completion, task budgets, and office-holder compensation, as well as action economy usage.
 
 ### Other Jobs
 Other Jobs give the task-holders some variety and give ministries more interesting business. It may be that 'other jobs' come from Events and it may further be that major Events should be broken down into 'Headlines' which can be handed out, completed, or failed to address fast enough to avoid blowback.
