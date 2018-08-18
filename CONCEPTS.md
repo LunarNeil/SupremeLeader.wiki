@@ -168,12 +168,17 @@ Action Economy may come into play with regard to the actual carrying-out of cert
 
 Presumably, there is some interplay between Management and Staff with regard to task completion, task budgets, and office-holder compensation, as well as action economy usage.
 
-### Other Jobs
+### Headlines
 Other Jobs give the task-holders some variety and give ministries more interesting business. It may be that 'other jobs' come from Events and it may further be that major Events should be broken down into 'Headlines' which can be handed out, completed, or failed to address fast enough to avoid blowback.
 
 It is also possible that cards are still 'events' but that most 'events' spawn an additional "Headline" which creates a national or regional effect if they are not addressed or censored in time. Events may enter the game face-down except to players in a position to know about them (certain ministries, intelligence officials, etc) and addressing these events, covering them up, or censoring the headlines would allow players (and the government) to quash most of the public effects of an event.
 
 This could even allow a small a hidden information game, with players using their influence to keep certain Events face down, even from other players, because those headlines would be damaging to that player or a political faction that player supports. Bringing news of a damaging event to the press could be a way of attacking a rival player.
+
+### Headlines and Media Control
+Censorship is one way that the government can block a headline, but without crushing the story. Coverups and conspiracies would be a way to prevent an event from 'flipping' over and becoming known at all.
+
+It could also be that headlines can be pushed to "distract" others or to push public sentiment, akin to propaganda.
 
 ### Task Action Economy
 Tasks and Events may both compete for funds and action economy requirements. There may also be a number of 'action sinks' that are purely beneficial, which compete with actual work for action usage. Furthermore, there may be ways to 'complete' a task or event in a half-hearted way that allows a leader to allocate more of their actions towards personal gain.
