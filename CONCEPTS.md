@@ -148,6 +148,15 @@ Organizations are essentially budgets and a hierarchy which contain, under their
 
 Tasks are typically housekeeping activities (move trucks, allocate workers, divide funds, etc) which allow the task-doers to claim some rewards or dictate how things are done. This allows a player to enrich themselves through strategic task completion.
 
+### Basic Organization Structure
+The typical layout of an organization is a basic hierarchy.
+
+* At the top, a Senior Leader is given the task of managing the organization. They must assign staff to the organization's task map, distribute funds, handle the movement of resources (if any) in and out of the organization, and are the point of interaction between 'The Organization' and any oversight bodies (such as the government.
+* In the middle, the task map of the organization, otherwise known as 'the offices' of the organization. Leaders are assigned to offices by the Senior Leadership. When more than one leader is assigned to the same office (ie, to the same task) one of those leaders is the senior leader of that office. These leaders attempt to complete the tasks as required.
+* At the bottom, subordinate leaders are retained by the office-holders as secretaries, lawyers, and so on. These leaders are functionally members of the office-holder's retinue. Should that office-holder be removed from office, those subordinates do not flow up the chain of command.
+
+ the top is a leader whose task is to administer the organization by staffing positions, distributing funds, and being accountable for task results. Below that leader are several office-holder leaders, each of which is assigned a task to manage.
+
 ### Tasks in World Context
 Tasks may be flavored as Titles in the world of the game. Titles are easy to understand, especially within a monarchy, and it would unify the concept across all uses.
 
