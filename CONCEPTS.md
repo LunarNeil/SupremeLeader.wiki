@@ -163,10 +163,13 @@ These offices and Tasks are not directly inherent to the organization. I can see
 
 It is possible that the "setup instructions" for the game actually exist in-game as a kind of _Magna Carta_ for organizing the government. Beyond that, there may be no special instruction as to how to allocate them, allowing players to re-organize the ministries later on. This would probably require an act of Parliament or a Royal Order.
 
-## TITLES
+### Task Action Economy
 Action Economy may come into play with regard to the actual carrying-out of certain tasks. There is probably a cost associated with most actions (such as repairing a bridge) as well as a bureaucratic or administrative 'action economy' cost to having staff dedicated to managing those jobs.
 
 Presumably, there is some interplay between Management and Staff with regard to task completion, task budgets, and office-holder compensation, as well as action economy usage.
+
+## TITLES
+
 
 ### Headlines
 Other Jobs give the task-holders some variety and give ministries more interesting business. It may be that 'other jobs' come from Events and it may further be that major Events should be broken down into 'Headlines' which can be handed out, completed, or failed to address fast enough to avoid blowback.
