@@ -148,9 +148,4 @@ This section contains all remaining game rules needed to play the game.
 
 -------
 
-## [[MAP OF COURT]]
-
 ## [[CLEAN-UP]]
-
-## [[SOME STUFF]]
-Where does this go?
