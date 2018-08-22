@@ -172,6 +172,65 @@ These offices and Tasks are not directly inherent to the organization. I can see
 
 It is possible that the "setup instructions" for the game actually exist in-game as a kind of _Magna Carta_ for organizing the government. Beyond that, there may be no special instruction as to how to allocate them, allowing players to re-organize the ministries later on. This would probably require an act of Parliament or a Royal Order.
 
+## TASK ASSIGNMENTS
+Organizations have guidelines for estimating the value of applicant qualifications. Employing an unqualified applicant may break organization rules or norms and as a result lower institutional morale and reduce institutional loyalty to the senior leadership.
+
+Under the rules of rank and patronage, Senior leaders appoint Subordinate positions. 
+
+This is the 'Logic' used to fill a vacant position:
+
+* Attempt in the following order for each vacant position
+* 1) Nominate the most immediate Subordinate, then
+* 2) Nominate the most skilled Subordinate, then
+* 3) Nominate the most qualified Courtier
+* Check for Qualifications: Applicants must meet the Salary, Nobility, and Ability recommendations
+
+#### Getting a Job
+Senior Positions cannot be erased or left vacant when they have filled Subordinate Positions. Subordinates will automatically advance to fill vacant Senior positions. When more than one qualified subordinates apply for a position, or when none of the subordinates are qualified, or when it is explicitly an 'open' vacancy, the Nomination process is used. Nominations should have simple checklist automation and resolve the same turn they begin.
+
+Leaders gain positions when organization leadership approves a nomination on their behalf. Many positions will have application guidelines that restrict nominations to a select few. Some positions allow leaders to nominate themselves and others require nominations to be issued by the existing leadership. Nominations are given final selection according to the rules of the organization and the leadership in charge.
+
+When the organization approves the nomination and the leader accepts the nomination (these should generally happen in coordination with one another) then the leader is given the position at the end of the turn and begins the next turn with that position held.
+
+#### Keeping a Job
+Organizations evaluate performance according to their own special rules. Performance is typically tracked with "loyalty" bonus points, which may also be called approval or favor or such. Certain behaviors may carry a loyalty cost while others grant a loyalty bonus. Some of these will be basic rules that guide the non-player characters and others may be complex gambits only available with ambitious player interference. 
+
+If we can make most decisions in the game a "Yes/No" choice then it is easier to track when a leader votes Yes or No and it is easy to understand how Leadership responds to subordinates who vote No on their directives.
+
+#### Losing a Job
+Organizations may have special rules which trigger an expulsion when a leader exhausts their bonus loyalty from bad performance or improper conduct. This would allow leaders who perform badly (or are sabotaged) to be knocked out of their positions in an easily automated fashion.
+
+Leaders who have no Leadership (those at the top of their org chart) would not get removed for doing a bad job, but may still have backers essential to keep power that they must serve, or require organizational support to maintain power, and may still be able to be removed by assassination, arrest, or replacement (coup).
+
+#### Performing a Job
+Jobs will send you tasks and performing those tasks requires an action. Leadership positions may also require leaders to perform specific actions (such as allocating certain numbers of units in such a way on the map) in response to other tasks. This is common in the government where orders come from the King and move down the chain of command.
+
+### Jobs
+* Leaders
+* * How to Slot a Job
+* * Holding a Job
+* * Leader Skills
+* * Job Requirements
+* * Job Failures
+* * Job Benefits
+* * Influence from Jobs
+* * Dynamics of Getting, Losing, Influencing in Employment
+* Actions
+* * Automating Job Filling
+* * Automating Acceptance or Rejection
+* * Automating the Job Negotiation
+* * Job Action Economy
+* * Applying for a Job
+* * Applying for Major Jobs
+* * Applying for an Open Job
+* * Applying for a New or Unknown Job
+* * Applying for Leadership or Founding a Company
+* Government
+* * Resolving National Effects of Government Action
+* * Simulating Job Performance
+* * Simulating Hierarchical Perspectives on Job Performance
+* * Allocating Favor/Prestige/Threats to allow for action constraints
+
 ## TASK RESOLUTION
 Action Economy may come into play with regard to the actual carrying-out of certain tasks. There is probably a cost associated with most actions (such as repairing a bridge) as well as a bureaucratic or administrative 'action economy' cost to having staff dedicated to managing those jobs.
 
@@ -222,6 +281,59 @@ It could also be that headlines can be pushed to "distract" others or to push pu
 * Currency Investment
 * Economic Overheating
 * Building Projects
+
+## CARD LOGIC
+## Paths
+I think it makes sense to associate consumptions/attractors with paths because it makes sense that the most stable pathways are the ones that keep a leader onboard. Leaders cannot actively seek to fulfill their needs so we may want a "Leader Marketplace" that adds tension to leaders being left unsatisfied. We may also need to simply make a leader who has unsatisfied needs more likely to be swayed by intrigues.
+
+* Ideology (and Identity) -- Weak pull but defines how you evaluate much of the following influences 
+* Loyalty --
+* Wealth (Cash + Luxury)
+* Threat
+* Rank (Title + Position)
+* Reputation
+
+### Pathways
+Having a fewer number of different needs would do a good job of advancing this:
+
+* Demands Path = Safety Threshold = What Leader Can Do For Food = Social Requirements = Required Consumption = Demands
+* Positions Path = Demand Filling Activity = Desired Social Status = Ranks = Positions
+* Power Path = Position Advancing Activity = Desired Consumption = Ambition = Greed = Power
+
+**Demands, Offers, and Required Consumption** as a default pathway would do a nice job of establishing a 'safety threshold' for leaders that, below which, renders them basically pliant to whatever influence is put against them. When a leader is just naturally below this level then they are not meeting their "required consumption" and will take whatever option is available to meet demands before looking to their next needs. I think this is very basic 'self selling' pathfinding.
+
+**Social Roles, Ranks, and Positions** as the basic pathway allows leaders to have their normal behavior dictated by the things that satisfy their basic demands. So long as the access to that satisfaction is controlled by an entity, that entity will control behavior. This is the most complicated area.
+
+**Power, Desired Consumption, and Ambition** as the topmost path would give leaders something they do when their demands are met and their positions are secure. Once they achieve stability they will still desire extra, and some more than others. This to me sounds like an openness to bribes and power but ambition is beyond the purview of an NPC.
+
+### Social Position Pathways
+Built upon demands:
+* Wealth (Luxury/Status)
+* Prestige (Fame/Status/Social Tree)
+* Is that it? Is it wealth and prestige?
+
+### Infostuff?
+**Paths** are the automatic 'first choices' made by a leader. Paths should be set out by Identity and Ideology in broad terms and specific terms by Social Constraints and the desire for Social Resources. When possible we should avoid overlapping paths.
+
+**Overlapping Paths** should be allegiances or loyalties. When your allegiances conflict you should end up having to choose one. Identity should maybe restrict the Allegiances you make and Allegiances should override Ideology.
+
+* **Outside Stuff**
+* * Societal Beliefs (Ideologies, which frame how you value certain things and society)
+* * Personal Beliefs (Identities, which are parts of yourself which can be threatened)
+
+* **Contracts**
+* * Lobbying -- You pay a leader for an action and favor when there is no conflict.
+* * Conspiracy -- You pay a leader for an action and favor when there is a conflict.
+* * Treachery -- You pay a leader for an action and favor and loyalty when there is a conflict.
+* * Poaching -- You pay a leader for their loyalty when there is no conflict.
+* * Deserting -- You lose a leader who you had the favor of.
+* * Commanding -- You make use of a leader who you have the favor of.
+* * Allegiances (Loyalties to an individual)
+* * Commitments (Loyalties to an organization or movement)
+
+* **Card Stuff**
+* * Passive Needs (Ranks of things which you need)
+* * Passive Desires (Resources you value)
 
 # REBELLION LEFTOVERS
 Dumpbox below:
