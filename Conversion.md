@@ -37,8 +37,6 @@ The amount of power you can score depends on the power of the leaders or faction
 * Second
 * Third
 
-## [[CONCEPTS]]
-
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
