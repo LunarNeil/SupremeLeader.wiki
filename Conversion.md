@@ -148,8 +148,6 @@ This section contains all remaining game rules needed to play the game.
 
 -------
 
-## [[DUMPBOX]]
-
 ## [[MAP OF COURT]]
 
 ## [[SOME STUFF]]
