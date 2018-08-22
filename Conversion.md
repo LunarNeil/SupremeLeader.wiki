@@ -1,6 +1,8 @@
 ## DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
+## [[CLEAN-UP]]
+
 ## STORY
 _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
 
@@ -147,5 +149,3 @@ Knowing how to force the game to end when your Power score will be higher than y
 This section contains all remaining game rules needed to play the game.
 
 -------
-
-## [[CLEAN-UP]]
