@@ -50,8 +50,6 @@ Power is a measure of the national influence held by groups and individuals. The
 Leaders are notable individuals who can staff positions and exert influence or have influence exerted upon them. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
 
 #### _[Leader Card Sidebar]_
-Leader Cards have the following major elements:
-
 * Name
 * Portrait
 * Title
@@ -59,11 +57,11 @@ Leader Cards have the following major elements:
 * Colored Ideology Frame
 * Influence
 
-### Positions
-Leaders can be assigned to vacant positions within the government or other organizations in order to improve the capabilities of those organizations. Positions are represented by a Portfolio card that describes the job demands... or maybe by a Job Badge that can be flipped when work has been done? Positions provide leaders with social resources such as Wealth and Prestige in exchange for their loyalty and hard work. 
-
 ### Influence
-Influence is the capacity to affect the decisions of others. Influence is represented by tokens placed on the leader card automation area. Influence can be scored on a leader by employing them or applied directly using social resources such as Wealth or Prestige. When multiple sources of influence conflict Leaders always resolve in favor of the higher influence score.
+Influence is the capacity to affect the decisions of others. 
+
+#### _Influence Stuff to be Broken Down_
+Influence is represented by tokens placed on the leader card automation area. Influence can be exerted using social resources such as Wealth or Prestige. When multiple sources of influence conflict Leaders always resolve in favor of the higher influence score.
 
 Influence determines the actions of non-player leaders and groups. Influence can be bought or scored by the application of social resources. Loyalty is one such resource, but there are four in total:
 
