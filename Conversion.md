@@ -2,6 +2,7 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
 ## [[CLEAN-UP]]
+There's some stuff in here we'll want to go through and add to the main document.
 
 ## STORY
 _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
@@ -38,6 +39,80 @@ The amount of power you can score depends on the power of the leaders or faction
 * First
 * Second
 * Third
+
+## IMPORTANT CONCEPTS
+The following are important concepts and their definitions as used within the game of SUPREME LEADER.
+
+### Power
+Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain power by trading loyalty for the support of a powerful organization. 
+
+### Leaders
+Leaders are notable individuals who can staff positions and exert influence or have influence exerted upon them. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
+
+#### _Leader Card Sidebar_
+Leader Cards have the following major elements:
+
+* Name
+* Portrait
+* Title
+* Action Icons
+* Colored Ideology Frame
+* Influence
+
+### Positions
+Leaders can be assigned to vacant positions within the government or other organizations in order to improve the capabilities of those organizations. Positions are represented by a Portfolio card that describes the job demands... or maybe by a Job Badge that can be flipped when work has been done? Positions provide leaders with social resources such as Wealth and Prestige in exchange for their loyalty and hard work. 
+
+### Influence
+Influence is the capacity to affect the decisions of others. Influence is represented by tokens placed on the leader card automation area. Influence can be scored on a leader by employing them or applied directly using social resources such as Wealth or Prestige. When multiple sources of influence conflict Leaders always resolve in favor of the higher influence score.
+
+Influence determines the actions of non-player leaders and groups. Influence can be bought or scored by the application of social resources. Loyalty is one such resource, but there are four in total:
+
+* Loyalty
+* Wealth
+* Threat
+* Prestige
+
+Multiple sources of influence can be placed on a leader at the same time. When resolving the action of a leader, the choice with the highest influence score is favored.
+
+Players gain influence over organizations and individuals through the application of social resources.
+
+## POWER AND INFLUENCE
+Players score power by gaining influence over important leaders and organizations directly or through their influence. Players will also earn additional power for building an influential reputation by competing for rank and achievements. At the end of the game, the player with the highest total Power score is the winner.
+
+This is explained in more detail later, in the "Scoring" section.
+
+### Influence
+Influence refers both to the degree of control something has over a leader and the four social resources which are used to get and exert influence. Those social resources are Wealth, Threat, Reputation, and Loyalty, which also operates as the standard that all other forms of influence are measured against. 
+
+Leader cards display a number of icons to representing the amount of other Influence required to equal one unit of Loyalty.  The lower the number of icons listed, the lower the price of Loyalty, and the easier it is to sway the leader with your influence.
+
+### The Social Resources
+* **Reputation:** Reputation is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is the most commonly available social resource and is also scored directly to your end of game Power total.
+
+* **Wealth:** Wealth is typically found as economic goods like gold coins, investments, and foreign bank accounts. Some leaders will also score luxuries or large amounts of domestic currency as Wealth.
+
+* **Threat:** Threat typically comes from agents of the government, such as soldiers and secret police. Intrigues are another common source of Threat influence which can be applied directly.
+
+* **Loyalty:** Loyalty is typically found as signs of rank and authority, such as badges of Elite status. Leaders collect these as they rise in status or are given positions of power within an organization. The special importance of Loyalty is discussed later in the "Loyalty" sidebar.
+
+### Buying Influence
+Players can buy influence on a leader by allocating the number of social resources as shown at the bottom of the leader card.
+
+Different leaders will have different social resource requirements needed to buy influence.
+
+### The Web of Influence
+It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
+
+In this manner, players can use direct resources like Wealth to indirectly exert powerful ideological influence over key leaders.
+
+Strategically using resources and intrigues to build a powerful web of influence that includes many key leaders and political factions is a central focus of the game.
+
+### Loyalty
+Loyalty is a unique social resource because it does not get discarded at the end of the round, and instead will accumulate and fluctuate over the whole game. Loyalty tokens are typically badges that denote positions of trust and authority within an organization, ideology, or political coalition.
+
+These badges not only mark who can claim benefits from an organization, they also exert a persistent influence over the leaders who collect them.
+
+In this way, even without needing to calculate all the specific social resource benefits of supporting or rejecting organizational influence, leaders are naturally influenced by the organizations that allow them to secure wealth, security, and power.
 
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
