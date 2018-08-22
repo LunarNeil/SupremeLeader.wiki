@@ -49,7 +49,7 @@ Power is a measure of the national influence held by groups and individuals. The
 ### Leaders
 Leaders are notable individuals who can staff positions and exert influence or have influence exerted upon them. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
 
-#### _Leader Card Sidebar_
+#### _[Leader Card Sidebar]_
 Leader Cards have the following major elements:
 
 * Name
