@@ -73,13 +73,13 @@ Leaders make choices by comparing the Influence values of each option. In all ca
 Influence refers both to the degree of control something has over a leader and the four social resources which are used to get and exert influence. Those social resources are Wealth, Threat, Reputation, and Loyalty, which also operates as the standard that all other forms of influence are measured against. 
 
 ### The Social Resources
-* ** ~Reputation~ Prestige** Reputation is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is the most commonly available social resource and is also scored directly to your end of game Power total.
+* **~Reputation~ Prestige** Reputation is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is the most commonly available social resource and is also scored directly to your end of game Power total.
 
 * **Wealth:** Wealth is typically found as economic goods like gold coins, investments, and foreign bank accounts. Some leaders will also score luxuries or large amounts of domestic currency as Wealth.
 
 * **Threat:** Threat typically comes from agents of the government, such as soldiers and secret police. Intrigues are another common source of Threat influence which can be applied directly.
 
-* ** ~Loyalty~ Ideology:** Loyalty is typically found as signs of rank and authority, such as badges of Elite status. Leaders collect these as they rise in status or are given positions of power within an organization. The special importance of Loyalty is discussed later in the "Loyalty" sidebar.
+* **~Loyalty~ Ideology:** Loyalty is typically found as signs of rank and authority, such as badges of Elite status. Leaders collect these as they rise in status or are given positions of power within an organization. The special importance of Loyalty is discussed later in the "Loyalty" sidebar.
 
 ### The Web of Influence
 It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
