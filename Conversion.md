@@ -44,7 +44,10 @@ The amount of power you can score depends on the power of the leaders or faction
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
 ### Power
-Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain power by trading loyalty for the support of a powerful organization. 
+Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically gain power by rising to the top of an influential organization.
+
+### Influence
+Influence is the capacity to affect the decisions of others. Every factor which can alter the decisions of a group or individual is evaluated according to the Influence ratings of the Leader.
 
 ### Leaders
 Leaders are notable individuals who can staff positions and exert influence or have influence exerted upon them. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
@@ -64,15 +67,9 @@ Leaders are notable individuals who can staff positions and exert influence or h
 * * * Rank?
 * * * Reputaiton?
 
-### Influence
-Influence is the capacity to affect the decisions of others. Every factor which can alter the decisions of a group or individual is given an Influence value. Leaders make choices by comparing the Influence values of each option. In all cases, the highest Influence value is taken. Influence values are determined by the Leader Card Influence Ratings as shown in the "Leader Card" sidebar.
+## USING INFLUENCE
+Leaders make choices by comparing the Influence values of each option. In all cases, the highest Influence value is taken.
 
-## POWER AND INFLUENCE
-Players score power by gaining influence over important leaders and organizations directly or through their influence. Players will also earn additional power for building an influential reputation by competing for rank and achievements. At the end of the game, the player with the highest total Power score is the winner.
-
-This is explained in more detail later, in the "Scoring" section.
-
-### Influence
 Influence refers both to the degree of control something has over a leader and the four social resources which are used to get and exert influence. Those social resources are Wealth, Threat, Reputation, and Loyalty, which also operates as the standard that all other forms of influence are measured against. 
 
 ### The Social Resources
