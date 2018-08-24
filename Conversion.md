@@ -44,10 +44,10 @@ The amount of power you can score depends on the power of the leaders or faction
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
 ### Power
-Power is a measure of the national influence held by groups and individuals. The leader with the most power at the end of the game is the winner. Leaders typically score power by gaining influence and holding a high office.
+Power is the measure of national influence held by a group or individual. The leader with the most power at the end of the game is the winner. Leaders typically score power by gaining influence and holding a high office.
 
 ### Influence
-Influence is a resource which can be used to affect the decisions of others. Leaders make choices by comparing the Influence values of each option. Influence is scored according to the Influence ratings of the Leader.
+Influence is the ability of resources and actions to impact the decisionmaking of Leaders. When a Leader is presented with choices, the option with the highest Influence is always chosen. Each Leader scores Influence values according to the Influence ratings shown on their Leader Card.
 
 ### Leaders
 Leaders are notable individuals who can staff positions and exert influence or have influence exerted upon them. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
