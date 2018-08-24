@@ -47,10 +47,10 @@ The following are important concepts and their definitions as used within the ga
 Power is the measure of national influence held by a group or individual. The leader with the most power at the end of the game is the winner. Leaders typically score power by gaining influence and holding a high office.
 
 ### Influence
-Influence is the ability of resources and actions to impact the decisionmaking of Leaders. When a Leader is presented with choices, the option with the highest Influence is always chosen. Each Leader scores Influence values according to the Influence ratings shown on their Leader Card.
+Influence is the ability of some resources and actions to impact the decisionmaking of Leaders. When a Leader is presented with choices, the option with the highest Influence value is always chosen.
 
 ### Leaders
-Leaders are notable individuals who can staff positions and exert influence or have influence exerted upon them. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
+Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require a Leader to perform or direct. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
 
 #### _[Leader Card Sidebar]_
 * Name
@@ -58,29 +58,28 @@ Leaders are notable individuals who can staff positions and exert influence or h
 * Title
 * Action Icons
 * Colored Ideology Frame
-* Influence Ratings
-* * Loyalty
+* Demands
 * * Ideology
 * * Wealth
 * * Threat
 * * Prestige
+* * * Reputation?
+* * * Loyalty?
 * * * Rank?
-* * * Reputaiton?
 
-## USING INFLUENCE
-Influence refers both to the degree of control something has over a leader and the four social resources which are used to get and exert influence. Those social resources are Wealth, Threat, Reputation, and Loyalty, which also operates as the standard that all other forms of influence are measured against. 
+## USING INFLUENCE 
+Demands can be filled by sources of Influnce.
 
-### The Social Resources
-* **~Reputation~ Prestige** Reputation is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is the most commonly available social resource and is also scored directly to your end of game Power total.
-
-* **Wealth:** Wealth is typically found as economic goods like gold coins, investments, and foreign bank accounts. Some leaders will also score luxuries or large amounts of domestic currency as Wealth.
-
-* **Threat:** Threat typically comes from agents of the government, such as soldiers and secret police. Intrigues are another common source of Threat influence which can be applied directly.
-
-* **~Loyalty~ Ideology:** Loyalty is typically found as signs of rank and authority, such as badges of Elite status. Leaders collect these as they rise in status or are given positions of power within an organization. The special importance of Loyalty is discussed later in the "Loyalty" sidebar.
-
-### The Web of Influence
 It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
+
+### Influence Ratings
+* **Prestige** is the influence of social goods like reputation and fame. Prestige is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is scored directly to your end of game Power total.
+
+* **Wealth** is the influence of economic goods like luxuries, money, and investments. Wealth is earned as payment for work or as a share of the profits of an owned enterprise.
+
+* **Threat** is the influence of fears or threats. Threat typically comes from specific fears or agents of the government, such as soldiers and secret police.
+
+* **Ideology** is the influence of public goods like rights or national policy. Ideological awards typically exist as policy choices or status within a political hierarchy.
 
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
