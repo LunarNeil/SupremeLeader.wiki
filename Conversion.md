@@ -44,13 +44,16 @@ The amount of power you can score depends on the power of the leaders or faction
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
 ### Power
-Power is the measure of national influence held by a group or individual. The leader with the most power at the end of the game is the winner. Leaders typically score power by gaining influence and holding a high office.
+Power is the national influence held by a group or individual. The Leader with the most power at the end of the game is the winner. Leaders typically score power controlling high offices, collecting resources, and building up their personal influence.
 
 ### Influence
-Influence is the ability of some resources and actions to impact the decisionmaking of Leaders. When a Leader is presented with choices, the option with the highest Influence value is always chosen.
+Influence is the ability of some resources and actions to impact the decisionmaking of Leaders. When a Leader is presented with choices, the option with the highest Influence value is always chosen. Leaders are especially swayed by Influence efforts which target any unfulfilled Demands of that Leader. 
+
+### Demands
+Demands are the needs and desires of a Leader which makes them vulnerable to Influence.
 
 ### Leaders
-Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require a Leader to perform or direct. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
+Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
 
 #### _[Leader Card Sidebar]_
 * Name
@@ -68,8 +71,17 @@ Leaders are the notable individuals who can exert influence or have influence ex
 * * * Rank?
 
 ## USING INFLUENCE 
-Demands can be filled by sources of Influnce.
 
+
+### Influence Actions
+Bloop!
+
+### Influencing Non-Player Leaders
+Players will frequently be called upon to determine the choices of Leaders using the Influence system. In these situations, compare the net Influence value of each option against the Ideology and Demands of the Leader. Resolve in favor of the option with the highest Influence and transfer all personal rewards to the Leader.
+
+If two or more choices are tied for highest Influence then allow for a lightning round of bidding or blind auction or coin-flip.
+
+### Web of Influence
 It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
 
 ### Influence Ratings
