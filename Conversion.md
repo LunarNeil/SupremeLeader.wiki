@@ -50,7 +50,7 @@ Power is the national influence held by a group or individual. The Leader with t
 Influence is the ability of some resources and actions to impact the decisionmaking of Leaders. When a Leader is presented with choices, the option with the highest Influence value is always chosen. Leaders are especially swayed by Influence efforts which target any unfulfilled Demands of that Leader. 
 
 ### Demands
-Demands are the needs and desires of a Leader which makes them vulnerable to Influence.
+Demands are the needs and desires of a Leader. Demands are represented by tokens. Influence efforts that resolve Demands will yield additional Influence, as shown on the Demand token.
 
 ### Leaders
 Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
