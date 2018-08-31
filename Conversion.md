@@ -13,7 +13,7 @@ _and diplomacy to undermine the Empire. The Rebels win the game by gaining enoug
 _The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it._
 
 ## GAME OVERVIEW
-In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence over other leaders, earn the support and loyalty of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
+In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence, earn the support of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
 
 SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in a political war for supremacy.
 
@@ -40,6 +40,25 @@ The amount of power you can score depends on the power of the leaders or faction
 * Second
 * Third
 
+## THE INFLUENCE MECHANIC
+The core mechanic of SUPREME LEADER is using your Influence to make others act in your interests.
+
+Many things in SUPREME LEADER are given an Influence value. Influence values determine how appealing is a resource, or title, or action. When a Leader is prompted to make a choice, the option with the highest Influence value wins.
+
+If the choices are tied, flip a coin.
+
+### Web of Influence
+It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
+
+### Influence Ratings
+* **Prestige** is the influence of social goods like reputation and fame. Prestige is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is scored directly to your end of game Power total.
+
+* **Wealth** is the influence of economic goods like luxuries, money, and investments. Wealth is earned as payment for work or as a share of the profits of an owned enterprise.
+
+* **Threat** is the influence of fears or threats. Threat typically comes from specific fears or agents of the government, such as soldiers and secret police.
+
+* **Ideology** is the influence of public goods like rights or national policy. Ideological awards typically exist as policy choices or status within a political hierarchy.
+
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
@@ -47,7 +66,7 @@ The following are important concepts and their definitions as used within the ga
 Power is the national influence held by a group or individual. The Leader with the most power at the end of the game is the winner. Leaders typically score power controlling high offices, collecting resources, and building up their personal influence.
 
 ### Influence
-Influence is the ability of some resources and actions to impact the decisionmaking of Leaders. When a Leader is presented with choices, the option with the highest Influence value is always chosen. Leaders are especially swayed by Influence efforts which target any unfulfilled Demands of that Leader. 
+Influence is the degree that something affects the decisions of a Leader. When a Leader is presented with choices the option with the highest Influence value is always chosen. The 
 
 ### Demands
 Demands are the needs and desires of a Leader. Demands are represented by tokens. Influence efforts that resolve Demands will yield additional Influence, as shown on the Demand token.
@@ -69,29 +88,6 @@ Leaders are the notable individuals who can exert influence or have influence ex
 * * * Reputation?
 * * * Loyalty?
 * * * Rank?
-
-## USING INFLUENCE 
-
-
-### Influence Actions
-Bloop!
-
-### Influencing Non-Player Leaders
-Players will frequently be called upon to determine the choices of Leaders using the Influence system. In these situations, compare the net Influence value of each option against the Ideology and Demands of the Leader. Resolve in favor of the option with the highest Influence and transfer all personal rewards to the Leader.
-
-If two or more choices are tied for highest Influence then allow for a lightning round of bidding or blind auction or coin-flip.
-
-### Web of Influence
-It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
-
-### Influence Ratings
-* **Prestige** is the influence of social goods like reputation and fame. Prestige is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is scored directly to your end of game Power total.
-
-* **Wealth** is the influence of economic goods like luxuries, money, and investments. Wealth is earned as payment for work or as a share of the profits of an owned enterprise.
-
-* **Threat** is the influence of fears or threats. Threat typically comes from specific fears or agents of the government, such as soldiers and secret police.
-
-* **Ideology** is the influence of public goods like rights or national policy. Ideological awards typically exist as policy choices or status within a political hierarchy.
 
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
