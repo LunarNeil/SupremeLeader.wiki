@@ -43,9 +43,12 @@ The amount of power you can score depends on the power of the leaders or faction
 ## THE INFLUENCE MECHANIC
 The core mechanic of SUPREME LEADER is using your Influence to make others act in your interests.
 
-Many things in SUPREME LEADER are given an Influence value. Influence values determine how appealing is a resource, or title, or action. When a Leader is prompted to make a choice, the option with the highest Influence value wins.
+Many things in SUPREME LEADER are given an Influence value. Influence values determine how appealing that thing is.
 
-If the choices are tied, flip a coin.
+These values allow Leaders to weigh the costs and benefits of a choice. When a Leader is prompted to make a decision, the option with the highest Influence value wins.
+
+### What if the Influence Values are tied? 
+If the top Influence values for a decision are tied then flip a coin 
 
 ### Web of Influence
 It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
