@@ -40,14 +40,36 @@ The amount of power you can score depends on the power of the leaders or faction
 * Second
 * Third
 
-## THE INFLUENCE MECHANIC
+## THE CORE MECHANIC
 The core mechanic of SUPREME LEADER is using your Influence to make others act in your interests.
 
-Many things in SUPREME LEADER are given an Influence value. Influence values determine how appealing that thing is.
+Influence is anything that can be used to affect the decisions of other Leaders. The value of a piece of influence is indicated by the number of Influence Points shown. There are four types of Influence:
 
-These values allow Leaders to weigh the costs and benefits of a choice. When a Leader is prompted to make a decision, the option with the highest Influence value wins.
+* **Wealth**: Money 
 
-### What if the Influence Values are tied? 
+* **Danger**: Actions are Being at risk for personal harm reduces the Influence of an action.
+
+* **Prestige**: 
+
+* **Ideology**:
+
+### OPPORTUNITY score
+All "ACTION CARDS" have an "OPPORTUNITY" score in the top-left corner of the card. Leaders will always seek to perform the available action with the highest OPPORTUNITY score. Adding resources to an action will increase the OPPORTUNITY score and can also improve the odds of success.
+
+### Influence
+Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
+
+Influence does not improve the odds of success.
+
+### Ideology
+When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
+
+### Negotiations and Dealmaking
+Influence can also be applied to Leaders directly in the form of a negotiation. Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
+
+### Stuff
+Influence Points increase the costs and benefits of an action. given to various resources, policies, titles, and actions. The number indicates the bonus it provides when used to sway the decision-making of another Leader. When a Leader is prompted to make a decision, the option with the highest Influence value wins.
+
 If the top Influence values for a decision are tied then flip a coin 
 
 ### Web of Influence
