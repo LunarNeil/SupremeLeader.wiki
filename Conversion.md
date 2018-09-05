@@ -20,7 +20,7 @@ SUPREME LEADER typically begins with players attempting to earn favor with the a
 The game progresses as players draw Event Cards and respond by implementing national policies and allocating state assets to the board. The game ends when a national policy appointing a new Monarch or Supreme Leader is implemented.
 
 ## GOAL
-The goal is to have the most power at the end of the game. You can accumulate power during the game, but you will gain most of your power from end-game scoring in the following categories:
+The core mechanic of SUPREME LEADER is getting other Leaders to advance your interests using negotiation and manipulation. The goal is to have the most power at the end of the game. You can accumulate power during the game, but you will gain most of your power from end-game scoring in the following categories:
 
 * Ranks and Titles attained
 * Influence over the winning coalition
@@ -40,18 +40,24 @@ The amount of power you can score depends on the power of the leaders or faction
 * Second
 * Third
 
-## THE CORE MECHANIC
-The core mechanic of SUPREME LEADER is using your Influence to make others act in your interests.
+## INFLUENCE
+Leaders not controlled by the players still participate in the intrigues of a SUPREME LEADER game... just with less ambition and more lazy self interest.
 
-Influence is anything that can be used to affect the decisions of other Leaders. The value of a piece of influence is indicated by the number of Influence Points shown. There are four types of Influence:
+Leaders take actions only when prompted to by an Event or an Action Card. When multiple actions are available the Leader selects the action with the highest Influence score.
 
-* **Wealth**: Money 
+Influence is the capacity of certain actions and resources to affect Leader action selection. Influence values are indicated by the number of Influence points shown on the Action Card or Resource Token. Higher values have a stronger impact. Influence is also more effective when the Influence type matches any special Demands of the Leader.
 
-* **Danger**: Actions are Being at risk for personal harm reduces the Influence of an action.
+There are four types of Influence:
 
-* **Prestige**: 
+* **Wealth**: Funding makes an action more likely to succeed. Cash can also be applied directly to a Leader as a bribe.
 
-* **Ideology**:
+* **Danger**: Risk makes an action less desirable. Threats can also be used to enforce Leader actions.
+
+* **Prestige**: Respect 
+
+* **Ideology**: 
+
+* **Loyalty**:
 
 ### OPPORTUNITY score
 All "ACTION CARDS" have an "OPPORTUNITY" score in the top-left corner of the card. Leaders will always seek to perform the available action with the highest OPPORTUNITY score. Adding resources to an action will increase the OPPORTUNITY score and can also improve the odds of success.
