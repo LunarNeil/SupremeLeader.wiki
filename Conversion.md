@@ -43,7 +43,7 @@ The amount of power you can score depends on the power of the leaders or faction
 ## INFLUENCE
 Leaders not controlled by the players still participate in the court intrigue of a SUPREME LEADER game through the Influence system. Influence points represent the appeal of certain policies, actions, and resources.
 
-> Image of Influence Icon on Cards and Tokens
+> Image of Influence Icons on Cards and Tokens
 
 Players and Leaders make their action selections during the Negotiation Phase. Leaders only select actions when prompted an Event or an Action Card.
 
