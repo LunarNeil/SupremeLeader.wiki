@@ -47,7 +47,7 @@ Leaders not controlled by the players still participate in the court intrigue of
 
 Players and Leaders make their action selections during the Negotiation Phase. Leaders only select actions when prompted an Event or an Action Card.
 
-When a Leader is prompted to select an action that Leader compares the Influence total of each choice. The option with the highest Influence is then selected.
+When a Leader is prompted to select an action that Leader compares the Influence totals of each choice. The option with the most Influence is then selected.
 
 ### Influence Scores
 Influence values are indicated by the number of Influence points shown on the Action Card or Resource Token. Higher values have more effect.
