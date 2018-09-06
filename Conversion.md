@@ -41,11 +41,18 @@ The amount of power you can score depends on the power of the leaders or faction
 * Third
 
 ## INFLUENCE
-Leaders not controlled by the players still participate in the intrigues of a SUPREME LEADER game... just with less ambition and more lazy self interest.
+Leaders not controlled by the players still participate in the court intrigue of a SUPREME LEADER game through the Influence system. Influence points represent the appeal of certain policies, actions, and resources.
 
-Leaders take actions only when prompted to by an Event or an Action Card. When multiple actions are available the Leader selects the action with the highest Influence score.
+> Image of Influence Icon on Cards and Tokens
 
-Influence is the capacity of certain actions and resources to affect Leader action selection. Influence values are indicated by the number of Influence points shown on the Action Card or Resource Token. Higher values have a stronger impact. Influence is also more effective when the Influence type matches any special Demands of the Leader.
+Players and Leaders make their action selections during the Negotiation Phase. Leaders only select actions when prompted an Event or an Action Card.
+
+When a Leader is prompted to select an action that Leader compares the Influence total of each choice. The option with the highest Influence is then selected.
+
+### Influence Scores
+Influence values are indicated by the number of Influence points shown on the Action Card or Resource Token. Higher values have more effect.
+
+Influence is also more effective when the Influence type matches any special Demands of the Leader.
 
 There are four types of Influence:
 
