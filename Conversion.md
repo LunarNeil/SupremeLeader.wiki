@@ -47,26 +47,21 @@ Leaders not controlled by the players still participate in the court intrigue of
 
 > _Image of Influence Icons_
 >
-> _"Influence values are indicated by the number of Influence points shown on the Action Card or Resource Token. Higher values have more effect."_
+> _"Influence values indicated by the number shown."_
 
 Players and Leaders make their action selections during the Negotiation Phase. Leaders only select actions when prompted an Event or an Action Card.
 
 When a Leader is prompted to select an action that Leader compares the Influence totals of each choice. The option with the most Influence is then selected.
 
-### Influence Scores
-Influence is also more effective when the Influence type matches any special Demands of the Leader.
+Influence is more effective when the Influence used matches the Demands of the action or Leader. There are four Influence types:
 
-There are four types of Influence:
+* **Wealth**: Money is used to fund actions or sent directly to Leaders to increase their support.
 
-* **Wealth**: Funding makes an action more likely to succeed. Cash can also be applied directly to a Leader as a bribe.
+* **Danger**: Risk of harm or personal ruin lowers the appeal of performing an action.
 
-* **Danger**: Risk makes an action less desirable. Threats can also be used to enforce Leader actions.
+* **Prestige**: Opportunity to gain favor and social status raises the appeal of an action.
 
-* **Prestige**: Respect 
-
-* **Ideology**: 
-
-* **Loyalty**:
+* **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
 
 ### OPPORTUNITY score
 All "ACTION CARDS" have an "OPPORTUNITY" score in the top-left corner of the card. Leaders will always seek to perform the available action with the highest OPPORTUNITY score. Adding resources to an action will increase the OPPORTUNITY score and can also improve the odds of success.
