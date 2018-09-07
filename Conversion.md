@@ -82,12 +82,6 @@ The following are important concepts and their definitions as used within the ga
 ### Power
 Power is the national influence held by a group or individual. The Leader with the most power at the end of the game is the winner. Leaders typically score power controlling high offices, collecting resources, and building up their personal influence.
 
-### Influence
-Influence is the degree that something affects the decisions of a Leader. When a Leader is presented with choices the option with the highest Influence value is always chosen. The 
-
-### Demands
-Demands are the needs and desires of a Leader. Demands are represented by tokens. Influence efforts that resolve Demands will yield additional Influence, as shown on the Demand token.
-
 ### Leaders
 Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
 
