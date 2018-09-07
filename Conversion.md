@@ -49,12 +49,14 @@ Leaders not controlled by the players still participate in the court intrigue of
 >
 > _"Influence values indicated by the number shown."_
 
+Leaders only select from actions presented by an Event or an Action Card. Leaders also select actions presented to them through a committee post.
 
-Players and Leaders finalize their action selections at the end of the Negotiation Phase. If actions are available to a Leader at the end of the Negotiation Phase then the option with the highest Influence is selected.
+Players and Leaders finalize action selections at the end of the Negotiation Phase. If actions are available to a Leader when the Negotiation Phase ends then the option with the highest Influence is selected.
 
-When a Leader is prompted to select an action that Leader compares the Influence total of each choice.
+Players can also increase the appeal of actions by conducting negotiations or using direct Influence efforts. This is explained in detail later in the "Negotiation" section.
 
-Influence which matches the Demands of the Leader will score additional points. There are four Influence types:
+### Influence Types
+There are four types of Influence:
 
 * **Wealth**: Money is used to fund actions or sent directly to Leaders to increase their support.
 
@@ -64,15 +66,7 @@ Influence which matches the Demands of the Leader will score additional points. 
 
 * **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
 
-### Demands
-Influence is more effective when the Influence used matches the Demands of the action or Leader.
-
-### Action Cards
-All "ACTION CARDS" have an "OPPORTUNITY" score in the top-left corner of the card. Leaders will always seek to perform the available action with the highest OPPORTUNITY score. Adding resources to an action will increase the OPPORTUNITY score and can also improve the odds of success.
-
-Influence does not improve the odds of success.
-
-### Negotiations
+## NEGOTIATIONS
 Influence can also be applied to Leaders directly in the form of a negotiation. Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
 
 Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
