@@ -20,13 +20,15 @@ SUPREME LEADER typically begins with players attempting to earn favor with the a
 The game progresses as players draw Event Cards and respond by implementing national policies and allocating state assets to the board. The game ends when a national policy appointing a new Monarch or Supreme Leader is implemented.
 
 ## GOAL
-The core mechanic of SUPREME LEADER is getting other Leaders to advance your interests using negotiation and manipulation. The goal is to have the most power at the end of the game. You can accumulate power during the game, but you will gain most of your power from end-game scoring in the following categories:
+The core mechanic of SUPREME LEADER is getting other Leaders to advance your interests using negotiation and manipulation. The goal is to have the most power at the end of the game. You can secure power during the game, but you will gain most of your power from end-game scoring in the following categories:
 
-* Ranks and Titles attained
-* Influence over the winning coalition
-* Royal Favor granted by the Monarch
+* Title
+* Rank
+* Prestige
+* Favor
+* Wealth
 
-The amount of power you can score depends on the power of the leaders or factions that support you at the end of the game. Leaders and political ideologies that begin the game well connected may end it disgraced and in disarray. You can also score a bit of bonus power based on how much Wealth you hold in foreign banks.
+Players also score additional end-game power for all Ranks and Favors granted by the winning coalition. This is explained in detail later.
 
 ## COMPONENT LIST
 
