@@ -45,15 +45,14 @@ Players also score additional end-game power for all Ranks and Favors granted by
 ## INFLUENCE
 Leaders not controlled by the players still participate in the court intrigue of a SUPREME LEADER game through the Influence system. Influence points represent the appeal of certain policies, actions, and resources.
 
-> Image of Influence Icons on Cards and Tokens
+> _Image of Influence Icons_
+> _"Influence values are indicated by the number of Influence points shown on the Action Card or Resource Token. Higher values have more effect."_
 
 Players and Leaders make their action selections during the Negotiation Phase. Leaders only select actions when prompted an Event or an Action Card.
 
 When a Leader is prompted to select an action that Leader compares the Influence totals of each choice. The option with the most Influence is then selected.
 
 ### Influence Scores
-Influence values are indicated by the number of Influence points shown on the Action Card or Resource Token. Higher values have more effect.
-
 Influence is also more effective when the Influence type matches any special Demands of the Leader.
 
 There are four types of Influence:
