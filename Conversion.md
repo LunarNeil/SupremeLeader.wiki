@@ -49,11 +49,12 @@ Leaders not controlled by the players still participate in the court intrigue of
 >
 > _"Influence values indicated by the number shown."_
 
-Players and Leaders make their action selections during the Negotiation Phase. Leaders only select actions when prompted an Event or an Action Card.
 
-When a Leader is prompted to select an action that Leader compares the Influence totals of each choice. The option with the most Influence is then selected.
+Players and Leaders finalize their action selections at the end of the Negotiation Phase. If actions are available to a Leader at the end of the Negotiation Phase then the option with the highest Influence is selected.
 
-Influence is more effective when the Influence used matches the Demands of the action or Leader. There are four Influence types:
+When a Leader is prompted to select an action that Leader compares the Influence total of each choice.
+
+Influence which matches the Demands of the Leader will score additional points. There are four Influence types:
 
 * **Wealth**: Money is used to fund actions or sent directly to Leaders to increase their support.
 
@@ -63,36 +64,23 @@ Influence is more effective when the Influence used matches the Demands of the a
 
 * **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
 
-### OPPORTUNITY score
-All "ACTION CARDS" have an "OPPORTUNITY" score in the top-left corner of the card. Leaders will always seek to perform the available action with the highest OPPORTUNITY score. Adding resources to an action will increase the OPPORTUNITY score and can also improve the odds of success.
+### Demands
+Influence is more effective when the Influence used matches the Demands of the action or Leader.
 
-### Influence
-Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
+### Action Cards
+All "ACTION CARDS" have an "OPPORTUNITY" score in the top-left corner of the card. Leaders will always seek to perform the available action with the highest OPPORTUNITY score. Adding resources to an action will increase the OPPORTUNITY score and can also improve the odds of success.
 
 Influence does not improve the odds of success.
 
-### Ideology
-When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
-
-### Negotiations and Dealmaking
+### Negotiations
 Influence can also be applied to Leaders directly in the form of a negotiation. Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
 
-### Stuff
-Influence Points increase the costs and benefits of an action. given to various resources, policies, titles, and actions. The number indicates the bonus it provides when used to sway the decision-making of another Leader. When a Leader is prompted to make a decision, the option with the highest Influence value wins.
+Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
 
-If the top Influence values for a decision are tied then flip a coin 
+When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
 
 ### Web of Influence
 It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
-
-### Influence Ratings
-* **Prestige** is the influence of social goods like reputation and fame. Prestige is earned throughout the game by competing for social status and accomplishing notable achievements before other leaders do. This is scored directly to your end of game Power total.
-
-* **Wealth** is the influence of economic goods like luxuries, money, and investments. Wealth is earned as payment for work or as a share of the profits of an owned enterprise.
-
-* **Threat** is the influence of fears or threats. Threat typically comes from specific fears or agents of the government, such as soldiers and secret police.
-
-* **Ideology** is the influence of public goods like rights or national policy. Ideological awards typically exist as policy choices or status within a political hierarchy.
 
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
