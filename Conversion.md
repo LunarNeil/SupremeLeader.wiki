@@ -1,18 +1,16 @@
-## DESCRIPTION
-SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
+[[CLEAN-UP]]
 
-## [[CLEAN-UP]]
-There's some stuff in here we'll want to go through and add to the main document.
+## BOX DESCRIPTION
+SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
 ## STORY
 _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
 
-_Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics,_
-_and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
+## GAME OVERVIEW
+_Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics, and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
 
 _The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it._
 
-## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence, earn the support of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
 
 SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in a political war for supremacy.
@@ -20,67 +18,28 @@ SUPREME LEADER typically begins with players attempting to earn favor with the a
 The game progresses as players draw Event Cards and respond by implementing national policies and allocating state assets to the board. The game ends when a national policy appointing a new Monarch or Supreme Leader is implemented.
 
 ## GOAL
-The core mechanic of SUPREME LEADER is getting other Leaders to advance your interests using negotiation and manipulation. The goal is to have the most power at the end of the game. You can secure power during the game, but you will gain most of your power from end-game scoring in the following categories:
+The core mechanic of SUPREME LEADER is getting other Leaders to advance your interests using negotiation and manipulation. The goal is to have the most power at the end of the game. You can gain power during the game, but you will earn most of your power from end-game scoring in the following categories:
 
-* Title
+* Titles
 * Rank
 * Prestige
 * Favor
 * Wealth
 
-Players also score additional end-game power for all Ranks and Favors granted by the winning coalition. This is explained in detail later.
+Players also score additional end-game power for Rank and Favor granted by members of the winning coalition. This is explained in detail later in the "Winning the Game" section.
+
+## TABLE OF CONTENTS 
+* 1
+* 2
+* 3
 
 ## COMPONENT LIST
-
 * Item
 * Item
 * Item
-
-## SETUP
-
-* First
-* Second
-* Third
-
-## INFLUENCE
-Leaders not controlled by the players still participate in the court intrigue of a SUPREME LEADER game through the Influence system. Influence points represent the appeal of certain policies, actions, and resources.
-
-> _Image of Influence Icons_
->
-> _"Influence values indicated by the number shown."_
-
-Leaders only select from actions presented by an Event or an Action Card. Leaders also select actions presented to them through a committee post.
-
-Players and Leaders finalize action selections at the end of the Negotiation Phase. If actions are available to a Leader when the Negotiation Phase ends then the option with the highest Influence is selected.
-
-Players can also increase the appeal of actions by conducting negotiations or using direct Influence efforts. This is explained in detail later in the "Negotiation" section.
-
-### Influence Types
-There are four types of Influence:
-
-* **Wealth**: Money is used to fund actions or sent directly to Leaders to increase their support.
-
-* **Danger**: Risk of harm or personal ruin lowers the appeal of performing an action.
-
-* **Prestige**: Opportunity to gain favor and social status raises the appeal of an action.
-
-* **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
-
-## NEGOTIATIONS
-Influence can also be applied to Leaders directly in the form of a negotiation. Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
-
-Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
-
-When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
-
-### Web of Influence
-It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
 
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
-
-### Power
-Power is the national influence held by a group or individual. The Leader with the most power at the end of the game is the winner. Leaders typically score power controlling high offices, collecting resources, and building up their personal influence.
 
 ### Leaders
 Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
@@ -100,22 +59,45 @@ Leaders are the notable individuals who can exert influence or have influence ex
 * * * Loyalty?
 * * * Rank?
 
+## SETUP
+* First
+* Second
+* Third
+
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
-* **Negotiation Phase:** Players negotiate to build support for favored national policies.
+* **Negotiation Phase:** Players negotiate to build support for favored policies and actions.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
 * **Production Phase:** Players resolve actions and collect resources earned that turn.
 * **Scoring Phase:** Players score the game state and collect resources earned that turn.
 
 Each phase is explained in detail in the following sections.
 
-Players continue resolving game rounds until reaching an endgame scenario as explained later.
+Players continue resolving game rounds until an end-game scenario is reached.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and share strategies, build alliances, and spread disinformation before returning to lend their support to one or more National Policy proposals.
+The Negotiation Phase is a timed period for players to step away from the table and share strategies, build alliances, and spread disinformation before returning to select actions and lend their support to one or more National Policy proposals.
 
-National Policies represent decrees which give government ministries the use of national assets to pursue state objectives.
+### Select Actions 
+Players and Leaders may select actions to preform during the following Assignment Phase. Action selection is not final until the end of the Negotiation Phase. 
+
+> _Image of Actions_
+>
+> _"Action Cards and Action Spaces on the National Map."_
+
+Players may select any one action from the action cards available to them. Leaders not controlled by a Player can only select actions presented to them by an Event or Action Card, or presented to a Committee they are part of. This is explained in more detail in the "Influence" section later. 
+
+### National Policies 
+National Policies represent governmental decrees which give ministries the use of national assets to pursue state objectives.
+
+> _Image of Policies_
+>
+> _"National Policy Cards and Events with Policy proposals."_
+
+Policies can be proposed by a ministry as new legislation, or they may be introduced as responses to an Event.
+
+Events typically display multiple Policy proposals which can be used to address the Event. 
 
 To propose a policy, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. The minister then places any number of influence tokens on top of that card. Other leaders may then place their own influence on the policy to support or reject the policy.
 
@@ -205,8 +187,43 @@ Knowing how to force the game to end when your Power score will be higher than y
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
 
-## ADDITIONAL RULES
+### Power
+Power is the national influence held by a group or individual. The Leader with the most power at the end of the game is the winner. Leaders typically score power controlling high offices, collecting resources, and building up their personal influence.
 
+## ADDITIONAL RULES
 This section contains all remaining game rules needed to play the game.
 
+## INFLUENCE
+Leaders not controlled by the players still participate in the court intrigue of a SUPREME LEADER game through the Influence system. Influence points represent the appeal of certain policies, actions, and resources.
+
+> _Image of Influence Icons_
+>
+> _"Influence values indicated by the number shown."_
+
+Leaders only select from actions presented by an Event or an Action Card. Leaders also select actions presented to them through a committee post.
+
+Players and Leaders finalize action selections at the end of the Negotiation Phase. If actions are available to a Leader when the Negotiation Phase ends then the option with the highest Influence is selected.
+
+Players can also increase the appeal of actions by conducting negotiations or using direct Influence efforts. This is explained in detail later in the "Negotiation" section.
+
+### Influence Types
+There are four types of Influence:
+
+* **Wealth**: Money is used to fund actions or sent directly to Leaders to increase their support.
+
+* **Danger**: Risk of harm or personal ruin lowers the appeal of performing an action.
+
+* **Prestige**: Opportunity to gain favor and social status raises the appeal of an action.
+
+* **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
+
+## NEGOTIATIONS
+Influence can also be applied to Leaders directly in the form of a negotiation. Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
+
+Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
+
+When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
+
+### Web of Influence
+It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
 -------
