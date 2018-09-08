@@ -99,13 +99,15 @@ Policies can be proposed by a ministry as new legislation, or they may be introd
 
 Events typically display multiple Policy proposals which can be used to address the Event. 
 
-To propose a policy, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. The minister then places any number of influence tokens on top of that card. Other leaders may then place their own influence on the policy to support or reject the policy.
+To introduce a new policy not related to an Event, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. 
 
-Each policy has implementation requirements, special effects, and political costs. These are explained in detail later, in the “What are Policies?” sidebar.
+> The minister then places any number of influence tokens on top of that card. Other leaders may then place their own influence on the policy to support or reject the policy.
 
-If the influence on the policy card at the end of the timed period is higher than the cost, the Head of State will adopt the new policy and put it in play.
+Each policy has implementation requirements, special effects, and political costs. These are explained in detail later, in the “Policy Breakdown” sidebar.
 
-When all influence tokens have been placed, or the Negotiation timer runs out, play continued to the Assignment Phase.
+If the pledged support on the policy card at the end of the timed period is high enough, the Government will adopt the new policy and put it in play at the beginning of the following Assignment Phase.
+
+When the Negotiation timer runs out play continued to the Assignment Phase.
 
 ### Conducting Policy Negotiations
 Players should negotiate with other leaders in order to secure sufficient support to pass favored policies. Policy Negotiations may be made public or kept private. Players are not bound to any agreements made during this phase.
