@@ -67,26 +67,45 @@ Leaders are the notable individuals who can exert influence or have influence ex
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
-* **Negotiation Phase:** Players negotiate to build support for favored policies and actions.
+> Consider renaming the Assignment Phase to Movement Phase ala _Diplomacy_
+
+* **Negotiation Phase:** Players negotiate for support on favored policies and actions.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
-* **Production Phase:** Players resolve actions and collect resources earned that turn.
-* **Scoring Phase:** Players score the game state and collect resources earned that turn.
+* **Production Phase:** Players resolve actions and place new assets produced that turn.
+* **Scoring Phase:** Players score the game state and collect claimed resources.
 
 Each phase is explained in detail in the following sections.
 
 Players continue resolving game rounds until an end-game scenario is reached.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and share strategies, build alliances, and spread disinformation before returning to select actions and lend their support to one or more National Policy proposals.
+The Negotiation Phase is a timed period for players to step away from the table and plan their Action selections, discuss National Policy proposals, negotiate for support, and spread disinformation about fellow players.
+
+When the Negotiation timer runs out all action selections and National Policy votes are final. Play then continues to the Assignment Phase.
+
+### Negotiations
+Negotiations between players may be made public or kept private. Players are not bound to anything they say or promise to each other during the Assignment Phase. Players that enter into a Contract may be held to the terms of that contract, but no other agreements of any sort are enforceable.
+
+Players cannot negotiate with Leaders but may use Influence, Intrigues, and Contracts to secure their support for favored actions or policies.
+
+> _"What are Contracts?" sidebar_
+>
+> _"Contracts are public agreements which can be enforced. Follow the text on the Contract card to set the terms of the contract. Players can use a Contract to secure the support of a Leader. Players can also enter into contracts with other players."_
+
+All players may take part in policy negotiations using whatever resources, influence, or promises they wish to trade. However, cash is still the only resource that can change hands during the Negotiation Phase. All other resources can only change hands during the Production phase.
+
+Policies and Influence once placed may not be moved or removed until the end of the phase. Proposed policies that fail to pass discard all accumulated influence and return to the faction area.
 
 ### Select Actions 
-Players and Leaders may select actions to preform during the following Assignment Phase. Action selection is not final until the end of the Negotiation Phase. 
+Players and Leaders may select an action from one of the available Action cards. These actions are performed during the following Assignment Phase. Action selection is not final until the end of the Negotiation Phase. 
 
 > _Image of Actions_
 >
 > _"Action Cards and Action Spaces on the National Map."_
 
-Players may select any one action from the action cards available to them. Leaders not controlled by a Player can only select actions presented to them by an Event or Action Card, or presented to a Committee they are part of. This is explained in more detail in the "Influence" section later. 
+To select an action place a meeple on the action card. Players may select as many actions as they have meeples to allocate. Leaders not controlled by a Player may only select one action from the Events or Action Cards presented to them.
+
+Leaders select or deny actions using the Influence system. This is explained later in the "Influence" section. 
 
 ### National Policies 
 National Policies represent governmental decrees which give ministries the use of national assets to pursue state objectives.
@@ -95,26 +114,15 @@ National Policies represent governmental decrees which give ministries the use o
 >
 > _"National Policy Cards and Events with Policy proposals."_
 
-Policies can be proposed by a ministry as new legislation, or they may be introduced as responses to an Event.
+Policies can be proposed by a ministry as new legislation, or they may be introduced as responses to an Event. Policy responses to an Event are entered for consideration automatically when the Event card comes into play. To introduce a new policy not related to an Event, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. 
 
-Events typically display multiple Policy proposals which can be used to address the Event. 
-
-To introduce a new policy not related to an Event, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. 
-
-> The minister then places any number of influence tokens on top of that card. Other leaders may then place their own influence on the policy to support or reject the policy.
+> _Image of Map_
+>
+> _"Policies under consideration placed near the Capitol."_
 
 Each policy has implementation requirements, special effects, and political costs. These are explained in detail later, in the “Policy Breakdown” sidebar.
 
 If the pledged support on the policy card at the end of the timed period is high enough, the Government will adopt the new policy and put it in play at the beginning of the following Assignment Phase.
-
-When the Negotiation timer runs out play continued to the Assignment Phase.
-
-### Conducting Policy Negotiations
-Players should negotiate with other leaders in order to secure sufficient support to pass favored policies. Policy Negotiations may be made public or kept private. Players are not bound to any agreements made during this phase.
-
-All players may take part in policy negotiations using whatever resources, influence, or promises they wish to trade. However, cash is still the only resource that can change hands during the Negotiation Phase. All other resources can only change hands during the Production phase.
-
-Policies and Influence once placed may not be moved or removed until the end of the phase. Proposed policies that fail to pass discard all accumulated influence and return to the faction area.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
