@@ -41,24 +41,6 @@ Players also score additional end-game power for Rank and Favor granted by membe
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
-### Leaders
-Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
-
-#### _[Leader Card Sidebar]_
-* Name
-* Portrait
-* Title
-* Action Icons
-* Colored Ideology Frame
-* Demands
-* * Ideology
-* * Wealth
-* * Threat
-* * Prestige
-* * * Reputation?
-* * * Loyalty?
-* * * Rank?
-
 ## SETUP
 * First
 * Second
@@ -237,3 +219,21 @@ When presented with multiple choices of equal OPPORTUNITY score the Leader will 
 ### Web of Influence
 It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
 -------
+
+### Leaders
+Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
+
+#### _[Leader Card Sidebar]_
+* Name
+* Portrait
+* Title
+* Action Icons
+* Colored Ideology Frame
+* Demands
+* * Ideology
+* * Wealth
+* * Threat
+* * Prestige
+* * * Reputation?
+* * * Loyalty?
+* * * Rank?
