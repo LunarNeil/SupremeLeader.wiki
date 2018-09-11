@@ -41,6 +41,12 @@ Players also score additional end-game power for Rank and Favor granted by membe
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
+* Policies
+* Assignments
+* Leaders
+* Influence
+* Chaos
+
 ## SETUP
 * First
 * Second
@@ -56,60 +62,61 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Production Phase:** Players resolve actions and place new assets produced that turn.
 * **Scoring Phase:** Players score the game state and collect claimed resources.
 
-Each phase is explained in detail in the following sections.
-
 Players continue resolving game rounds until an end-game scenario is reached.
 
+Each phase is explained in detail in the following sections.
+
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and plan their Action selections, discuss National Policy proposals, negotiate for support, and spread disinformation about fellow players.
+The Negotiation Phase is a timed period for players to step away from the table and share strategies, plan actions, discuss policy proposals, negotiate for assistance, and spread disinformation about fellow players.
 
-When the Negotiation timer runs out all action selections and National Policy votes are final. Play then continues to the Assignment Phase.
-
-### Negotiations
-Negotiations between players may be made public or kept private. Players are not bound to anything they say or promise to each other during the Assignment Phase. Players that enter into a Contract may be held to the terms of that contract, but no other agreements of any sort are enforceable.
-
-Players cannot negotiate with Leaders but may use Influence, Intrigues, and Contracts to secure their support for favored actions or policies.
+Negotiations between players may be made public or kept private. Players that enter into a Contract may be held to the terms of that contract, but players are not bound to anything they say or promise to each other during the Assignment Phase.
 
 > _"What are Contracts?" sidebar_
 >
 > _"Contracts are public agreements which can be enforced. Follow the text on the Contract card to set the terms of the contract. Players can use a Contract to secure the support of a Leader. Players can also enter into contracts with other players."_
 
-All players may take part in policy negotiations using whatever resources, influence, or promises they wish to trade. However, cash is still the only resource that can change hands during the Negotiation Phase. All other resources can only change hands during the Production phase.
+Policy cards and Action cards placed on the table may not be removed. Resources and Support may also not be returned to hand once pledged to an action or policy on the table.
 
-Policies and Influence once placed may not be moved or removed until the end of the phase. Proposed policies that fail to pass discard all accumulated influence and return to the faction area.
+When the Negotiation timer runs out all action selections and policy votes are final. Play then continues to the Assignment Phase.
+
+### Resources
+Players may promise to exchange resources later for support now but may not move or collect resources until the Production phase. The only resource which can change hands freely in any phase is paper currency. For more information on moving resources see the "Production Phase" section.
+
+### Leaders
+Leaders not controlled by the players still lend support and select actions using the Influence system. Players may also use the Influence system to manipulate Leaders. This is explained in more detail in the "Influence" section later.
 
 ### Select Actions 
-Players and Leaders may select an action from one of the available Action cards. These actions are performed during the following Assignment Phase. Action selection is not final until the end of the Negotiation Phase. 
+Players and Leaders may select actions from the available Action cards. These actions will be performed during the following Assignment Phase.
 
 > _Image of Actions_
 >
 > _"Action Cards and Action Spaces on the National Map."_
 
-To select an action place a meeple on the action card. Players may select as many actions as they have meeples to allocate. Leaders not controlled by a Player may only select one action from the Events or Action Cards presented to them.
-
-Leaders select or deny actions using the Influence system. This is explained later in the "Influence" section. 
+To select an action place a meeple on the action card. Players may select as many actions as they have meeples to allocate.
 
 ### National Policies 
-National Policies represent governmental decrees which give ministries the use of national assets to pursue state objectives.
+National Policies represent governmental decrees which give ministries the use of national assets to pursue state objectives. 
 
 > _Image of Policies_
 >
 > _"National Policy Cards and Events with Policy proposals."_
 
-Policies can be proposed by a ministry as new legislation, or they may be introduced as responses to an Event. Policy responses to an Event are entered for consideration automatically when the Event card comes into play. To introduce a new policy not related to an Event, cabinet ministers take a policy card with a matching Ministry icon from the faction area and place it face up near the capitol map. 
+Policies have political costs associated with proposing them. Leaders may propose as many policies as they can afford politically.
+
+To introduce a new national policy take a policy card from the faction area and place it face up near the capitol map. Allocate the required amount of political capital and place it on the policy card.
+
+In a typical game of SUPREME LEADER, only the Cabinet and inner circle to the King will have the political resources to propose policies early on. Look for ways to expand your access to political power so you can propose policies that benefit you!
 
 > _Image of Map_
 >
 > _"Policies under consideration placed near the Capitol."_
 
-Each policy has implementation requirements, special effects, and political costs. These are explained in detail later, in the “Policy Breakdown” sidebar.
-
-If the pledged support on the policy card at the end of the timed period is high enough, the Government will adopt the new policy and put it in play at the beginning of the following Assignment Phase.
+If the policy has the required amount of pledged support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all allocated assets.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
 
-* First, players must advance the time tracker by one. If any time sensitive event occurs as a result, resolve all effects now, before taking other actions.
+* First, players must advance the time tracker by one. If any timed event occurs, as a result, resolve all effects before taking other actions.
 
 * Second, players must individually assign their share of national assets, along with any personal assets they wish to commit, to action spaces on the Nation Map.
 
