@@ -42,6 +42,7 @@ Players also score additional end-game power for Rank and Favor granted by membe
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
 * Policies
+* Political Capital/Prestige/Favor?
 * Assignments
 * Leaders
 * Influence
@@ -77,7 +78,7 @@ Negotiations between players may be made public or kept private. Players that en
 
 Policy cards and Action cards placed on the table may not be removed. Resources and Support may also not be returned to hand once pledged to an action or policy on the table.
 
-When the Negotiation timer runs out all action selections and policy votes are final. Play then continues to the Assignment Phase.
+When the Negotiation timer runs out all action selections and policy votes are final. Return any failed Policies to the faction area. Play then continues to the Assignment Phase.
 
 ### Resources
 Players may promise to exchange resources later for support now but may not move or collect resources until the Production phase. The only resource which can change hands freely in any phase is paper currency. For more information on moving resources see the "Production Phase" section.
@@ -125,14 +126,16 @@ During the Assignment Phase, players must complete three distinct tasks.
 When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
 
 ### Step 1: Advance Time Tracker
-The player who holds the Active Player token moves the Time Tracker token to the next calendar space. If any time sensitive events are in play, put an appropriate progress marker on the event to mark the passage of time. If this new progress marker satisfies the completion requirements of the event, resolve the effect of the event now before proceeding.
+The player who holds the Active Player token moves the Time Tracker token to the next calendar space.
+
+If any time-sensitive events are in play, put an appropriate progress marker on the event to mark the passage of time. If this new progress marker satisfies the completion requirements of the event, resolve the effect of the event now before proceeding.
 
 ### Step 2: Assign National and Personal Assets
 Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map.
 
 Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
 
-If a player does not place an asset, personal or national, on their turn then they may not place additional assets for the remainder of the Assignment Phase.
+If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Assignment Phase.
 
 ### Step 3: Assign General Population
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
@@ -199,32 +202,30 @@ Leaders not controlled by the players still participate in the court intrigue of
 >
 > _"Influence values indicated by the number shown."_
 
-Leaders only select from actions presented by an Event or an Action Card. Leaders also select actions presented to them through a committee post.
+Whenever a Leader must choose between actions, policies, or alliances that Leader will support whichever option presents the highest Influence total. If all presented options are of zero or less value then the Leader will choose not to act.
 
-Players and Leaders finalize action selections at the end of the Negotiation Phase. If actions are available to a Leader when the Negotiation Phase ends then the option with the highest Influence is selected.
+Events and Actions which require a leader to make such choices are indicated by the "!? Mark" icon on the card. 
 
-Players can also increase the appeal of actions by conducting negotiations or using direct Influence efforts. This is explained in detail later in the "Negotiation" section.
+Players can alter Influence total of potential choices by using Influence Actions.
+
+### Influence Actions
+Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
+
+Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
+
+When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
 
 ### Influence Types
 There are four types of Influence:
 
 * **Wealth**: Money is used to fund actions or sent directly to Leaders to increase their support.
 
-* **Danger**: Risk of harm or personal ruin lowers the appeal of performing an action.
+* **Fear**: Risk of harm or personal ruin lowers the appeal of performing an action.
 
 * **Prestige**: Opportunity to gain favor and social status raises the appeal of an action.
 
 * **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
 
-## NEGOTIATIONS
-Influence can also be applied to Leaders directly in the form of a negotiation. Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
-
-Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
-
-When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
-
-### Web of Influence
-It can be difficult for players to gain resources which can be used to buy influence. However, leaders can be used to influence other leaders of the same ideology, organization, or coalition. This allows players to build what is called a "web of influence" that converts one form of influence, such as power, into another form of influence, such as loyalty, through several intermediaries that all share a connection.
 -------
 
 ### Leaders
