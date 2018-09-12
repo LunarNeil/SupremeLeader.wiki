@@ -74,7 +74,7 @@ Negotiations between players may be made public or kept private. Players that en
 
 > _"What are Contracts?" sidebar_
 >
-> _"Contracts are public agreements which can be enforced. Follow the text on the Contract card to set the terms of the contract. Players can use a Contract to secure the support of a Leader. Players can also enter into contracts with other players."_
+> _"Contracts are public agreements which can be enforced. Follow the text on the Contract card to set the terms of the contract. Players can also enter into contracts with other players."_
 
 Policy cards and Action cards placed on the table may not be removed. Resources and Support may also not be returned to hand once pledged to an action or policy on the table.
 
@@ -82,9 +82,9 @@ When the Negotiation timer runs out all action selections and policy votes are f
 
 > _"Negotiating with Leaders" sidebar_
 >
-> _"Leaders not controlled by the players will select actions and support policies using the Influence system. Players may also use the Influence system to manipulate Leaders in other Phases of the round.
+> _"Leaders not controlled by the players will select actions and support policies using the Influence system. Players may also use the Influence system to manipulate Leaders in other Phases of the round."_
 >
->Leader action resolution and the Influence system are explained in the "Influence" section."_
+>_"Leader action resolution and the Influence system are explained in the "Influence" section."_
 
 ### Resources
 Players may promise to exchange resources later for support now but may not move or collect resources until the Production phase. The only resource which can change hands freely in any phase is paper currency. For more information on moving resources see the "Production Phase" section.
