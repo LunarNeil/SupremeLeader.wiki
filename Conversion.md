@@ -7,7 +7,7 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 _Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
 
 ## GAME OVERVIEW
-_Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered  and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics, and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
+_Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics, and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
 
 _The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it._
 
@@ -68,17 +68,9 @@ Players continue resolving game rounds until an end-game scenario is reached.
 Each phase is explained in detail in the following sections.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and share strategies, plan actions, discuss policy proposals, negotiate for assistance, and spread disinformation about fellow players.
+The Negotiation Phase is a timed period for players to step away from the table and share strategies, discuss policy proposals, plot intrigues, negotiate contracts, and spread disinformation about fellow players.
 
-Negotiations between players may be made public or kept private. Players that enter into a Contract may be held to the terms of that contract, but players are not bound to anything they say or promise to each other during the Assignment Phase.
-
-> _"What are Contracts?" sidebar_
->
-> _"Contracts are public agreements which can be enforced. Follow the text on the Contract card to set the terms of the contract. Players can also enter into contracts with other players."_
-
-Policy cards and Action cards placed on the table may not be removed. Resources and Support may also not be returned to hand once pledged to an action or policy on the table.
-
-When the Negotiation timer runs out all action selections and policy votes are final. Return any failed Policies to the faction area. Play then continues to the Assignment Phase.
+Negotiations between players may be made public or kept private. Players are not bound to anything they say or promise to each other.
 
 > _"Negotiating with Leaders" sidebar_
 >
@@ -86,24 +78,27 @@ When the Negotiation timer runs out all action selections and policy votes are f
 >
 >_"Leader action resolution and the Influence system are explained in the "Influence" section."_
 
-### Resources
-Players may promise to exchange resources later for support now but may not move or collect resources until the Production phase. The only resource which can change hands freely in any phase is paper currency. For more information on moving resources see the "Production Phase" section.
+Policy cards and action cards placed on the table may not be removed. Resources and Support may also not be returned to hand once pledged to an action or policy on the table.
 
-### Select Actions 
-Players and Leaders may select actions from the available Action cards. These actions will be performed during the following Assignment Phase.
+When the Negotiation timer runs out no new action selections or policy votes may be made. Return any failed Policies to the faction area. Play then continues to the Assignment Phase.
+
+### Action Cards
+Players and Leaders may actions from the face-up action cards at any point during the Negotiation Phase.
+
+To claim an action, place a meeple on the action card CLAIM space. Some action cards may only be claimed by certain meeples. Claimed actions may be assigned to the map during the Assignment Phase.
 
 > _Image of Actions_
 >
-> _"Action Cards and Action Spaces on the National Map."_
+> _"Action Cards come in three types: Headlines, Contracts, and Intrigues."_
 
-To select an action place a meeple on the action card. Players may select as many actions as they have meeples to allocate.
+Players may also introduce new action cards from their hand. Pay the reveal cost and then place the new action card face up in the action area of the map. Players may choose to immediately claim an action card they place.
 
 ### National Policies 
 National Policies represent governmental decrees which give ministries the use of national assets to pursue state objectives. 
 
 > _Image of Policies_
 >
-> _"National Policy Cards and Events with Policy proposals."_
+> _"Policy Cards and Headlines with policy responses."_
 
 Policies have political costs associated with proposing them. Leaders may propose as many policies as they can afford politically.
 
@@ -116,6 +111,13 @@ In a typical game of SUPREME LEADER, only the Cabinet and inner circle to the Ki
 > _"Policies under consideration placed near the Capitol."_
 
 If the policy has the required amount of pledged support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all allocated assets.
+
+### Resource Trading Restrictions
+Players may not collect or exchange resources until the Production Phase. Players are free to make promises or contracts that include resource trades but may not conduct any resource transfers out of phase order.
+
+The exception to this is paper currency. Cash may change hands in any phase without limitation.
+
+For more information on moving resources see the "Production Phase" section.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
