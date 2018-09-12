@@ -80,11 +80,14 @@ Policy cards and Action cards placed on the table may not be removed. Resources 
 
 When the Negotiation timer runs out all action selections and policy votes are final. Return any failed Policies to the faction area. Play then continues to the Assignment Phase.
 
+> _"Negotiating with Leaders" sidebar_
+>
+> _"Leaders not controlled by the players will select actions and support policies using the Influence system. Players may also use the Influence system to manipulate Leaders in other Phases of the round.
+>
+>Leader action resolution and the Influence system are explained in the "Influence" section."_
+
 ### Resources
 Players may promise to exchange resources later for support now but may not move or collect resources until the Production phase. The only resource which can change hands freely in any phase is paper currency. For more information on moving resources see the "Production Phase" section.
-
-### Leaders
-Leaders not controlled by the players still lend support and select actions using the Influence system. Players may also use the Influence system to manipulate Leaders. This is explained in more detail in the "Influence" section later.
 
 ### Select Actions 
 Players and Leaders may select actions from the available Action cards. These actions will be performed during the following Assignment Phase.
