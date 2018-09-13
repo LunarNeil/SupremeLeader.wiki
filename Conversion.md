@@ -70,58 +70,54 @@ Each phase is explained in detail in the following sections.
 ## 1. NEGOTIATION PHASE
 The Negotiation Phase is a timed period for players to step away from the table and discuss their plans for the problems facing the nation. Policies are introduced and debated before pledges of support are made. Events may be revealed, Intrigues may be plotted, or public Contracts entered into.
 
-All event card plays are final but players are not bound to anything they say or promise to each other.
+All event card plays are final but players are not bound to anything they say or promise to each other. 
 
-Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation.
+Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Players may trade paper currency during Negotiations but may not move resources outside of the Production Phase.
 
 > _"Negotiating with Leaders" sidebar_
 >
-> _"Leaders not controlled by the players will select actions and support policies using the Influence system. Players may also use the Influence system to manipulate Leaders in other Phases of the round."_
+> _"Leaders not controlled by the players will select actions and support policies using the Influence system."_
 >
 >_"Leader action resolution and the Influence system are explained in the "Influence" section."_
 
 When the time expires players resolve any final policy tallies and return all failed policies to their faction areas. Play then continues to the Assignment Phase.
 
-### What are National Policies?
+### National Policy
 National Policies allow players to change game rules or provide resources for state programs. Policies typically provide the funds used to address national problems. The main goal of the Negotiation Phase is the successful passage of one or more National Policies.
 
 > _Image of Policies_
 >
-> _"Policy Cards and Headlines with policy responses."_
+> _"Policy Cards ."_
 
 National Policies require the approval of the King before they enter into law. Policy proposals that would not meet with immediate approval can still be passed with sufficient support from the influential Inner Circle.
-
 
 See the "Influence" section for more information on how the King makes policy determinations.
 
 #### Making a Policy Proposal
-To introduce a National Policy a player or Leader must select a policy card from one of the faction areas and wager a required amount of political capital. The political capital required is indicated on the policy card.
+To introduce a National Policy a player or Leader must select a policy card from one of the faction areas and wager an amount of political capital. The political capital required is indicated on the policy card.
 
 Leaders may propose as many policies as they can afford politically.
 
-> _Image of Map_
+If the policy has sufficent support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
+
+### Events
+Events produce an effect when they enter play. There are three types of Events:
+
+* Headlines are news items which typically create additional problems to be dealt with.
+* Contracts are public announcements of an intent to do something.
+* Intrigues are covert actions that are only revealed when they leave play.
+
+> _Image of Events_
 >
-> _"Policies under consideration placed near the Capitol."_
+> _"Event Cards are Headlines, Contracts, or Intrigues."_
 
-### Event Cards
-Event Cards 
+Players can gain Event cards by assigning their agents to action spaces on the map with a Draw Event Card icon.
 
-Players and Leaders may actions from the face-up action cards at any point during the Negotiation Phase.
-
-To claim an action, place a meeple on the action card CLAIM space. Some action cards may only be claimed by certain meeples. Claimed actions may be assigned to the map during the Assignment Phase.
-
-> _Image of Actions_
+> _Map of the Nation_
 >
-> _"Action Cards come in three types: Headlines, Contracts, and Intrigues."_
+> _"Draw Event Card action spaces on the Map."_
 
-Players may also introduce new action cards from their hand. Pay the reveal cost and then place the new action card face up in the action area of the map. Players may choose to immediately claim an action card they place.
-
-### Resource Trading Restrictions
-Players may not collect or exchange resources until the Production Phase. Players are free to make promises or contracts that include resource trades but may not conduct any resource transfers out of phase order.
-
-The exception to this is paper currency. Cash may change hands in any phase without limitation.
-
-For more information on moving resources see the "Production Phase" section.
+Each type of Event has their own method for drawing cards. Follow the instructions for drawing the matching type of Event Card.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
