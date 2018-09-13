@@ -82,31 +82,26 @@ Negotiations between players may be made public or kept private. These negotiati
 
 When the time expires players resolve any final policy tallies and return all failed policies to their faction areas. Play then continues to the Assignment Phase.
 
-### National Policies
+### What are National Policies?
 National Policies allow players to change game rules or provide resources for state programs. Policies typically provide the funds used to address national problems. The main goal of the Negotiation Phase is the successful passage of one or more National Policies.
 
 > _Image of Policies_
 >
 > _"Policy Cards and Headlines with policy responses."_
 
-National Policies require the approval of the King before they enter into law. Policy proposals that would not meet with immediate approval can still be passed with sufficient support from the Inner Circle.
+National Policies require the approval of the King before they enter into law. Policy proposals that would not meet with immediate approval can still be passed with sufficient support from the influential Inner Circle.
+
 
 See the "Influence" section for more information on how the King makes policy determinations.
 
 #### Making a Policy Proposal
-To introduce a National Policy a player or Leader must first select a policy card from one of the faction areas.
+To introduce a National Policy a player or Leader must select a policy card from one of the faction areas and wager a required amount of political capital. The political capital required is indicated on the policy card.
 
-Policies will require an amount of political capital to be wagered against the risk of failure. Policies that fail squander the political capital of the leaders who proposed them.
-
-Place the wager on the policy card when you move the policy into play. It is a good idea to announce the proposal and begin negotiating for support. Leaders may propose as many policies as they can afford politically.
-
-In a typical game of SUPREME LEADER only the Cabinet and Inner Circle to the King will have the political resources to propose policies early on. Look for ways to expand your access to political power so you can propose policies that benefit you!
+Leaders may propose as many policies as they can afford politically.
 
 > _Image of Map_
 >
 > _"Policies under consideration placed near the Capitol."_
-
-If the policy has the required amount of pledged support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all allocated assets.
 
 ### Event Cards
 Event Cards 
