@@ -68,9 +68,11 @@ Players continue resolving game rounds until an end-game scenario is reached.
 Each phase is explained in detail in the following sections.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and share strategies, discuss policy proposals, plot intrigues, negotiate contracts, and spread disinformation about fellow players.
+The Negotiation Phase is a timed period for players to step away from the table and discuss their plans for the problems facing the nation. Policies are introduced and debated before pledges of support are made. Events may be revealed, Intrigues may be plotted, or public Contracts entered into.
 
-Negotiations between players may be made public or kept private. Players are not bound to anything they say or promise to each other.
+All event card plays are final but players are not bound to anything they say or promise to each other.
+
+Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation.
 
 > _"Negotiating with Leaders" sidebar_
 >
@@ -78,11 +80,37 @@ Negotiations between players may be made public or kept private. Players are not
 >
 >_"Leader action resolution and the Influence system are explained in the "Influence" section."_
 
-Policy cards and action cards placed on the table may not be removed. Resources and Support may also not be returned to hand once pledged to an action or policy on the table.
+When the time expires players resolve any final policy tallies and return all failed policies to their faction areas. Play then continues to the Assignment Phase.
 
-When the Negotiation timer runs out no new action selections or policy votes may be made. Return any failed Policies to the faction area. Play then continues to the Assignment Phase.
+### National Policies
+National Policies allow players to change game rules or provide resources for state programs. Policies typically provide the funds used to address national problems. The main goal of the Negotiation Phase is the successful passage of one or more National Policies.
 
-### Action Cards
+> _Image of Policies_
+>
+> _"Policy Cards and Headlines with policy responses."_
+
+National Policies require the approval of the King before they enter into law. Policy proposals that would not meet with immediate approval can still be passed with sufficient support from the Inner Circle.
+
+See the "Influence" section for more information on how the King makes policy determinations.
+
+#### Making a Policy Proposal
+To introduce a National Policy a player or Leader must first select a policy card from one of the faction areas.
+
+Policies will require an amount of political capital to be wagered against the risk of failure. Policies that fail squander the political capital of the leaders who proposed them.
+
+Place the wager on the policy card when you move the policy into play. It is a good idea to announce the proposal and begin negotiating for support. Leaders may propose as many policies as they can afford politically.
+
+In a typical game of SUPREME LEADER only the Cabinet and Inner Circle to the King will have the political resources to propose policies early on. Look for ways to expand your access to political power so you can propose policies that benefit you!
+
+> _Image of Map_
+>
+> _"Policies under consideration placed near the Capitol."_
+
+If the policy has the required amount of pledged support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all allocated assets.
+
+### Event Cards
+Event Cards 
+
 Players and Leaders may actions from the face-up action cards at any point during the Negotiation Phase.
 
 To claim an action, place a meeple on the action card CLAIM space. Some action cards may only be claimed by certain meeples. Claimed actions may be assigned to the map during the Assignment Phase.
@@ -92,25 +120,6 @@ To claim an action, place a meeple on the action card CLAIM space. Some action c
 > _"Action Cards come in three types: Headlines, Contracts, and Intrigues."_
 
 Players may also introduce new action cards from their hand. Pay the reveal cost and then place the new action card face up in the action area of the map. Players may choose to immediately claim an action card they place.
-
-### National Policies 
-National Policies represent governmental decrees which give ministries the use of national assets to pursue state objectives. 
-
-> _Image of Policies_
->
-> _"Policy Cards and Headlines with policy responses."_
-
-Policies have political costs associated with proposing them. Leaders may propose as many policies as they can afford politically.
-
-To introduce a new national policy take a policy card from the faction area and place it face up near the capitol map. Allocate the required amount of political capital and place it on the policy card.
-
-In a typical game of SUPREME LEADER, only the Cabinet and inner circle to the King will have the political resources to propose policies early on. Look for ways to expand your access to political power so you can propose policies that benefit you!
-
-> _Image of Map_
->
-> _"Policies under consideration placed near the Capitol."_
-
-If the policy has the required amount of pledged support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all allocated assets.
 
 ### Resource Trading Restrictions
 Players may not collect or exchange resources until the Production Phase. Players are free to make promises or contracts that include resource trades but may not conduct any resource transfers out of phase order.
