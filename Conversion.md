@@ -58,7 +58,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 
 > Consider renaming the Assignment Phase to Movement Phase ala _Diplomacy_
 
-* **Negotiation Phase:** Players negotiate for support on favored policies and actions.
+* **Negotiation Phase:** Players negotiate to build support for policies and actions.
 * **Assignment Phase:** Players take turns moving assets to action spaces on the board.
 * **Production Phase:** Players resolve actions and place new assets produced that turn.
 * **Scoring Phase:** Players score the game state and collect claimed resources.
