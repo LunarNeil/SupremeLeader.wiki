@@ -119,7 +119,7 @@ Players may not pass their turn, but they may choose to stop placing any assets 
 
 If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Assignment Phase.
 
-### Events
+#### Events
 Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
 
 * Headlines are news items which typically create additional problems to be dealt with.
