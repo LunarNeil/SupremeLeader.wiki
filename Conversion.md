@@ -56,21 +56,17 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
-> Consider renaming the Assignment Phase to Movement Phase ala _Diplomacy_
-
-* **Negotiation Phase:** Players negotiate to build support for policies and actions.
-* **Assignment Phase:** Players take turns moving assets to action spaces on the board.
-* **Production Phase:** Players resolve actions and place new assets produced that turn.
-* **Scoring Phase:** Players score the game state and collect claimed resources.
+* **Negotiation Phase:** Players share information and build support for policies.
+* **Assignment Phase:** Players take turns revealing actions and moving assets.
+* **Production Phase:** Players resolve actions and place new assets on the map.
+* **Scoring Phase:** Players score the game state and collect claimed assets.
 
 Players continue resolving game rounds until an end-game scenario is reached.
 
 Each phase is explained in detail in the following sections.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and discuss their plans for the problems facing the nation. Policies are introduced and debated before pledges of support are made. Events may be revealed, Intrigues may be plotted, or public Contracts entered into.
-
-All event card plays are final but players are not bound to anything they say or promise to each other. 
+The Negotiation Phase is a timed period for players to step away from the table and discuss their plans for the problems facing the nation. Policies are introduced and debated before pledges of support are made. 
 
 Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Players may trade paper currency during Negotiations but may not move resources outside of the Production Phase.
 
@@ -98,26 +94,7 @@ To introduce a National Policy a player or Leader must select a policy card from
 
 Leaders may propose as many policies as they can afford politically.
 
-If the policy has sufficent support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
-
-### Events
-Events produce an effect when they enter play. There are three types of Events:
-
-* Headlines are news items which typically create additional problems to be dealt with.
-* Contracts are public announcements of an intent to do something.
-* Intrigues are covert actions that are only revealed when they leave play.
-
-> _Image of Events_
->
-> _"Event Cards are Headlines, Contracts, or Intrigues."_
-
-Players can gain Event cards by assigning their agents to action spaces on the map with a Draw Event Card icon.
-
-> _Map of the Nation_
->
-> _"Draw Event Card action spaces on the Map."_
-
-Each type of Event has their own method for drawing cards. Follow the instructions for drawing the matching type of Event Card.
+If the policy has sufficient support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
@@ -129,6 +106,25 @@ During the Assignment Phase, players must complete three distinct tasks.
 * Third, players must allocate the general population to available action spaces, according to the population rules explained below.
 
 When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
+
+### Events
+Events may be revealed, Intrigues may be plotted, or public Contracts entered into.
+
+All event card plays are final but players are not bound to anything they say or promise to each other. 
+
+Events produce an effect when they enter play. Players may introduce new Events  There are three types of Events:
+
+* Headlines are news items which typically create additional problems to be dealt with.
+* Contracts are public announcements of an intent to do something.
+* Intrigues are covert actions that are only revealed when they leave play.
+
+Players gain Event cards by assigning agents to action spaces on the map with a Draw Event Card icon.
+
+> _Map of the Nation_
+>
+> _"Draw Event Card action spaces on the Map."_
+
+Each type of Event has their own method for drawing cards. Follow the instructions for drawing the matching type of Event Card.
 
 ### Step 1: Advance Time Tracker
 The player who holds the Active Player token moves the Time Tracker token to the next calendar space.
