@@ -57,7 +57,7 @@ The following are important concepts and their definitions as used within the ga
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
 * **Negotiation Phase:** Players share information and build support for policies.
-* **Assignment Phase:** Players take turns revealing actions and moving assets.
+* **Assignment Phase:** Players take turns placing assets and revealing actions.
 * **Production Phase:** Players resolve actions and place new assets on the map.
 * **Scoring Phase:** Players score the game state and collect claimed assets.
 
@@ -99,44 +99,34 @@ If the policy has sufficient support at the end of the Negotiation Phase then th
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
 
-* First, players must advance the time tracker by one. If any timed event occurs, as a result, resolve all effects before taking other actions.
+* First, players must advance all time trackers by one. Players may also put new events in play at this time. Resolve all effects before proceeding.
 
-* Second, players must individually assign their share of national assets, along with any personal assets they wish to commit, to action spaces on the Nation Map.
+* Second, players take turns assigning their assets to the Nation Map. 
 
 * Third, players must allocate the general population to available action spaces, according to the population rules explained below.
 
 When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
 
+### Step 1: Advance Time Tracker
+The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one. 
+
+If the passage of time satisfies the countdown requirements of an event or effect, resolve those effects now before proceeding.
+
+### Step 2: Assign Assets
+Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map. If the action tile allows the player to put an Event into play, the player may do so after placing their asset.
+
+Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
+
+If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Assignment Phase.
+
 ### Events
-Events may be revealed, Intrigues may be plotted, or public Contracts entered into.
-
-All event card plays are final but players are not bound to anything they say or promise to each other. 
-
-Events produce an effect when they enter play. Players may introduce new Events  There are three types of Events:
+Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
 
 * Headlines are news items which typically create additional problems to be dealt with.
 * Contracts are public announcements of an intent to do something.
 * Intrigues are covert actions that are only revealed when they leave play.
 
-Players gain Event cards by assigning agents to action spaces on the map with a Draw Event Card icon.
-
-> _Map of the Nation_
->
-> _"Draw Event Card action spaces on the Map."_
-
-Each type of Event has their own method for drawing cards. Follow the instructions for drawing the matching type of Event Card.
-
-### Step 1: Advance Time Tracker
-The player who holds the Active Player token moves the Time Tracker token to the next calendar space.
-
-If any time-sensitive events are in play, put an appropriate progress marker on the event to mark the passage of time. If this new progress marker satisfies the completion requirements of the event, resolve the effect of the event now before proceeding.
-
-### Step 2: Assign National and Personal Assets
-Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map.
-
-Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
-
-If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Assignment Phase.
+Players gain Event cards by (???) assigning agents to action spaces on the map with a Draw Event Card icon.
 
 ### Step 3: Assign General Population
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
