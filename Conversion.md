@@ -4,7 +4,9 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
 ## STORY
-_Star Wars: Rebellion lets players reenact the epic struggle between the Rebel Alliance and the Galactic Empire. Players take control of iconic characters from the Star Wars saga, sending them on secret missions and leading troops in combat across the galaxy._
+_With the health and sanity of the aging tyrant fading, the parasitic cronies of the royal court wage a war of intrigues in a frantic power struggle to become the next Supreme Leader._
+
+_As they bumble, brawl and back-stab their way to the top, the question remains... just who is running the government?_
 
 ## GAME OVERVIEW
 _Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics, and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
