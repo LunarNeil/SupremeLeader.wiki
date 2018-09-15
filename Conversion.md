@@ -99,18 +99,18 @@ If the policy has sufficient support at the end of the Negotiation Phase then th
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players must complete three distinct tasks. 
 
-* First, players must advance all time trackers by one. Players may also put new events in play at this time. Resolve all effects before proceeding.
+* First, players must advance all time trackers by one.
 
 * Second, players take turns assigning their assets to the Nation Map. 
 
-* Third, players must allocate the general population to available action spaces, according to the population rules explained below.
+* Third, players must allocate the general population to available action spaces.
 
-When these tasks are complete the Assignment Phase ends and play continued to the Production Phase.
+When these tasks are complete the Assignment Phase ends and play continues to the Production Phase.
 
 ### Step 1: Advance Time Tracker
-The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one. 
+The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
 
-If the passage of time satisfies the countdown requirements of an event or effect, resolve those effects now before proceeding.
+If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
 
 ### Step 2: Assign Assets
 Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map. If the action tile allows the player to put an Event into play, the player may do so after placing their asset.
@@ -118,15 +118,6 @@ Starting with the player who holds the Active Player token, and proceeding clock
 Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
 
 If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Assignment Phase.
-
-#### Events
-Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
-
-* Headlines are news items which typically create additional problems to be dealt with.
-* Contracts are public announcements of an intent to do something.
-* Intrigues are covert actions that are only revealed when they leave play.
-
-Players gain Event cards by (???) assigning agents to action spaces on the map with a Draw Event Card icon.
 
 ### Step 3: Assign General Population
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
@@ -146,6 +137,15 @@ Players continue in this manner until all meeples are assigned. When all meeples
 
 ### Population Counts
 Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
+
+### Events
+Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
+
+* Headlines are news items which typically create additional problems to be dealt with.
+* Contracts are public announcements of an intent to do something.
+* Intrigues are covert actions that are only revealed when they leave play.
+
+Players gain Event cards by (???) assigning agents to action spaces on the map with a Draw Event Card icon.
 
 ## 3. PRODUCTION PHASE
 During the Production Phase, players resolve the effect of action spaces, including production spaces, as well as update national morale and national consumption.
