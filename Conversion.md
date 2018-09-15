@@ -4,7 +4,7 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
 ## STORY
-_With the health and sanity of the aging tyrant fading, the parasitic cronies of the royal court wage a war of intrigues in a frantic power struggle to become the next Supreme Leader._
+_With the health and sanity of the aging tyrant failing, the sycophantic royal court wages a war of intrigues in a frantic power struggle to become the next Supreme Leader._
 
 _As they bumble, brawl and back-stab their way to the top, the question remains... just who is running the government?_
 
