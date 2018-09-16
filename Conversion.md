@@ -4,15 +4,16 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
 ## STORY
+
+> From the synopsis of "The Death of Stalin"
+
 _With the health and sanity of the aging tyrant failing, the sycophantic royal court wages a war of intrigues in a frantic power struggle to become the next Supreme Leader._
 
 _As they bumble, brawl and back-stab their way to the top, the question remains... just who is running the government?_
 
+_Combining palace intrigue with rapid-fire farce, this audacious comedy is a bitingly funny takedown of bureaucratic dysfunction performed to the hilt by a sparkling ensemble cast._
+
 ## GAME OVERVIEW
-_Each of the two factions has very different strategies and objectives. The Rebel Alliance is vastly outnumbered and cannot survive a head-on fight; instead, it must remain hidden and rely on subterfuge, guerrilla tactics, and diplomacy to undermine the Empire. The Rebels win the game by gaining enough support to start a full-scale galactic revolt and overthrow the Empire._
-
-_The Galactic Empire is a vast, tyrannical regime that rules many systems throughout the galaxy with an iron fist. The Imperials can easily build terrifying weapons of war in large quantities. Although their forces are many, their only chance of extinguishing the spark of rebellion is to spread throughout the galaxy, quell uprisings, and search for the hidden Rebel base. They win the game by finding where the Rebel base is located and conquering it._
-
 In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence, earn the support of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
 
 SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in a political war for supremacy.
