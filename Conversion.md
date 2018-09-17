@@ -5,13 +5,18 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 
 ## STORY
 
-> From the synopsis of "The Death of Stalin"
+> Adapted from the synopsis of "The Death of Stalin"
 
-_With the health and sanity of the aging tyrant failing, the sycophantic royal court wages a war of intrigues in a frantic power struggle to become the next Supreme Leader._
+_It is winter and The War is over. The Prince is slain and the Western province signed away to purchase peace by treaty. The aging King, driven by these losses, is showing signs of madness._
 
-_As they bumble, brawl and back-stab their way to the top, the question remains... just who is running the government?_
+_The dysfunctional royal court schemes to save the nation without pushing it over the edge to revolution. But with a succession crisis looming, and the nation still smoldering from war, when the King is dead, who will be King?_
 
-_Combining palace intrigue with rapid-fire farce, this audacious comedy is a bitingly funny takedown of bureaucratic dysfunction performed to the hilt by a sparkling ensemble cast._
+_The pretenders to the crown include legitimate successors, war heroes and war profiteers, and the ambitious bureaucrats of the permanent political class. Combining palace intrigue with poor impulse control, this frantic power struggle puts the fate of The Nation in the hands of the most ambitious and corrupt elites that a dilapidated autocratic bureaucracy can produce._
+
+_And as these leaders of the land stumble, scheme, and steal their way into power... who is running the government?_
+
+
+Among the contenders are the dweebish Georgy Malenkov, the wily Nikita Khrushchev and Lavrenti Beria -- the sadistic secret police chief. As they bumble, brawl and back-stab their way to the top, the question remains -- just who is running the government?
 
 ## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence, earn the support of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
