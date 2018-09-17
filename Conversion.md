@@ -11,12 +11,9 @@ _It is winter and The War is over. The Prince is slain and the Western province 
 
 _The dysfunctional royal court schemes to save the nation without pushing it over the edge to revolution. But with a succession crisis looming, and the nation still smoldering from war, when the King is dead, who will be King?_
 
-_The pretenders to the crown include legitimate successors, war heroes and war profiteers, and the ambitious bureaucrats of the permanent political class. Combining palace intrigue with poor impulse control, this frantic power struggle puts the fate of The Nation in the hands of the most ambitious and corrupt elites that a dilapidated autocratic bureaucracy can produce._
+_The pretenders to the crown include legitimate successors, ambitious bureaucrats, war heroes, and war profiteers._ 
 
-_And as these leaders of the land stumble, scheme, and steal their way into power... who is running the government?_
-
-
-Among the contenders are the dweebish Georgy Malenkov, the wily Nikita Khrushchev and Lavrenti Beria -- the sadistic secret police chief. As they bumble, brawl and back-stab their way to the top, the question remains -- just who is running the government?
+_This frantic power struggle combines palace intrigue with poor impulse control as these leaders of the land stumble, scheme, and steal their way into becoming the next SUPREME LEADER._
 
 ## GAME OVERVIEW
 In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence, earn the support of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
