@@ -1,29 +1,24 @@
-[[CLEAN-UP]]
-
 ## BOX DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
-## STORY
+[[CLEAN-UP]]
 
+## STORY
 > Adapted from the synopsis of "The Death of Stalin"
 
 _It is winter and The War is over. The Prince is slain and the Western province signed away to purchase peace by treaty. The aging King, driven by these losses, is showing signs of madness._
 
 _The dysfunctional royal court schemes to save the nation without pushing it over the edge to revolution. But with a succession crisis looming, and the nation still smoldering from war, when the King is dead, who will be King?_
 
-_The pretenders to the crown include legitimate successors, ambitious bureaucrats, war heroes, and war profiteers._ 
+_This frantic struggle for power combines palace intrigue with poor impulse control as these leaders of the land stumble, scheme, and steal their way into becoming the next SUPREME LEADER._
 
-_This frantic power struggle combines palace intrigue with poor impulse control as these leaders of the land stumble, scheme, and steal their way into becoming the next SUPREME LEADER._
+## OVERVIEW
+In SUPREME LEADER, you and your friends play leaders competing for power in a war-torn nation fast approaching a succession crisis. Players address national emergencies, earn ranks and titles, rebuild industries, trade influence, and scheme to undermine rivals... even if it means plunging the nation into chaos, ruin, and revolution.
 
-## GAME OVERVIEW
-In SUPREME LEADER, you and your friends play leaders of a fictional nation fast approaching a succession crisis. Players compete for ranks and titles, build up their influence, earn the support of powerful factions, invest in industry, plot intrigues, and scheme to undermine the efforts of the rivals, even if it means plunging the nation into chaos, ruin, and revolution.
+SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in an all-out war for power and supremacy.
 
-SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in a political war for supremacy.
-
-The game progresses as players draw Event Cards and respond by implementing national policies and allocating state assets to the board. The game ends when a national policy appointing a new Monarch or Supreme Leader is implemented.
-
-## GOAL
-The core mechanic of SUPREME LEADER is getting other Leaders to advance your interests using negotiation and manipulation. The goal is to have the most power at the end of the game. You can gain power during the game, but you will earn most of your power from end-game scoring in the following categories:
+## GOAL OF THE GAME
+The goal is to be the most powerful Leader when the game ends. Power is determined at the end of the game by rating accomplishments in the following categories:
 
 * Titles
 * Rank
@@ -31,7 +26,16 @@ The core mechanic of SUPREME LEADER is getting other Leaders to advance your int
 * Favor
 * Wealth
 
-Players also score additional end-game power for Rank and Favor granted by members of the winning coalition. This is explained in detail later in the "Winning the Game" section.
+Leaders earn additional Power for influence with the winning coalition. Leaders earn less Power if they are exiled, imprisoned, or dead. This is explained in detail later.
+
+## PLAYERS AND LEADERS
+In SUPREME LEADER, each player must choose one character to represent in the game. These characters have their own strengths and weaknesses, and the cast includes powerful nobles, wealthy industrialists, devious bureaucrats, and fiery revolutionaries.
+
+The game also includes many important characters not controlled by the players. These characters make their own choices and are major obstacles on the road to power. Like player characters, these leaders can occupy positions of power, compete for resources, and undermine their rivals. They are represented by a Portrait card like the Player Characters are.
+
+In this book and on game materials, the term "Leader" is used generically to refer to any type of leader.
+
+Exceptions to this will be identified by name or instance, such as "The King shall..." or as in "a Player Character may..." and this supersedes the generic identification.
 
 ## TABLE OF CONTENTS 
 * 1
