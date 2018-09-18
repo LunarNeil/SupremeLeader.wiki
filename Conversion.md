@@ -2,6 +2,7 @@
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
 [[CLEAN-UP]]
+[[NOTES]]
 
 ## STORY
 > Adapted from the synopsis of "The Death of Stalin"
