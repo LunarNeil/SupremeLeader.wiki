@@ -13,7 +13,7 @@ _The dysfunctional royal court schemes to save the nation without pushing it ove
 _This frantic struggle for power combines palace intrigue with poor impulse control as these leaders of the land stumble, scheme, and steal their way into becoming the next SUPREME LEADER._
 
 ## OVERVIEW
-In SUPREME LEADER, you and your friends play leaders competing for power in a war-torn nation fast approaching a succession crisis. Players address national emergencies, earn ranks and titles, rebuild industries, trade influence, and scheme to undermine rivals... even if it means plunging the nation into chaos, ruin, and revolution.
+In SUPREME LEADER, you and your friends play leaders competing for power in a war-torn nation fast approaching a succession crisis. Players address national emergencies, build infrastructure, rise through the ranks, trade influence, and scheme to undermine rivals... even if it means plunging the nation into chaos, ruin, and revolution.
 
 SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in an all-out war for power and supremacy.
 
@@ -53,7 +53,6 @@ The following are important concepts and their definitions as used within the ga
 * Policies
 * Political Capital/Prestige/Favor?
 * Assignments
-* Leaders
 * Influence
 * Chaos
 
@@ -70,7 +69,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Production Phase:** Players resolve actions and place new assets on the map.
 * **Scoring Phase:** Players score the game state and collect claimed assets.
 
-Players continue resolving game rounds until an end-game scenario is reached.
+If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to Power scoring to determine the winner.
 
 Each phase is explained in detail in the following sections.
 
@@ -167,7 +166,9 @@ To resolve an Action Tile, discard an appropriate amount of required resources, 
 Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
 
 ## 4. SCORING PHASE
-During the Scoring Phase, players update national morale and national consumption. If any of the endgame scenarios are satisfied when a Scoring phase occurs, the game ends.
+During the Scoring Phase, players update national morale and national consumption. 
+
+If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to Power scoring to determine the winner.
 
 ### Step 1: Score Consumption
 Starting with the most populous District, and proceeding in order of population, players tally current population and, using the open market rates, discard the appropriate amounts of currency and consumed resources, following the rules for population consumption given below.
