@@ -118,29 +118,22 @@ Leaders may propose as many policies as they can afford politically.
 If the policy has sufficient support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
 
 ## 2. MAP MOVEMENT PHASE
-During the Movement Phase, players must complete three distinct tasks. 
+During the Movement Phase, players must complete two distinct tasks. 
 
-* First, players must advance all time trackers by one.
+* First, players take turns moving assets on the Nation Map. 
 
-* Second, players take turns assigning their assets to the Nation Map. 
-
-* Third, players must allocate the general population to available action spaces.
+* Second, players assign general population to available action spaces.
 
 When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
 
-### Step 1: Advance Time Tracker
-The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
-
-If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
-
-### Step 2: Assign Assets
+### Step 1: Assign Assets
 Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map. If the action tile allows the player to put an Event into play, the player may do so after placing their asset.
 
 Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Movement Phase, even if they have national assets still in hand.
 
 If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Movement Phase.
 
-### Step 3: Assign General Population
+### Step 2: Assign General Population
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
 When all Districts have had their populations assigned to action spaces for the day, the Movement Phase ends and play proceeds to the Resolution Phase.
@@ -170,6 +163,11 @@ Players gain Event cards by (???) assigning agents to action spaces on the map w
 
 ## 3. MAP RESOLUTION PHASE
 During the Resolution Phase, players determine the effect of all actions, including production and consumption.
+
+### Step 1: Advance Time Tracker
+The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
+
+If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
 
 ### Step 1: Resolve Action Spaces
 Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
