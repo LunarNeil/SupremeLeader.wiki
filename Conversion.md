@@ -93,9 +93,11 @@ Negotiations between players may be made public or kept private. These negotiati
 When the time expires players resolve any final policy tallies and return all failed policies to their faction areas. Play then continues to the Movement Phase.
 
 #### Early Agent Assignment
-At any point during the Negotiation Phase, players may place Agents on the map. 
+At any point during the Negotiation Phase, players may place unassigned Agents on the map. 
 
-This early assignment follows the normal rules for Agent assignment. All such placements are final. 
+This option for early assignment follows the normal rules for Agent placement.
+
+All assignments are final. 
 
 ### National Policy
 National Policies allow players to change game rules or provide resources for state programs. Policies typically provide the funds used to address national problems. The main goal of the Negotiation Phase is the successful passage of one or more National Policies.
