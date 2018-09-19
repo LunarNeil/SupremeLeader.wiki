@@ -29,7 +29,9 @@ The goal is to be the most powerful Leader when the game ends. Power is determin
 Leaders earn additional Power for influence with the winning coalition. Leaders earn less Power if they are exiled, imprisoned, or dead. This is explained in detail later.
 
 ## PLAYERS AND LEADERS
-In SUPREME LEADER, each player must choose one character to represent in the game. These characters have their own strengths and weaknesses, and the cast includes powerful nobles, wealthy industrialists, devious bureaucrats, and fiery revolutionaries.
+In SUPREME LEADER, each player must choose a character to represent them in game.
+
+These characters have their own strengths and weaknesses, and throughout the game, the options available to the players will depend greatly upon their choice of character and the position that character has within the power structure. The cast includes powerful nobles, wealthy industrialists, devious bureaucrats, and fiery revolutionaries
 
 The game also includes many important characters not controlled by the players. These characters make their own choices and are major obstacles on the road to power. Like player characters, these leaders can occupy positions of power, compete for resources, and undermine their rivals. They are represented by a Portrait card like the Player Characters are.
 
@@ -56,6 +58,10 @@ The following are important concepts and their definitions as used within the ga
 * Influence
 * Chaos
 
+## TYPES OF MEEPLES
+* This One
+* That One
+
 ## SETUP
 * First
 * Second
@@ -64,19 +70,19 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
-* **Negotiation Phase:** Players share information and build support for policies.
-* **Assignment Phase:** Players take turns placing assets and revealing actions.
-* **Production Phase:** Players resolve actions and place new assets on the map.
-* **Scoring Phase:** Players score the game state and collect claimed assets.
+* **Negotiation Phase:** Players meet up to share information and pass national policy.
+* **Map Movement Phase:** Players take turns moving agents and assets on the map.
+* **Map Resolution Phase:** Players determine the effects of all actions and production.
+* **Scoring Phase:** Players score the game state and collect any earned rewards.
 
 If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to Power scoring to determine the winner.
 
 Each phase is explained in detail in the following sections.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and discuss their plans for the problems facing the nation. Policies are introduced and debated before pledges of support are made. 
+The Negotiation Phase is a timed period for players to step away from the table and meet up to discuss solutions to the problems facing the nation. Policies are introduced and debated before votes or pledges of support are made. 
 
-Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Players may trade paper currency during Negotiations but may not move resources outside of the Production Phase.
+Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Players may trade paper currency at any point but may not move resources outside of the Movement Phase.
 
 > _"Negotiating with Leaders" sidebar_
 >
@@ -84,7 +90,7 @@ Negotiations between players may be made public or kept private. These negotiati
 >
 >_"Leader action resolution and the Influence system are explained in the "Influence" section."_
 
-When the time expires players resolve any final policy tallies and return all failed policies to their faction areas. Play then continues to the Assignment Phase.
+When the time expires players resolve any final policy tallies and return all failed policies to their faction areas. Play then continues to the Movement Phase.
 
 ### National Policy
 National Policies allow players to change game rules or provide resources for state programs. Policies typically provide the funds used to address national problems. The main goal of the Negotiation Phase is the successful passage of one or more National Policies.
@@ -104,8 +110,8 @@ Leaders may propose as many policies as they can afford politically.
 
 If the policy has sufficient support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
 
-## 2. ASSIGNMENT PHASE
-During the Assignment Phase, players must complete three distinct tasks. 
+## 2. MAP MOVEMENT PHASE
+During the Movement Phase, players must complete three distinct tasks. 
 
 * First, players must advance all time trackers by one.
 
@@ -113,7 +119,7 @@ During the Assignment Phase, players must complete three distinct tasks.
 
 * Third, players must allocate the general population to available action spaces.
 
-When these tasks are complete the Assignment Phase ends and play continues to the Production Phase.
+When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
 
 ### Step 1: Advance Time Tracker
 The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
@@ -123,17 +129,17 @@ If any time tracks now indicate effect occurs, resolve those effects now before 
 ### Step 2: Assign Assets
 Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map. If the action tile allows the player to put an Event into play, the player may do so after placing their asset.
 
-Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Assignment Phase, even if they have national assets still in hand.
+Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Movement Phase, even if they have national assets still in hand.
 
-If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Assignment Phase.
+If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Movement Phase.
 
 ### Step 3: Assign General Population
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
-When all Districts have had their populations assigned to action spaces for the day, the Assignment Phase ends and play proceeds to the Production Phase.
+When all Districts have had their populations assigned to action spaces for the day, the Movement Phase ends and play proceeds to the Resolution Phase.
 
 ### How to Assign Population
-The Nation Map is divided into Districts, marked by borders, each with a population center, like a city. Each of these Population Centers have a number of units of general population, referred to as meeples, which count as one unit of work during the Production Phase, in the same way as a government Worker unit. Unlike government Workers, meeples choose their own assignments.
+The Nation Map is divided into Districts, marked by borders, each with a population center, like a city. Each of these Population Centers have a number of units of general population, referred to as meeples, which count as one unit of work during the Resolution Phase, in the same way as a government Worker unit. Unlike government Workers, meeples choose their own assignments.
 
 Meeples will always assign themselves to the highest value action space, of any tile, including national projects, within their District. Seasons, conditions, wages, and the presence of certain player agents modify the value of all action spaces on a given tile, and meeples take such conditions into account when calculating value.
 
@@ -141,7 +147,7 @@ Meeples cannot claim action spaces occupied by government workers or player agen
 
 If a meeple is presented with two equal value assignments the players decide where the meeple goes.
 
-Players continue in this manner until all meeples are assigned. When all meeples are assigned the Assignment Phase ends and the Production Phase begins.
+Players continue in this manner until all meeples are assigned. When all meeples are assigned the Movement Phase ends and the Resolution Phase begins.
 
 ### Population Counts
 Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
@@ -155,8 +161,8 @@ Events produce an effect when they enter play. Players may introduce new Events 
 
 Players gain Event cards by (???) assigning agents to action spaces on the map with a Draw Event Card icon.
 
-## 3. PRODUCTION PHASE
-During the Production Phase, players resolve the effect of action spaces, including production spaces, as well as update national morale and national consumption.
+## 3. MAP RESOLUTION PHASE
+During the Resolution Phase, players determine the effect of all actions, including production and consumption.
 
 ### Step 1: Resolve Action Spaces
 Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
@@ -166,9 +172,9 @@ To resolve an Action Tile, discard an appropriate amount of required resources, 
 Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
 
 ## 4. SCORING PHASE
-During the Scoring Phase, players update national morale and national consumption. 
+During the Scoring Phase, players collect any earned rewards and score the game state, including national morale. 
 
-If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to Power scoring to determine the winner.
+If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to final scoring to determine the winner.
 
 ### Step 1: Score Consumption
 Starting with the most populous District, and proceeding in order of population, players tally current population and, using the open market rates, discard the appropriate amounts of currency and consumed resources, following the rules for population consumption given below.
