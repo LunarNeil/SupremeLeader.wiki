@@ -3,6 +3,8 @@ people, including religious leaders, local and national political elites, import
 
 [[Conversion]]
 
+[[Legacy]]
+
 _"No one rules alone."_
 
 ## (Game Object and Fluff) _SUPREME LEADER_ Game Concept
