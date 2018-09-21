@@ -59,6 +59,7 @@ Exceptions to this will be identified by name or instance, such as "The King sha
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
 * Policies
+* Control
 * Political Capital/Prestige/Favor?
 * Assignments
 * Influence
@@ -77,7 +78,7 @@ The following are important concepts and their definitions as used within the ga
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
 * **Negotiation Phase:** Players meet up to share information and pass national policy.
-* **Map Movement Phase:** Players take turns moving agents and assets on the map.
+* **Map Movement Phase:** Players give assignments and move assets on the map.
 * **Map Resolution Phase:** Players determine the effects of all actions and production.
 * **Scoring Phase:** Players score the game state and collect any earned rewards.
 
@@ -96,10 +97,10 @@ Negotiations between players may be made public or kept private. These negotiati
 >
 >_"Leader action resolution and the Influence system are explained in the "Influence" section."_
 
-When the time expires players resolve any final policy tallies and return all failed policies to their faction areas. Play then continues to the Movement Phase.
+When the time expires players resolve any final policy votes and return all failed policies to their faction areas. Play then continues to the Movement Phase.
 
 #### Early Agent Assignment
-At any point during the Negotiation Phase, players may place unassigned Agents on the map. 
+At any point during the Negotiation Phase, players may place unassigned Agents on the map.
 
 This option for early assignment follows the normal rules for Agent placement.
 
@@ -124,31 +125,40 @@ Leaders may propose as many policies as they can afford politically.
 If the policy has sufficient support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
 
 ## 2. MAP MOVEMENT PHASE
-During the Movement Phase, players must complete three distinct tasks. 
+During the Movement Phase, players must complete four tasks in order. 
 
-* First, players issue move orders for assets and resources. 
+* First, players allocate state assets according to policy guidelines.
 
-* Second, players take turns assigning their Agents to action spaces. 
+* Second, players issue move orders for assets and resources. 
 
-* Third, players work together and assign the population to action spaces.
+* Third, players take turns assigning their Agents to action spaces. 
+
+* Fourth, players work together to move the populace to action spaces.
+
+All move orders and assignments are final.
 
 When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
 
-### Step 1: Issue Move Orders
-Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map. If the action tile allows the player to put an Event into play, the player may do so after placing their asset.
+### Step 1: Allocate State Assets
+Before taking any other actions, players should allocate all state assets as required by the national policies in play. These assets are transferred immediately to the command of the leaders receiving them.
 
-Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Movement Phase, even if they have national assets still in hand.
+### Step 2: Issue Move Orders
+Once state assets have been allocated, all players may issue move orders for any assets they command.
 
-If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Movement Phase.
+Leaders may also command assets. When they have issued their own orders, players should work together to determine how those Leaders issue their move orders.
 
-### Step 2: Assign Agents
-Starting with the player who holds the Active Player token, and proceeding clockwise around the table, each player places one of their national or personal assets on any space of any Action Tile of the Nation Map. If the action tile allows the player to put an Event into play, the player may do so after placing their asset.
+Assets not assigned a command may not receive orders.
 
-Players may not pass their turn, but they may choose to stop placing any assets for the remainder of the Movement Phase, even if they have national assets still in hand.
+### Step 3: Assign Agents
+When all move orders have been issued, the players take turns assigning their Agents to the map.
 
-If a player does not place an asset on their turn then they may not place additional assets for the remainder of the Movement Phase.
+Starting with the player who holds the First Player token, and proceeding clockwise around the table, each player may assign one of their Agents to any space of any Action Tile of the Nation Map. 
 
-### Step 3: Assign General Population
+Players may not pass their turn, but they may choose to stop assigning Agents for the remainder of the Movement Phase, even if they have Agents unassigned.
+
+### Step 4: Assign General Population
+When all Agents have been assigned, the players work together to assign the population to action spaces.
+
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
 When all Districts have had their populations assigned to action spaces for the day, the Movement Phase ends and play proceeds to the Resolution Phase.
@@ -167,6 +177,27 @@ Players continue in this manner until all meeples are assigned. When all meeples
 ### Population Counts
 Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
 
+## 3. MAP RESOLUTION PHASE
+During the Resolution Phase, players determine the results of all move orders and map actions. 
+
+### Step 1: Advance Time Tracker
+The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
+
+If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
+
+### Step 2: Resolve Action Spaces
+Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
+
+To resolve an Action Tile, discard an appropriate amount of required resources, including wages and labor, to activate the Action Tile effect. If the Tile generates an output, such as influence cubes or a manufactured product, place the output on the tile and repeat the action until no new outputs can be placed. Leave new products, including vehicles and influence cubes, on the tile where they were produced this turn.
+
+Discarded resources return to the box. Discarded population return to the population center space. Discarded government workers return to the capitol.
+
+### Step 3: Score Consumption
+Starting with the most populous District, and proceeding in order of population, players tally current population and, using the open market rates, discard the appropriate amounts of currency and consumed resources, following the rules for population consumption given below.
+
+### Step 4: Score Unrest
+Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
+
 ### Events
 Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
 
@@ -176,31 +207,7 @@ Events produce an effect when they enter play. Players may introduce new Events 
 
 Players gain Event cards by (???) assigning agents to action spaces on the map with a Draw Event Card icon.
 
-## 3. MAP RESOLUTION PHASE
-During the Resolution Phase, players determine the effect of all actions, including production and consumption.
-
-### Step 1: Advance Time Tracker
-The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
-
-If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
-
-### Step 1: Resolve Action Spaces
-Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
-
-To resolve an Action Tile, discard an appropriate amount of required resources, including wages and labor, to activate the Action Tile effect. If the Tile generates an output, such as influence cubes or a manufactured product, place the output on the tile and repeat the action until no new outputs can be placed. Leave new products, including vehicles and influence cubes, on the tile where they were produced this turn.
-
-Discarded resources return to the box. Discarded population return to the population center space, and government workers return to the capitol.
-
-## 4. SCORING PHASE
-During the Scoring Phase, players collect any earned rewards and score the game state, including national morale. 
-
 If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to final scoring to determine the winner.
-
-### Step 1: Score Consumption
-Starting with the most populous District, and proceeding in order of population, players tally current population and, using the open market rates, discard the appropriate amounts of currency and consumed resources, following the rules for population consumption given below.
-
-### Step 2: Score Unrest
-Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
 ## WINNING THE GAME
 The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
