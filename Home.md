@@ -105,7 +105,7 @@ Leaders propose and budget National Policy through the Parliament and then the K
 
 National Policies are represented by a Policy tile. Each tile features a header, instruction panel, and at the bottom are the budget analysis and popularity scores of the policy. The cost and popularity of a policy will affect how much additional support is needed for passage.
 
-#### How Policy Becomes Law
+### How Policy Becomes Law
 The process for turning policy into law is as follows:
 
 * Leader selects the policy from the faction area
@@ -122,7 +122,7 @@ The King will determine their approval during the following Assignment Phase.
 
 See the "Parliamentary Procedure" section for more information on this process.
 
-#### Policy Sponsors
+### Policy Sponsors
 When the Policy is brought before the Parliament, one Leader of the Parliament must sponsor the measure. The sponsor must wager some of their Prestige on the success of the Policy. Success will earn the sponsor additional Prestige. The wager also increases support for the Policy and makes it more likely to succeed.
 
 To make their wager, the sponsor places any number of their Prestige tokens on the Policy tile. Leaders and outside groups who wish to support a measure may pledge their own Prestige tokens to the pile, but may not place independent wagers for or against. All pledges of support are final.
@@ -131,7 +131,7 @@ If the Policy becomes a law the sponsor may claim all Prestige on the tile, as w
 
 Policies awaiting approval by the King are neither claimed nor discarded.
 
-#### Sovereign Authority
+### Sovereign Authority
 It is tradition that the King sign into law any Policy which has been given the support of Parliament. However, the King has the sovereign authority to withhold his approval and reject any act of His Parliament. The King also has the power to issue Policy decrees directly into law, without the approval of Parliament.
 
 See the "Influence" section for more information on how the King makes policy determinations.
