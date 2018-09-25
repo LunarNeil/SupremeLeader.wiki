@@ -120,36 +120,28 @@ The Speaker can propose a new National Policy at any time during the Negotiation
 
 The King will determine their approval during the following Assignment Phase.
 
-See the "Parliamentary Procedure" section for more information on this process.
+See the "Parliamentary Procedure" card for rules on keeping this process orderly.
 
 ### Policy Sponsors
 When the Policy is brought before the Parliament, one Leader of the Parliament must sponsor the measure. The sponsor must wager some of their Prestige on the success of the Policy. Success will earn the sponsor additional Prestige. The wager also increases support for the Policy and makes it more likely to succeed.
 
-To make their wager, the sponsor places any number of their Prestige tokens on the Policy tile. Leaders and outside groups who wish to support a measure may pledge their own Prestige tokens to the pile, but may not place independent wagers for or against. All pledges of support are final.
+To make their wager, the sponsor places any number of their Prestige tokens on the Policy tile. Leaders and outside groups who wish to support a measure may pledge their own Prestige tokens to the pile at any time, but may not place independent wagers for or against. All pledges of support are final.
 
 If the Policy becomes a law the sponsor may claim all Prestige on the tile, as well as earning an additional portion for themselves. If it fails then the entire wager is discarded.
 
 Policies awaiting approval by the King are neither claimed nor discarded.
 
+## 2. ASSIGNMENT PHASE
+During the Assignment Phase, players give assignments to their agents and assets to the map.
+
+Begin by finishing the National Policy approval process. First, reveal all National Policy votes. Then, confirm the King approves the policy. Once approved, move the Policy into the Law area of the board.
+
+When all changes to the Law have been completed players may take turns issuing assignments to their assets and agents.
+
 ### Sovereign Authority
-It is tradition that the King sign into law any Policy which has been given the support of Parliament. However, the King has the sovereign authority to withhold his approval and reject any act of His Parliament. The King also has the power to issue Policy decrees directly into law, without the approval of Parliament.
+It is tradition that the King will sign into law any Policy which has been given the support of Parliament. However, the King has the sovereign authority to withhold his approval and reject any act of His Parliament. The King also has the power to issue Policy decrees directly into law, without the approval of Parliament.
 
 See the "Influence" section for more information on how the King makes policy determinations.
-
-## 2. ASSIGNMENT PHASE
-During the Movement Phase, players distribute new policy resources and assign their agents to the map.
-
-Begin by revealing all national policy votes, then allocating resources as required to those policies. Policies which failed to pass are returned to the faction area. When this has been completed, players take turns issuing assignments to their assets and agents.
-
-### Determining Policy Passage
-If the policy has sufficient support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
-
-### Early Assignment
-At any point during the Negotiation Phase, players may place unassigned agents on the map.
-
-This option for early assignment follows the normal Assignment Phase rules for agent placement.
-
-All assignments are final. 
 
 ## 3. MOVEMENT PHASE
 During the Movement Phase, players must work together to complete two important tasks: 
