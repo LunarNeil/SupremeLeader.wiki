@@ -77,19 +77,18 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
-* **Negotiation Phase:** Players meet up to share information and pass national policy.
-* **Map Movement Phase:** Players give assignments and move assets on the map.
-* **Map Resolution Phase:** Players determine the effects of all actions and production.
-* **Scoring Phase:** Players score the game state and collect any earned rewards.
+* **Negotiation Phase:** Players meet up to share information and debate national policy.
+* **Movement Phase:** Players give assignments and move assets on the map.
+* **Resolution Phase:** Players determine the effects of all actions and production.
 
 If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to Power scoring to determine the winner.
 
 Each phase is explained in detail in the following sections.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and meet up to discuss solutions to the problems facing the nation. Policies are introduced and debated before votes or pledges of support are made. 
+The Negotiation Phase is a timed period for players to step away from the table and meet up to discuss solutions to the problems facing the nation. The main goal of the Negotiation Phase is to secure funding and support for one or more National Policies to address these problems.
 
-Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Players may trade paper currency at any point but may not move resources outside of the Movement Phase.
+Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Players may exchange paper currency at any point but may not move resources outside of the Movement Phase.
 
 > _"Negotiating with Leaders" sidebar_
 >
@@ -97,43 +96,67 @@ Negotiations between players may be made public or kept private. These negotiati
 >
 >_"Leader action resolution and the Influence system are explained in the "Influence" section."_
 
-When the time expires players resolve any final policy votes and return all failed policies to their faction areas. Play then continues to the Movement Phase.
-
-#### Early Agent Assignment
-At any point during the Negotiation Phase, players may place unassigned Agents on the map.
-
-This option for early assignment follows the normal rules for Agent placement.
-
-All assignments are final. 
+When the time expires play immediately proceeds to the Assignment Phase.
 
 ### National Policy
-National Policies allow players to change game rules or provide resources for state programs. Policies typically provide the funds used to address national problems. The main goal of the Negotiation Phase is the successful passage of one or more National Policies.
+National Policies allow players to change game rules or direct the collection of resources for state programs. Policies typically provide all the funds used to address national concerns.
 
-> _Image of Policies_
->
-> _"Policy Cards ."_
+Leaders propose and budget National Policy through the Parliament and then the King signs it into law. National Policy may also be enacted by Royal Decree, but only Parliament has the authority to collect the taxes used to fund policies.
 
-National Policies require the approval of the King before they enter into law. Policy proposals that would not meet with immediate approval can still be passed with sufficient support from the influential Inner Circle.
+National Policies are represented by a Policy tile. Each tile features a header, instruction panel, and at the bottom are the budget analysis and popularity scores of the policy. The cost and popularity of a policy will affect how much additional support is needed for passage.
+
+#### How Policy Becomes Law
+The process for turning policy into law is as follows:
+
+* Leader selects the policy from the faction area
+* Policy is brought before Parliament by the Speaker
+* Debate takes place
+* Parliament moves to advance the measure to a floor vote
+* Parliament votes to support or oppose the measure
+* _If successful_, the Policy goes to the King for approval
+* _Once approved_, the Policy becomes law
+
+The Speaker can propose a new National Policy at any time during the Negotiation Phase. The vote must be conducted by the end of the Negotiation Phase or else the process must be repeated.
+
+The King will determine their approval during the following Assignment Phase.
+
+See the "Parliamentary Procedure" section for more information on this process.
+
+#### Policy Sponsors
+When the Policy is brought before the Parliament, one Leader of the Parliament must sponsor the measure. The sponsor must wager some of their Prestige on the success of the Policy. Success will earn the sponsor additional Prestige. The wager also increases support for the Policy and makes it more likely to succeed.
+
+To make their wager, the sponsor places any number of their Prestige tokens on the Policy tile. Leaders and outside groups who wish to support a measure may pledge their own Prestige tokens to the pile, but may not place independent wagers for or against. All pledges of support are final.
+
+If the Policy becomes a law the sponsor may claim all Prestige on the tile, as well as earning an additional portion for themselves. If it fails then the entire wager is discarded.
+
+Policies awaiting approval by the King are neither claimed nor discarded.
+
+#### Sovereign Authority
+It is tradition that the King sign into law any Policy which has been given the support of Parliament. However, the King has the sovereign authority to withhold his approval and reject any act of His Parliament. The King also has the power to issue Policy decrees directly into law, without the approval of Parliament.
 
 See the "Influence" section for more information on how the King makes policy determinations.
 
-#### Making a Policy Proposal
-To introduce a National Policy a player or Leader must select a policy card from one of the faction areas and wager an amount of political capital. The political capital required is indicated on the policy card.
+## 2. ASSIGNMENT PHASE
+During the Movement Phase, players distribute new policy resources and assign their agents to the map.
 
-Leaders may propose as many policies as they can afford politically.
+Begin by revealing all national policy votes, then allocating resources as required to those policies. Policies which failed to pass are returned to the faction area. When this has been completed, players take turns issuing assignments to their assets and agents.
 
+### Determining Policy Passage
 If the policy has sufficient support at the end of the Negotiation Phase then the policy passes. If not, return the policy to the faction area and discard all political capital.
 
-## 2. MAP MOVEMENT PHASE
-During the Movement Phase, players must complete four tasks in order. 
+### Early Assignment
+At any point during the Negotiation Phase, players may place unassigned agents on the map.
 
-* First, players allocate state assets according to policy guidelines.
+This option for early assignment follows the normal Assignment Phase rules for agent placement.
 
-* Second, players issue move orders for assets and resources. 
+All assignments are final. 
 
-* Third, players take turns assigning their Agents to action spaces. 
+## 3. MOVEMENT PHASE
+During the Movement Phase, players must work together to complete two important tasks: 
 
-* Fourth, players work together to move the populace to action spaces.
+* First, players complete the move orders for assets and resources. 
+
+* Second, players move the general populace to action spaces.
 
 All move orders and assignments are final.
 
@@ -177,7 +200,7 @@ Players continue in this manner until all meeples are assigned. When all meeples
 ### Population Counts
 Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
 
-## 3. MAP RESOLUTION PHASE
+## 4. RESOLUTION PHASE
 During the Resolution Phase, players determine the results of all move orders and map actions. 
 
 ### Step 1: Advance Time Tracker
