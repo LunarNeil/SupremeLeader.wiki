@@ -88,50 +88,34 @@ Each phase is explained in detail in the following sections.
 ## 1. NEGOTIATION PHASE
 The Negotiation Phase is a timed period for players to step away from the table and meet up to discuss solutions to the problems facing the nation. The main goal of the Negotiation Phase is to secure funding and support for one or more National Policies to address these problems.
 
-Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Players may exchange paper currency at any point but may not move resources outside of the Movement Phase.
+Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Leaders may exchange paper currency at any point but may not move resources outside of the Movement Phase.
 
-> _"Negotiating with Leaders" sidebar_
->
-> _"Leaders not controlled by the players will select actions and support policies using the Influence system."_
->
->_"Leader action resolution and the Influence system are explained in the "Influence" section."_
+Leaders not controlled by the players can still participate in negotiations using the Influence system.
 
-When the time expires play immediately proceeds to the Assignment Phase.
+See the "Influence" section for full details on arbitrating negotiations between Leaders and players.
 
 ## 2. ASSIGNMENT PHASE
 During the Assignment Phase, players give assignments to their agents and assets to the map.
 
-Begin by finishing the National Policy approval process. First, reveal all National Policy votes. Then, confirm the King approves the policy. Once approved, move the Policy into the Law area of the board.
+Begin the Assignment Phase by finishing the National Policy approval process. First, reveal all National Policy votes. Then, confirm royal approval for the policy. Once approved, move the Policy into the Law area of the board.
 
 When all changes to the Law have been completed players may take turns issuing assignments to their assets and agents.
-
-## 3. MOVEMENT PHASE
-During the Movement Phase, players must work together to complete two important tasks: 
-
-* First, players complete the move orders for assets and resources. 
-
-* Second, players move the general populace to action spaces.
-
-All move orders and assignments are final.
-
-When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
-
-### Step 1: Allocate State Assets
-Before taking any other actions, players should allocate all state assets as required by the national policies in play. These assets are transferred immediately to the command of the leaders receiving them.
-
-### Step 2: Issue Move Orders
-Once state assets have been allocated, all players may issue move orders for any assets they command.
-
-Leaders may also command assets. When they have issued their own orders, players should work together to determine how those Leaders issue their move orders.
-
-Assets not assigned a command may not receive orders.
-
-### Step 3: Assign Agents
-When all move orders have been issued, the players take turns assigning their Agents to the map.
 
 Starting with the player who holds the First Player token, and proceeding clockwise around the table, each player may assign one of their Agents to any space of any Action Tile of the Nation Map. 
 
 Players may not pass their turn, but they may choose to stop assigning Agents for the remainder of the Movement Phase, even if they have Agents unassigned.
+
+When all assignments have been made, play continues to the Movement Phase.
+
+### Automating Assignments
+Leaders may also command assets which need assignments. When they have assigned all their own agents, players should work together to determine how those Leaders issue orders.
+
+Assets not assigned a command may not receive orders.
+
+## 3. MOVEMENT PHASE
+During the Movement Phase, players must work together to move the general populace to action spaces.
+
+When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
 
 ### Step 4: Assign General Population
 When all Agents have been assigned, the players work together to assign the population to action spaces.
