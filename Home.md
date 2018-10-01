@@ -78,44 +78,45 @@ The following are important concepts and their definitions as used within the ga
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
 * **Negotiation Phase:** Players meet up to share information and debate national policy.
-* **Movement Phase:** Players give assignments and move assets on the map.
+* **Announcements Phase:** Players reveal new Royal Decrees and Parliamentary votes.
+* **Movement Phase:** Players move agents, population, and assets on the map.
 * **Resolution Phase:** Players determine the effects of all actions and production.
 
-If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to Power scoring to determine the winner.
+If one of the Endgame Scenarios is reached at any point during a Resolution Phase, the game ends, and players move to final scoring to determine the winner.
 
 Each phase is explained in detail in the following sections.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and meet up to discuss solutions to the problems facing the nation. The main goal of the Negotiation Phase is to secure funding and support for one or more National Policies to address these problems.
+The Negotiation Phase is a timed period for players to step away from the table and discuss problems facing the nation. The main goal of the Negotiation Phase is to secure funding and support for one or more National Policies to address these problems.
 
-Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation. Leaders may exchange paper currency at any point but may not move resources outside of the Movement Phase.
+Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation about other players. Leaders may exchange paper currency at any point but may not transfer resources outside of the Movement Phase.
 
-Leaders not controlled by the players can still participate in negotiations using the Influence system.
+Leaders not controlled by the players can still participate in negotiations. See the "Influence" section for full details on arbitrating negotiations between Leaders and players.
 
-See the "Influence" section for full details on arbitrating negotiations between Leaders and players.
+When the timer runs out, or all players vote to call an end to negotiations, play continues to the Announcements Phase.
 
-## 2. ASSIGNMENT PHASE
-During the Assignment Phase, players give assignments to their agents and assets to the map.
+## 2. ANNOUNCEMENTS PHASE
+During the Announcements Phase, players determine the results of Parliamentary votes and determine what new royal proclamations the King will issue.
 
-Begin the Assignment Phase by finishing the National Policy approval process. First, reveal all National Policy votes. Then, confirm royal approval for the policy. Once approved, move the Policy into the Law area of the board.
+Begin by finishing the National Policy approval process. First, reveal all National Policy votes. Then, confirm royal approval for all newly passed National Policy. Once approved, move all new Policy into the Law area of the board.
 
-When all changes to the Law have been completed players may take turns issuing assignments to their assets and agents.
+Finally, check to see if any national morale trackers require a royal announcement. Complete those before moving on.
+
+When all announcements have been made play continues to the Movement Phase.
+
+## 3. MOVEMENT PHASE
+During the Movement Phase, players must work together to move the general populace to action spaces.
 
 Starting with the player who holds the First Player token, and proceeding clockwise around the table, each player may assign one of their Agents to any space of any Action Tile of the Nation Map. 
 
 Players may not pass their turn, but they may choose to stop assigning Agents for the remainder of the Movement Phase, even if they have Agents unassigned.
 
-When all assignments have been made, play continues to the Movement Phase.
+When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
 
 ### Automating Assignments
 Leaders may also command assets which need assignments. When they have assigned all their own agents, players should work together to determine how those Leaders issue orders.
 
 Assets not assigned a command may not receive orders.
-
-## 3. MOVEMENT PHASE
-During the Movement Phase, players must work together to move the general populace to action spaces.
-
-When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
 
 ### Step 4: Assign General Population
 When all Agents have been assigned, the players work together to assign the population to action spaces.
