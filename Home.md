@@ -78,16 +78,19 @@ The following are important concepts and their definitions as used within the ga
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
 * **Negotiation Phase:** Players meet up to share information and debate national policy.
-* **Announcements Phase:** Players reveal new Royal Decrees and Parliamentary votes.
-* **Movement Phase:** Players move agents, population, and assets on the map.
-* **Resolution Phase:** Players determine the effects of all actions and production.
+* **Announcements Phase:** Players reveal Parliamentary votes and read out new Royal Decrees.
+* **Meeples Phase:** Players move population on the map.
+* **Movement Phase:** Players move agents and assets on the map.
+* **Resolution Phase:** Players determine the effects of all actions and production that turn.
 
 If one of the Endgame Scenarios is reached at any point during a Resolution Phase, the game ends, and players move to final scoring to determine the winner.
 
 Each phase is explained in detail in the following sections.
 
 ## 1. NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to step away from the table and discuss problems facing the nation. The main goal of the Negotiation Phase is to secure funding and support for one or more National Policies to address these problems.
+During the Negotiation Phase, players have a few minutes to step away from the table and discuss the problems facing the nation.
+
+The main goal of the Negotiation Phase is to secure support for one or more National Policies to address these problems.
 
 Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation about other players. Leaders may exchange paper currency at any point but may not transfer resources outside of the Movement Phase.
 
@@ -96,18 +99,42 @@ Leaders not controlled by the players can still participate in negotiations. See
 When the timer runs out, or all players vote to call an end to negotiations, play continues to the Announcements Phase.
 
 ## 2. ANNOUNCEMENTS PHASE
-During the Announcements Phase, players determine the results of Parliamentary votes and determine what new royal proclamations the King will issue.
+During the Announcements Phase, players reveal new Events and announce actions taken by the King.
 
-Begin by finishing the National Policy approval process. First, reveal all National Policy votes. Then, confirm royal approval for all newly passed National Policy. Once approved, move all new Policy into the Law area of the board.
+During the Announcements Phase is when players reveal the Royal Mood and determine what actions the King shall take. Players will also now determine the effects of all Influence operations conducted during the Negotiation Phase.
 
-Finally, check to see if any national morale trackers require a royal announcement. Complete those before moving on.
+Players should begin the Announcements Phase by finishing any National Policy vote tallies. No new support or votes may be added at this time, but players should determine the passage of all outstanding Policy votes now. Influence operations to effect Policy votes are resolved now as well.
 
-When all announcements have been made play continues to the Movement Phase.
+Following the final tally, begin the Announcements Phase by revealing a new Royal Mood card. Read out all Royal Mood card text and resolve any effects on the card. If the players are instructed to announce a new Royal Decree, do so at this time.
 
-## 3. MOVEMENT PHASE
-During the Movement Phase, players must work together to move the general populace to action spaces.
+Once the Royal Mood is revealed the players should work together to determine the Royal reaction to each new Policy.
 
-Starting with the player who holds the First Player token, and proceeding clockwise around the table, each player may assign one of their Agents to any space of any Action Tile of the Nation Map. 
+Move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
+
+Draw up and distribute funds and assets as required by the Law.
+
+When all announcements have been made play continues to the Meeples Phase.
+
+## 3. MEEPLES PHASE
+During the Meeples Phase, players must work together to move all meeples to action spaces.
+
+Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
+
+When all Districts have had their populations assigned the Meeples Phase ends and play proceeds to the Movement Phase.
+
+### How to Assign Population
+The Nation Map is divided into Districts, marked by borders, each with a population center, like a town or city. Each of these Population Centers has a number of generic population units, referred to as meeples. Unlike government work crews, meeples choose their own assignments.
+
+Meeples will always assign themselves to the highest value action space of any tile within their District. Seasons, conditions, wages, and the presence of certain player agents modify the value of all action spaces on a given tile, and meeples take all such conditions into account when calculating value.
+
+Meeples cannot claim action spaces occupied by government workers or player agents. When a Meeple claims an action space, place the meeple on the indicated action space to indicate that it is occupied. Some action tiles indicate an unlimited population capacity. When population would be assigned to that tile, place the meeple anywhere on that tile.
+
+If a meeple is presented with two equal value assignments the players decide where the meeple goes.
+
+## 4. MOVEMENT PHASE
+Starting with the player who holds the First Player token, and proceeding clockwise around the table, players take turns placing one of their Agents to any unoccupied space of any Action Tile of the Nation Map.
+
+Play continues until all Agents have been placed. A player may only ever place one Agent at a time.
 
 Players may not pass their turn, but they may choose to stop assigning Agents for the remainder of the Movement Phase, even if they have Agents unassigned.
 
@@ -118,28 +145,7 @@ Leaders may also command assets which need assignments. When they have assigned 
 
 Assets not assigned a command may not receive orders.
 
-### Step 4: Assign General Population
-When all Agents have been assigned, the players work together to assign the population to action spaces.
-
-Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
-
-When all Districts have had their populations assigned to action spaces for the day, the Movement Phase ends and play proceeds to the Resolution Phase.
-
-### How to Assign Population
-The Nation Map is divided into Districts, marked by borders, each with a population center, like a city. Each of these Population Centers have a number of units of general population, referred to as meeples, which count as one unit of work during the Resolution Phase, in the same way as a government Worker unit. Unlike government Workers, meeples choose their own assignments.
-
-Meeples will always assign themselves to the highest value action space, of any tile, including national projects, within their District. Seasons, conditions, wages, and the presence of certain player agents modify the value of all action spaces on a given tile, and meeples take such conditions into account when calculating value.
-
-Meeples cannot claim action spaces occupied by government workers or player agents. When a Meeple claims an action space, place the meeple on the indicated action space to indicate that it is occupied. Some action tiles indicate an unlimited population capacity. In these cases, when population would be assigned to that tile, place the meeple anywhere on that tile.
-
-If a meeple is presented with two equal value assignments the players decide where the meeple goes.
-
-Players continue in this manner until all meeples are assigned. When all meeples are assigned the Movement Phase ends and the Resolution Phase begins.
-
-### Population Counts
-Population counts increase naturally over time if prosperity goals are met, but several game events can directly impact population counts. Always tally population from the current number of population units present, not counting government workers, military, agents, and other assets.
-
-## 4. RESOLUTION PHASE
+## 5. RESOLUTION PHASE
 During the Resolution Phase, players determine the results of all move orders and map actions. 
 
 ### Step 1: Advance Time Tracker
