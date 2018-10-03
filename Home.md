@@ -19,7 +19,7 @@ _The dysfunctional royal court schemes to save the nation without pushing it ove
 _This frantic struggle for power combines palace intrigue with poor impulse control as these leaders of the land stumble, scheme, and steal their way into becoming the next SUPREME LEADER._
 
 ## OVERVIEW
-In SUPREME LEADER, you and your friends play leaders competing for power in a war-torn nation fast approaching a succession crisis. Players address national emergencies, build infrastructure, rise through the ranks, trade influence, and scheme to undermine rivals... even if it means plunging the nation into chaos, ruin, and revolution.
+In SUPREME LEADER, you and your friends play leaders competing for power in a war-torn nation amid the rumors of a succession crisis. Players address national emergencies, build infrastructure, rise through the ranks, trade influence, and scheme to undermine rivals... even if it means plunging the nation into chaos, ruin, and revolution.
 
 SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in an all-out war for power and supremacy.
 
@@ -77,6 +77,7 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
 
+* **Events Phase:** Players reveal new events and check the Royal Mood.
 * **Negotiation Phase:** Players meet up to share information and debate national policy.
 * **Announcements Phase:** Players reveal Parliamentary votes and read out new Royal Decrees.
 * **Meeples Phase:** Players move population on the map.
@@ -87,8 +88,15 @@ If one of the Endgame Scenarios is reached at any point during a Resolution Phas
 
 Each phase is explained in detail in the following sections.
 
-## 1. NEGOTIATION PHASE
-During the Negotiation Phase, players have a few minutes to step away from the table and discuss the problems facing the nation.
+## 1. EVENTS PHASE
+During the Events Phase, players reveal new events, including the Royal Mood card, which will provide additional challenges this round.
+
+Players should reveal a new Royal Mood card. Read out all Royal Mood card text and resolve any effects on the card. If the players are instructed to announce a new Royal Decree, do so at this time.
+
+When all events have been revealed play continues to the Negotiation Phase.
+
+## 2. NEGOTIATION PHASE
+During the Negotiation Phase, players step away from the table for a few minutes and discuss the problems facing the nation.
 
 The main goal of the Negotiation Phase is to secure support for one or more National Policies to address these problems.
 
@@ -98,40 +106,27 @@ Leaders not controlled by the players can still participate in negotiations. See
 
 When the timer runs out, or all players vote to call an end to negotiations, play continues to the Announcements Phase.
 
-## 2. ANNOUNCEMENTS PHASE
-During the Announcements Phase, players reveal new Events and announce actions taken by the King.
+## 3. ANNOUNCEMENTS PHASE
+During the Announcements Phase, players reveal Parliamentary votes.
 
-During the Announcements Phase is when players reveal the Royal Mood and determine what actions the King shall take. Players will also now determine the effects of all Influence operations conducted during the Negotiation Phase.
-
-Players should begin the Announcements Phase by finishing any National Policy vote tallies. No new support or votes may be added at this time, but players should determine the passage of all outstanding Policy votes now. Influence operations to effect Policy votes are resolved now as well.
-
-Following the final tally, begin the Announcements Phase by revealing a new Royal Mood card. Read out all Royal Mood card text and resolve any effects on the card. If the players are instructed to announce a new Royal Decree, do so at this time.
+Players begin the Announcements Phase by calling for the National Policy votes. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
 
 Once the Royal Mood is revealed the players should work together to determine the Royal reaction to each new Policy.
 
-Move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
+When done, move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
 
 Draw up and distribute funds and assets as required by the Law.
 
 When all announcements have been made play continues to the Meeples Phase.
 
-## 3. MEEPLES PHASE
+## 4. MEEPLES PHASE
 During the Meeples Phase, players must work together to move all meeples to action spaces.
 
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
 When all Districts have had their populations assigned the Meeples Phase ends and play proceeds to the Movement Phase.
 
-### How to Assign Population
-The Nation Map is divided into Districts, marked by borders, each with a population center, like a town or city. Each of these Population Centers has a number of generic population units, referred to as meeples. Unlike government work crews, meeples choose their own assignments.
-
-Meeples will always assign themselves to the highest value action space of any tile within their District. Seasons, conditions, wages, and the presence of certain player agents modify the value of all action spaces on a given tile, and meeples take all such conditions into account when calculating value.
-
-Meeples cannot claim action spaces occupied by government workers or player agents. When a Meeple claims an action space, place the meeple on the indicated action space to indicate that it is occupied. Some action tiles indicate an unlimited population capacity. When population would be assigned to that tile, place the meeple anywhere on that tile.
-
-If a meeple is presented with two equal value assignments the players decide where the meeple goes.
-
-## 4. MOVEMENT PHASE
+## 5. MOVEMENT PHASE
 Starting with the player who holds the First Player token, and proceeding clockwise around the table, players take turns placing one of their Agents to any unoccupied space of any Action Tile of the Nation Map.
 
 Play continues until all Agents have been placed. A player may only ever place one Agent at a time.
@@ -140,12 +135,7 @@ Players may not pass their turn, but they may choose to stop assigning Agents fo
 
 When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
 
-### Automating Assignments
-Leaders may also command assets which need assignments. When they have assigned all their own agents, players should work together to determine how those Leaders issue orders.
-
-Assets not assigned a command may not receive orders.
-
-## 5. RESOLUTION PHASE
+## 6. RESOLUTION PHASE
 During the Resolution Phase, players determine the results of all move orders and map actions. 
 
 ### Step 1: Advance Time Tracker
@@ -265,6 +255,20 @@ There are four types of Influence:
 * **Prestige**: Opportunity to gain favor and social status raises the appeal of an action.
 
 * **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
+
+## ASSIGNMENT
+The Nation Map is divided into Districts, marked by borders, each with a population center, like a town or city. Each of these Population Centers has a number of generic population units, referred to as meeples. Unlike government work crews, meeples choose their own assignments.
+
+Meeples will always assign themselves to the highest value action space of any tile within their District. Seasons, conditions, wages, and the presence of certain player agents modify the value of all action spaces on a given tile, and meeples take all such conditions into account when calculating value.
+
+Meeples cannot claim action spaces occupied by government workers or player agents. When a Meeple claims an action space, place the meeple on the indicated action space to indicate that it is occupied. Some action tiles indicate an unlimited population capacity. When population would be assigned to that tile, place the meeple anywhere on that tile.
+
+If a meeple is presented with two equal value assignments the players decide where the meeple goes.
+
+### Automating Assignments
+Leaders may also command assets which need assignments. When they have assigned all their own agents, players should work together to determine how those Leaders issue orders.
+
+Assets not assigned a command may not receive orders.
 
 -------
 
