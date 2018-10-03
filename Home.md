@@ -75,35 +75,27 @@ The following are important concepts and their definitions as used within the ga
 * Third
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players resolve four phases in the following order:
+SUPREME LEADER is played over a number of game rounds. During each game round, players resolve six phases in the following order:
 
-* **Events Phase:** Players reveal new events and check the Royal Mood.
+* **Event Phase:** Players reveal new events and check the Royal Mood.
 * **Negotiation Phase:** Players meet up to share information and debate national policy.
-* **Announcements Phase:** Players reveal Parliamentary votes and read out new Royal Decrees.
-* **Meeples Phase:** Players move population on the map.
+* **Parliamentary Phase:** Players reveal Parliamentary votes and read out new Royal Decrees.
 * **Movement Phase:** Players move agents and assets on the map.
+* **Meeples Phase:** Players move population on the map.
 * **Resolution Phase:** Players determine the effects of all actions and production that turn.
 
-If one of the Endgame Scenarios is reached at any point during a Resolution Phase, the game ends, and players move to final scoring to determine the winner.
+If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
 
 Each phase is explained in detail in the following sections.
 
 ## 1. EVENTS PHASE
-During the Events Phase, players reveal new events, including the Royal Mood card, which will provide additional challenges this round.
+During the Events Phase, players reveal new Event cards, including the Royal Mood card, which will provide additional challenges this round.
 
-Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
+At the beginning of the Events Phase, the player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks, if any, also advance by one. Resolve any timed event effects now before proceeding.
 
-* Headlines are news items which typically create additional problems to be dealt with.
-* Contracts are public announcements of an intent to do something.
-* Intrigues are covert actions that are only revealed when they leave play.
+When an Event card is revealed, read out all card text and resolve any effects on the card before continuing. If the Event has a time-sensitive effect then place a time track token on the origin space of the tracker.
 
-The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
-
-If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
-
-Players should reveal a new Royal Mood card. Read out all Royal Mood card text and resolve any effects on the card. If the players are instructed to announce a new Royal Decree, do so at this time.
-
-When all events have been revealed play continues to the Negotiation Phase.
+When all events have been revealed, play continues to the Negotiation Phase.
 
 ## 2. NEGOTIATION PHASE
 During the Negotiation Phase, players step away from the table for a few minutes and discuss the problems facing the nation.
@@ -114,36 +106,36 @@ Negotiations between players may be made public or kept private. These negotiati
 
 Leaders not controlled by the players can still participate in negotiations. See the "Influence" section for full details on arbitrating negotiations between Leaders and players.
 
-When the timer runs out, or all players vote to call an end to negotiations, play continues to the Announcements Phase.
+When the timer runs out, or all players vote to call an end to negotiations, play continues to the Parliamentary Phase.
 
-## 3. ANNOUNCEMENTS PHASE
-During the Announcements Phase, players reveal Parliamentary votes.
+## 3. PARLIAMENTARY PHASE
+During the Announcements Phase, players reveal Parliamentary votes and determine which policies receive Royal approval.
 
 Players begin the Announcements Phase by calling for the National Policy votes. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
 
-Once the Royal Mood is revealed the players should work together to determine the Royal reaction to each new Policy.
+Once all votes are completed the players should work together to determine the approval of each new Policy.
 
-When done, move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
+Move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
 
-Draw up and distribute funds and assets as required by the Law.
+Finally, draw up and distribute funds and assets as required.
 
-When all announcements have been made play continues to the Meeples Phase.
+When all announcements have been made play continues to the Movement Phase.
 
-## 4. MEEPLES PHASE
-During the Meeples Phase, players must work together to move all meeples to action spaces.
-
-Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
-
-When all Districts have had their populations assigned the Meeples Phase ends and play proceeds to the Movement Phase.
-
-## 5. MOVEMENT PHASE
+## 4. MOVEMENT PHASE
 Starting with the player who holds the First Player token, and proceeding clockwise around the table, players take turns placing one of their Agents to any unoccupied space of any Action Tile of the Nation Map.
 
 Play continues until all Agents have been placed. A player may only ever place one Agent at a time.
 
 Players may not pass their turn, but they may choose to stop assigning Agents for the remainder of the Movement Phase, even if they have Agents unassigned.
 
-When these tasks are complete the Movement Phase ends and play continues to the Resolution Phase.
+When these tasks are complete the Movement Phase ends and play continues to the Meeples Phase.
+
+## 5. MEEPLES PHASE
+During the Meeples Phase, players must work together to move all meeples to action spaces.
+
+Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
+
+When all Districts have had their populations assigned the Meeples Phase ends and play proceeds to the Resolution Phase.
 
 ## 6. RESOLUTION PHASE
 During the Resolution Phase, players determine the results of all move orders and map actions. 
