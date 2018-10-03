@@ -91,6 +91,16 @@ Each phase is explained in detail in the following sections.
 ## 1. EVENTS PHASE
 During the Events Phase, players reveal new events, including the Royal Mood card, which will provide additional challenges this round.
 
+Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
+
+* Headlines are news items which typically create additional problems to be dealt with.
+* Contracts are public announcements of an intent to do something.
+* Intrigues are covert actions that are only revealed when they leave play.
+
+The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
+
+If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
+
 Players should reveal a new Royal Mood card. Read out all Royal Mood card text and resolve any effects on the card. If the players are instructed to announce a new Royal Decree, do so at this time.
 
 When all events have been revealed play continues to the Negotiation Phase.
@@ -138,11 +148,6 @@ When these tasks are complete the Movement Phase ends and play continues to the 
 ## 6. RESOLUTION PHASE
 During the Resolution Phase, players determine the results of all move orders and map actions. 
 
-### Step 1: Advance Time Tracker
-The player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks also advance by one.
-
-If any time tracks now indicate effect occurs, resolve those effects now before proceeding.
-
 ### Step 2: Resolve Action Spaces
 Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
 
@@ -155,15 +160,6 @@ Starting with the most populous District, and proceeding in order of population,
 
 ### Step 4: Score Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
-
-### Events
-Events produce an effect when they enter play. Players may introduce new Events once the time trackers are advanced. There are three types of Events:
-
-* Headlines are news items which typically create additional problems to be dealt with.
-* Contracts are public announcements of an intent to do something.
-* Intrigues are covert actions that are only revealed when they leave play.
-
-Players gain Event cards by (???) assigning agents to action spaces on the map with a Draw Event Card icon.
 
 If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to final scoring to determine the winner.
 
