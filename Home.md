@@ -77,7 +77,7 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will complete six tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
-* **1- Reveal Events:** Reveal new random events and flip the Royal Mood event card.
+* **1- Reveal Events:** Reveal new random events.
 * **2- Negotiations:** Start a timer and share strategies for the round.
 * **3- Royal Decrees:** Simulate the King's thinking and read out His Majesty's Royal Decrees.
 * **4- Assign Agents:** Issue assignments to their agents on the map.
@@ -88,17 +88,15 @@ If one of the Endgame Scenarios is complete at any point during a Resolution Pha
 
 Each phase is explained in detail in the following sections.
 
-## 1. EVENTS PHASE
-During the Events Phase, players reveal new Event cards, including the Royal Mood card, which will provide additional challenges this round.
+## 1. REVEAL EVENTS
+Begin the turn by updating the season. The player who holds the Active Player token moves the Season marker to the next calendar space. All other time tracks, if any, also advance by one.
 
-At the beginning of the Events Phase, the player who holds the Active Player token moves the Time Tracker token to the next calendar space. All other time tracks, if any, also advance by one. Resolve any timed event effects now before proceeding.
+Now draw a new Seasonal Event card from the event card area. If any National Event markers are in play, draw an event card from the matching color event deck now, and discard the marker.
 
-When an Event card is revealed, read out all card text and resolve any effects on the card before continuing. If the Event has a time-sensitive effect then place a time track token on the origin space of the tracker.
+When all cards are drawn, reveal one of the cards. Read aloud all card text and resolve all effects before revealing the next event card. If the event has a time-sensitive effect then place a time track token on the origin space of the tracker.
 
-When all events have been revealed, play continues to the Negotiation Phase.
-
-## 2. NEGOTIATION PHASE
-During the Negotiation Phase, players step away from the table for a few minutes and discuss the problems facing the nation.
+## 2. NEGOTIATIONs
+The player who holds the Active Player token starts the Negotiation Timer. Players have until the end of this time period to step away from the table for a few minutes and discuss strategies to address the problems facing the nation.
 
 The main goal of the Negotiation Phase is to secure support for one or more National Policies to address these problems.
 
@@ -108,7 +106,7 @@ Leaders not controlled by the players can still participate in negotiations. See
 
 When the timer runs out, or all players vote to call an end to negotiations, play continues to the Parliamentary Phase.
 
-## 3. PARLIAMENTARY PHASE
+## 3. ROYAL DECREES
 During the Announcements Phase, players reveal Parliamentary votes and determine which policies receive Royal approval.
 
 Players begin the Announcements Phase by calling for the National Policy votes. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
