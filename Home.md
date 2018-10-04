@@ -75,14 +75,14 @@ The following are important concepts and their definitions as used within the ga
 * Third
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players resolve six phases in the following order:
+SUPREME LEADER is played over a number of game rounds. During each game round, players will complete six tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
-* **Event Phase:** Players reveal new events and check the Royal Mood.
-* **Negotiation Phase:** Players meet up to share information and debate national policy.
-* **Parliamentary Phase:** Players reveal Parliamentary votes and read out new Royal Decrees.
-* **Movement Phase:** Players move agents and assets on the map.
-* **Meeples Phase:** Players move population on the map.
-* **Resolution Phase:** Players determine the effects of all actions and production that turn.
+* **1- Reveal Events:** Reveal new random events and flip the Royal Mood event card.
+* **2- Negotiations:** Start a timer and share strategies for the round.
+* **3- Royal Decrees:** Simulate the King's thinking and read out His Majesty's Royal Decrees.
+* **4- Assign Agents:** Issue assignments to their agents on the map.
+* **5- Move Workers:** Simulate population actions on the map.
+* **6- Production:** Determine the effects of all actions and production that turn.
 
 If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
 
