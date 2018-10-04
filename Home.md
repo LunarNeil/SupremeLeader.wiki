@@ -95,8 +95,8 @@ Now draw a new Seasonal Event card from the event card area. If any National Eve
 
 When all cards are drawn, reveal one of the cards. Read aloud all card text and resolve all effects before revealing the next event card. If the event has a time-sensitive effect then place a time track token on the origin space of the tracker.
 
-## 2. NEGOTIATIONs
-The player who holds the Active Player token starts the Negotiation Timer. Players have until the end of this time period to step away from the table for a few minutes and discuss strategies to address the problems facing the nation.
+## 2. NEGOTIATIONS
+The player who holds the Active Player token starts the Negotiation Timer. Players have until the end of this time period to step away from the table and discuss strategies to address the problems facing the nation.
 
 The main goal of the Negotiation Phase is to secure support for one or more National Policies to address these problems.
 
@@ -104,14 +104,12 @@ Negotiations between players may be made public or kept private. These negotiati
 
 Leaders not controlled by the players can still participate in negotiations. See the "Influence" section for full details on arbitrating negotiations between Leaders and players.
 
-When the timer runs out, or all players vote to call an end to negotiations, play continues to the Parliamentary Phase.
+When the timer runs out, or all players vote to call an end to negotiations, players return to the table.
 
 ## 3. ROYAL DECREES
-During the Announcements Phase, players reveal Parliamentary votes and determine which policies receive Royal approval.
+Begin by calling for the National Policy votes. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
 
-Players begin the Announcements Phase by calling for the National Policy votes. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
-
-Once all votes are completed the players should work together to determine the approval of each new Policy.
+Once all votes are completed the players should work together to determine the Royal approval of each new Policy.
 
 Move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
 
@@ -119,26 +117,15 @@ Finally, draw up and distribute funds and assets as required.
 
 When all announcements have been made play continues to the Movement Phase.
 
-## 4. MOVEMENT PHASE
+## 4. ASSIGN AGENTS
 Starting with the player who holds the First Player token, and proceeding clockwise around the table, players take turns placing one of their Agents to any unoccupied space of any Action Tile of the Nation Map.
 
 Play continues until all Agents have been placed. A player may only ever place one Agent at a time.
 
-Players may not pass their turn, but they may choose to stop assigning Agents for the remainder of the Movement Phase, even if they have Agents unassigned.
-
-When these tasks are complete the Movement Phase ends and play continues to the Meeples Phase.
-
-## 5. MEEPLES PHASE
-During the Meeples Phase, players must work together to move all meeples to action spaces.
-
+## 5. MOVE WORKERS
 Starting with the most populous District, and proceeding in order of population, players activate and assign the complete population of each District, following the rules for population assignment given below.
 
-When all Districts have had their populations assigned the Meeples Phase ends and play proceeds to the Resolution Phase.
-
 ## 6. RESOLUTION PHASE
-During the Resolution Phase, players determine the results of all move orders and map actions. 
-
-### Step 2: Resolve Action Spaces
 Starting with the Action Tile that has the largest labor pool, and proceeding in order of labor pool size, players resolve the effects of every action tile. Reference the icons on the tile to determine the cost of activation and the activation effect or output.
 
 To resolve an Action Tile, discard an appropriate amount of required resources, including wages and labor, to activate the Action Tile effect. If the Tile generates an output, such as influence cubes or a manufactured product, place the output on the tile and repeat the action until no new outputs can be placed. Leave new products, including vehicles and influence cubes, on the tile where they were produced this turn.
@@ -151,9 +138,9 @@ Starting with the most populous District, and proceeding in order of population,
 ### Step 4: Score Unrest
 Starting with the District that has the highest unrest, allocate all new unrest markers from their action tiles to the population center space. Once allocated, tally the new unrest level and resolve all unrest effects now, including all effects which increase the unrest of neighboring districts.
 
+## WINNING THE GAME
 If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to final scoring to determine the winner.
 
-## WINNING THE GAME
 The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
 
 If any such endgame conditions are met and a scoring phase occurs, the game ends immediately and players score their Power. The player with the highest Power score is the winner.
