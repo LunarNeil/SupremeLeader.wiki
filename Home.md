@@ -75,8 +75,9 @@ The following are important concepts and their definitions as used within the ga
 * Third
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players will complete six tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
+SUPREME LEADER is played over a number of game rounds. During each game round, players will complete several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
+* **0- Time Tracks:** Advance the Season Marker and time trackers.
 * **1- Reveal Events:** Reveal new random events.
 * **2- Negotiations:** Start a timer and share strategies for the round.
 * **3- Royal Decrees:** Simulate the King's thinking and read out His Majesty's Royal Decrees.
@@ -88,15 +89,18 @@ If one of the Endgame Scenarios is complete at any point during a Resolution Pha
 
 Each phase is explained in detail in the following sections.
 
+## 0. TIME TRACKS
+Move the season marker to the next calendar space. Advance all other time tracks as well.
+
 ## 1. REVEAL EVENTS
-Begin the turn by updating the season. The player who holds the Active Player token moves the Season marker to the next calendar space. All other time tracks, if any, also advance by one.
+Draw new event cards. These include the Season Event card, the Royal Mood card, and any random event cards as required.
 
-Now draw a new Seasonal Event card from the event card area. If any National Event markers are in play, draw an event card from the matching color event deck now, and discard the marker.
-
-When all cards are drawn, reveal one of the cards. Read aloud all card text and resolve all effects before revealing the next event card. If the event has a time-sensitive effect then place a time track token on the origin space of the tracker.
+When all cards are drawn, reveal the cards one at a time. Read aloud all card text and resolve all effects before revealing the next event card.
 
 ## 2. NEGOTIATIONS
-The player who holds the Active Player token starts the Negotiation Timer. Players have until the end of this time period to step away from the table and discuss strategies to address the problems facing the nation.
+Start the timer now.
+
+Players have until the end of this time period to step away from the table and discuss strategies to address the problems facing the nation.
 
 The main goal of the Negotiation Phase is to secure support for one or more National Policies to address these problems.
 
