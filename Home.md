@@ -77,13 +77,40 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will complete several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
-* **0- Time Tracks:** Advance the Season Marker and time trackers.
-* **1- Reveal Events:** Reveal new random events.
-* **2- Negotiations:** Start a timer and share strategies for the round.
-* **3- Royal Decrees:** Simulate the King's thinking and read out His Majesty's Royal Decrees.
-* **4- Assign Agents:** Issue assignments to their agents on the map.
-* **5- Move Workers:** Simulate population actions on the map.
-* **6- Production:** Determine the effects of all actions and production that turn.
+* Events
+* ---
+* Planning
+* Negotiation
+* Planning
+* Influence
+* Schemes
+* Agents
+* ---
+* Court Business
+* Policies
+* Appropriations
+* Vote Tally
+* ---
+* Divvy Awards
+* Investments
+* Markets
+* Set Wages
+* ---
+* Drive Trucks
+* Transportation
+* Move Workers
+* ---
+* Actions
+* Production
+* Morale
+
+* **Time Tracks:** Advance the Season Marker and time trackers.
+* **Reveal Events:** Reveal new random events.
+* **Negotiations:** Start a timer and share strategies for the round.
+* **Royal Decrees:** Simulate the King's thinking and read out His Majesty's Royal Decrees.
+* **Assign Agents:** Issue assignments to their agents on the map.
+* **Move Workers:** Simulate population actions on the map.
+* **Production:** Determine the effects of all actions and production that turn.
 
 If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
 
