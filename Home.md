@@ -112,6 +112,13 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Move Workers:** Simulate population actions on the map.
 * **Production:** Determine the effects of all actions and production that turn.
 
+* **Events:** Advance the Season Marker and time trackers.
+* **Negotiations:** Start a timer and share strategies for the round.
+* **Court Business:** Simulate the King's thinking and read out His Majesty's Royal Decrees.
+* **Markets:** Issue assignments to their agents on the map.
+* **Transport:** Simulate population actions on the map.
+* **Actions:** Determine the effects of all actions and production that turn.
+
 If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
 
 Each phase is explained in detail in the following sections.
