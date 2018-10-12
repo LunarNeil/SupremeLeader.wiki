@@ -128,7 +128,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Trading Phase:**
 * Conduct Banking
 * Conduct Trading
-* Set Projects
+* Set Project Markers
 * Set Move Orders
 * Set Wages
 * ---
