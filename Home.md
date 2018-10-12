@@ -77,32 +77,32 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will complete several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
-* Events
 * ---
-* Planning
-* Negotiation
-* Planning
-* Influence
-* Schemes
-* Agents
+* Reveal Events
+* Conduct Planning
+* Conduct Negotiation
+* Set Influence
+* Set Schemes
+* Set Agents
 * ---
-* Court Business
-* Policies
-* Appropriations
-* Vote Tally
+* Conduct Cabinet Meetings
+* Conduct Parliament Meetings
+* Conduct Policy Votes
+* Conduct Appropriations
 * ---
-* Divvy Awards
-* Investments
-* Markets
+* Reveal Funding
+* Conduct Trading
+* Conduct Banking
+* Set Investments
 * Set Wages
+* Set Move Orders
 * ---
-* Drive Trucks
-* Transportation
-* Move Workers
+* Resolve Actions
+* Resolve Moves
 * ---
-* Actions
-* Production
-* Morale
+* Resolve Production
+* Resolve Morale
+* Set Events
 
 * **Time Tracks:** Advance the Season Marker and time trackers.
 * **Reveal Events:** Reveal new random events.
