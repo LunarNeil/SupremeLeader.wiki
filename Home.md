@@ -77,40 +77,31 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will complete several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
-* ---
 * Reveal Events
+* Set Timer
+* Conduct Inner Circle Business
 * Conduct Planning
 * Conduct Negotiation
+* Conduct Investments
+* Set Policies
 * Set Influence
 * Set Schemes
 * Set Agents
 * ---
-* Conduct Cabinet Meetings
-* Conduct Parliament Meetings
-* Conduct Policy Votes
-* Conduct Appropriations
+* Resolve Policy Votes
 * ---
-* Reveal Funding
-* Conduct Trading
 * Conduct Banking
-* Set Investments
-* Set Wages
+* Conduct Trading
+* Set Projects
 * Set Move Orders
+* Set Wages
 * ---
-* Resolve Actions
 * Resolve Moves
-* ---
 * Resolve Production
+* Resolve Actions
+* ---
 * Resolve Morale
 * Set Events
-
-* **Time Tracks:** Advance the Season Marker and time trackers.
-* **Reveal Events:** Reveal new random events.
-* **Negotiations:** Start a timer and share strategies for the round.
-* **Royal Decrees:** Simulate the King's thinking and read out His Majesty's Royal Decrees.
-* **Assign Agents:** Issue assignments to their agents on the map.
-* **Move Workers:** Simulate population actions on the map.
-* **Production:** Determine the effects of all actions and production that turn.
 
 * **Events:** Advance the Season Marker and time trackers.
 * **Negotiations:** Start a timer and share strategies for the round.
@@ -118,6 +109,39 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Markets:** Issue assignments to their agents on the map.
 * **Transport:** Simulate population actions on the map.
 * **Actions:** Determine the effects of all actions and production that turn.
+
+* **Negotiation Phase:**
+* Reveal Events
+* Set Timer
+* Conduct Inner Circle Business
+* Conduct Planning
+* Conduct Negotiation
+* Conduct Investments
+* Set Policies
+* Set Influence
+* Set Schemes
+* Set Agents
+* ---
+* **Vote Resolution Phase:**
+* Resolve Policy Votes
+* ---
+* **Trading Phase:**
+* Conduct Banking
+* Conduct Trading
+* Set Projects
+* Set Move Orders
+* Set Wages
+* ---
+* **Economic Resolution Phase:**
+* Resolve Moves
+* Resolve Production
+* Resolve Actions
+* ---
+* **Morale Phase:**
+* Resolve Morale
+* Set Events
+
+
 
 If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
 
