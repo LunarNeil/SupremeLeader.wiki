@@ -90,23 +90,23 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * * Set Agents
 * ---
 * **Vote Resolution Phase:**
-* Resolve Policy Votes
+* * Resolve Policy Votes
 * ---
 * **Trading Phase:**
-* Conduct Banking
-* Conduct Trading
-* Set Project Markers
-* Set Move Orders
-* Set Wages
+* * Conduct Banking
+* * Conduct Trading
+* * Set Project Markers
+* * Set Move Orders
+* * Set Wages
 * ---
 * **Economic Resolution Phase:**
-* Resolve Moves
-* Resolve Production
-* Resolve Actions
+* * Resolve Moves
+* * Resolve Production
+* * Resolve Actions
 * ---
 * **Morale Phase:**
-* Resolve Morale
-* Set Events
+* * Resolve Morale
+* * Set Events
 
 If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
 
