@@ -77,33 +77,37 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will complete several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
-* **Planning Phase:**
+* **Negotiation Phase:**
+* * Start Timer
 * * Reveal Events
 * * Reveal Quotas
-* * Set Timer
-* * Conduct Inner Circle Business
 * * Conduct Planning
-* * Conduct Investments
 * * Set Policies
 * * Set Influence
 * * Set Schemes
 * * Set Production
 * * Set Wages
 * * Set Agents
+* * End Timer
 * ---
-* **Vote Phase:**
-* * Conduct Votes
+* **Court Phase:**
+* * Conduct Court
+* * Conduct Parliament
 * * Resolve Policies
 * ---
-* **Trading Phase:**
-* * Conduct Banking and Income Allocation
+* **Trade Phase:**
+* * Resolve Income and Funding
+* * Conduct Investments
+* * Conduct Banking
 * * Conduct Trading
-* * Set Project Markers
+* * Conduct Purchases
+* * Set Action Markers
 * ---
-* **Economic Resolution Phase:**
+* **Production Phase:**
 * * Conduct Moves
 * * Resolve Production
 * * Resolve Actions
+* * Resolve Markets
 * ---
 * **Morale Phase:**
 * * Resolve Morale
@@ -114,6 +118,41 @@ If one of the Endgame Scenarios is complete at any point during a Resolution Pha
 Each phase is explained in detail in the following sections.
 
 [[Pause]]
+
+## NEGOTIATION PHASE
+Start the timer now. Begin the Negotiation Phase by revealing new Event Cards and reading each card in full.
+
+Players have until the end of this time to discuss strategies, negotiate policies, and issue orders for actions to address the problems facing the nation.
+
+Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation about other players. Leaders may exchange paper currency at any point but may not trade resources outside of the Trading Phase.
+
+When the timer runs out, or all players call an end to negotiations, players must return to the table and play continues to the Parliament Phase.
+
+## PARLIAMENT PHASE
+Begin by calling the Parliament to order.
+
+National Policies are submitted now. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
+
+Once all votes are completed the players should work together to determine the Royal approval of each new Policy.
+
+Move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
+
+When all Parliamentary business have been conducted, play continues to the Trade Phase.
+
+## TRADE PHASE
+Begin the Trade Phase by distributing policy funds and income earnings.
+
+Players may now conduct banking and trading. Purchase and place Action tokens now as well.
+
+## PRODUCTION PHASE
+Begin the Production Phase by resolving transportation on the map and unloading resources as desired.
+
+Players then work together to resolve production and actions. Reveal any hidden actions now.
+
+## MORALE PHASE
+Tally and resolve all Morale effects. Place event card draw tokens on the Event decks as appropriate.
+
+When completed, begin a new Negotiation Phase.
 
 ## WINNING THE GAME
 If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to final scoring to determine the winner.
