@@ -81,12 +81,14 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * * Start Timer
 * * Reveal Events
 * * Reveal Quotas
-* * Conduct Planning
+* * Conduct Politics
 * * Set Policies
-* * Set Influence
-* * Set Schemes
+* * Conduct Negotiations
 * * Set Production
 * * Set Wages
+* * Conduct Planning
+* * Set Influence
+* * Set Schemes
 * * Set Agents
 * * End Timer
 * ---
@@ -120,9 +122,11 @@ Each phase is explained in detail in the following sections.
 [[Pause]]
 
 ## NEGOTIATION PHASE
-Start the timer now. Begin the Negotiation Phase by revealing new Event Cards and reading each card in full.
+Start the timer now. 
 
-Players have until the end of this time to discuss strategies, negotiate policies, and issue orders for actions to address the problems facing the nation.
+Begin the Negotiation Phase by drawing and resolving new Event Cards as required.
+
+Players have until the end of this time to read any new event cards, formulate strategies for the round, conduct negotiations, and issue secret orders to their agents.
 
 Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation about other players. Leaders may exchange paper currency at any point but may not trade resources outside of the Trading Phase.
 
@@ -140,17 +144,16 @@ Move all approved Policies to the Law area of the board. Return any rejected Pol
 When all Parliamentary business have been conducted, play continues to the Trade Phase.
 
 ## TRADE PHASE
-Begin the Trade Phase by distributing policy funds and income earnings.
+Begin the Trade Phase by distributing all government appropriations.
 
-Players may now conduct banking and trading. Purchase and place Action tokens now as well.
+Players may now conduct banking and purchase action tokens. Players who wish to trade resources may transfer strategic assets using any available transportation.
 
 ## PRODUCTION PHASE
-Begin the Production Phase by resolving transportation on the map and unloading resources as desired.
+Begin the Production Phase by resolving population movement on the map.
 
 Players then work together to resolve production and actions. Reveal any hidden actions now.
 
-## MORALE PHASE
-Tally and resolve all Morale effects. Place event card draw tokens on the Event decks as appropriate.
+When indicated by action or consumption effects, place event card draw tokens (crisis tokens, chaos tokens?) on the Event decks as appropriate.
 
 When completed, begin a new Negotiation Phase.
 
