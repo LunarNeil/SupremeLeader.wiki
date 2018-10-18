@@ -79,41 +79,41 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 
 * **Negotiation Phase:**
 * * Start Timer
-* * Reveal Events
-* * Reveal Quotas
-* * Conduct Politics
-* * Set Policies
+* * Optional: Share Events
 * * Conduct Negotiations
-* * Set Production
-* * Set Wages
-* * Conduct Planning
 * * Set Influence
 * * Set Schemes
 * * Set Agents
+* * Set Wages
+* * Set Production
 * * End Timer
 * ---
-* **Court Phase:**
-* * Conduct Court
+* **Parliament Phase:**
+* * Reveal Political Events
 * * Conduct Parliament
 * * Resolve Policies
 * ---
 * **Trade Phase:**
-* * Resolve Income and Funding
+* * Reveal Economic Events
+* * Resolve Appropriations
 * * Conduct Investments
 * * Conduct Banking
 * * Conduct Trading
 * * Conduct Purchases
 * * Set Action Markers
+* * Set Transport Orders
 * ---
 * **Production Phase:**
-* * Conduct Moves
+* * Reveal Production Events
+* * Resolve Transport Orders
+* * Resolve Population
 * * Resolve Production
 * * Resolve Actions
 * * Resolve Markets
-* ---
-* **Morale Phase:**
 * * Resolve Morale
 * * Set Events
+* ---
+
 
 If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
 
@@ -122,11 +122,9 @@ Each phase is explained in detail in the following sections.
 [[Pause]]
 
 ## NEGOTIATION PHASE
-Start the timer now. 
+The Negotiation Phase is a timed period for players to formulate strategies and issue secret orders to their agents. 
 
-Begin the Negotiation Phase by drawing and resolving new Event Cards as required.
-
-Players have until the end of this time to read any new event cards, formulate strategies for the round, conduct negotiations, and issue secret orders to their agents.
+When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to read any new event cards, formulate strategies for the round, conduct negotiations, and issue secret orders to their agents.
 
 Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation about other players. Leaders may exchange paper currency at any point but may not trade resources outside of the Trading Phase.
 
