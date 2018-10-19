@@ -114,8 +114,7 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * * Set Events
 * ---
 
-
-If one of the Endgame Scenarios is complete at any point during a Resolution Phase, the game ends, and players begin final scoring to determine the winner.
+If one of the Endgame Scenarios is completed at any time, the game ends, and players begin final scoring to determine the winners.
 
 Each phase is explained in detail in the following sections.
 
@@ -128,12 +127,14 @@ When the Negotiation Phase begins, players start the Negotiation Timer. Players 
 
 Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation about other players. Leaders may exchange paper currency at any point but may not trade resources outside of the Trading Phase.
 
-When the timer runs out, or all players call an end to negotiations, players must return to the table and play continues to the Parliament Phase.
+When the timer runs out, or all players call an end to negotiations, all players must return to the table and play continues to the Parliament Phase.
 
 ## PARLIAMENT PHASE
 Begin by calling the Parliament to order.
 
-National Policies are submitted now. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
+Reveal all Parliament Phase Events now if they have not already been revealed.
+
+National Policies are put up for votes now. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
 
 Once all votes are completed the players should work together to determine the Royal approval of each new Policy.
 
@@ -142,12 +143,16 @@ Move all approved Policies to the Law area of the board. Return any rejected Pol
 When all Parliamentary business have been conducted, play continues to the Trade Phase.
 
 ## TRADE PHASE
-Begin the Trade Phase by distributing all government appropriations.
+Begin the Trade Phase by announcing the opening of markets and distributing all government appropriations.
+
+Reveal all Trade Phase Events now if they have not already been revealed.
 
 Players may now conduct banking and purchase action tokens. Players who wish to trade resources may transfer strategic assets using any available transportation.
 
 ## PRODUCTION PHASE
-Begin the Production Phase by resolving population movement on the map.
+Begin the Production Phase by announcing the start of the work day and resolving population movement on the map.
+
+Reveal all Production Phase Events now if they have not already been revealed.
 
 Players then work together to resolve production and actions. Reveal any hidden actions now.
 
