@@ -75,7 +75,7 @@ The following are important concepts and their definitions as used within the ga
 * Third
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players will complete several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
+SUPREME LEADER is played over a number of game rounds. During each game round, players will several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
 * **Negotiation Phase:**
 * * Start Timer
@@ -121,26 +121,26 @@ Each phase is explained in detail in the following sections.
 [[Pause]]
 
 ## NEGOTIATION PHASE
-The Negotiation Phase is a timed period for players to formulate strategies and issue secret orders to their agents. 
+When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations, share strategies, spread disinformation, and issue secret orders to their agents. 
 
-When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to read any new event cards, formulate strategies for the round, conduct negotiations, and issue secret orders to their agents.
+Negotiations between players may be made public or kept private. Typically the players will get up from the table and meet privately or in small groups. During these conversations, players may discuss strategies, share information, and make agreements to coordinate actions for mutually beneficial results. Players are not bound to anything they say or promise during these Negotiations. Disinformation, denunciations, rumors, and lies are common in Negotiations and deciding when you to trust someone is of great strategic importance.
 
-Negotiations between players may be made public or kept private. These negotiations typically consist of bargaining for policy support or coordinating actions for mutual benefit, but players may also trade information, make threats, and spread disinformation about other players. Leaders may exchange paper currency at any point but may not trade resources outside of the Trading Phase.
+Players may also issue secret mission orders to their agents. Players may cancel or modify a secret order any time before the end of the Negotiation Phase. However, once the Negotiation Phase ends, all orders are final.
 
-When the timer runs out, or all players call an end to negotiations, all players must return to the table and play continues to the Parliament Phase.
+Leaders may also exchange paper currency during this time but may not trade resources outside of the Trading Phase.
+
+When the timer runs out, or all players call an end to negotiations, play continues to the Parliament Phase.
 
 ## PARLIAMENT PHASE
-Begin by calling the Parliament to order.
-
 Reveal all Parliament Phase Events now if they have not already been revealed.
 
-National Policies are put up for votes now. Players should announce their votes first and then all Leaders should have their votes resolved. Influence operations to effect Policy votes are resolved now as well. This should be conducted quickly with no delays given to reconsider votes.
+National Policies are now put forward by the Speaker. Players announce their support before resolving Leader support. Influence operations to effect Policy decisions are resolved now as well.
 
 Once all votes are completed the players should work together to determine the Royal approval of each new Policy.
 
 Move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
 
-When all Parliamentary business have been conducted, play continues to the Trade Phase.
+When all Parlimentary tasks have been completed, stop the Negotiation Timer and begin the Trade Phase.
 
 ## TRADE PHASE
 Begin the Trade Phase by announcing the opening of markets and distributing all government appropriations.
