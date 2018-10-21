@@ -92,11 +92,10 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * * Reveal Political Events
 * * Conduct Parliament
 * * Resolve Policies
+* * Resolve Appropriations  
 * ---
 * **Trade Phase:**
 * * Reveal Economic Events
-* * Resolve Appropriations
-* * Conduct Investments
 * * Conduct Banking
 * * Conduct Trading
 * * Conduct Purchases
