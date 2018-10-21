@@ -134,29 +134,37 @@ When the timer runs out, or all players call an end to negotiations, play contin
 ## PARLIAMENT PHASE
 Reveal all Parliament Phase Events now if they have not already been revealed.
 
-National Policies are now put forward by the Speaker. Players announce their support before resolving Leader support. Influence operations to effect Policy decisions are resolved now as well.
+The Speaker now calls the Parliament to order and selects National Policies put up for debate. 
+
+After a short period of debate the Speaker can call for a vote. Players announce their support before resolving Leader support. Influence operations to effect Policy decisions are resolved now as well.
 
 Once all votes are completed the players should work together to determine the Royal approval of each new Policy.
 
-Move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
+Move all approved Policies to the Law area of the board. Leaders may immediately exercise the abilities or appropriations of the Policy. 
+
+Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
+
+Following the Policy vote may be a number of other Parliamentary tasks, such as ruling on legal matters or issuing orders to Ministry agents. These powers of the Parliament may change throughout the game as the law changes. 
 
 When all Parlimentary tasks have been completed, stop the Negotiation Timer and begin the Trade Phase.
 
 ## TRADE PHASE
-Begin the Trade Phase by announcing the opening of markets and distributing all government appropriations.
-
 Reveal all Trade Phase Events now if they have not already been revealed.
 
-Players may now conduct banking and purchase action tokens. Players who wish to trade resources may transfer strategic assets using any available transportation.
+Players may now conduct trading, banking, and purchasing action tokens.
+
+Resources may be loaded or unloaded during this phase, but transporting resources between action spaces is done only during the Production Phase. 
 
 ## PRODUCTION PHASE
-Begin the Production Phase by announcing the start of the work day and resolving population movement on the map.
-
 Reveal all Production Phase Events now if they have not already been revealed.
 
-Players then work together to resolve production and actions. Reveal any hidden actions now.
+Players then work together to move population to action spaces. 
 
-When indicated by action or consumption effects, place event card draw tokens (crisis tokens, chaos tokens?) on the Event decks as appropriate.
+When all workers have been moved, resolve production and actions. Reveal any hidden actions now.
+
+Most production will consume resources to create new products. Discard all consumption now. 
+
+If indicated by action or consumption effects, place event card draw tokens (crisis tokens, chaos tokens?) on the Event decks as appropriate.
 
 When completed, begin a new Negotiation Phase.
 
