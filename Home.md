@@ -105,13 +105,10 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Production Phase:**
 * * Reveal Production Events
 * * Resolve Transport Orders
-* * Workers Eat and Move and Work and Die
-* * Set Work Tokens
+* * Resolve Worker Movement
 * * Set Misery Tokens
 * * Resolve Actions
 * * Resolve Production
-* * Resolve Markets
-* * Resolve Morale
 * * Set Events
 * ---
 
