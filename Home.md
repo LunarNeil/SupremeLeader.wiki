@@ -94,14 +94,12 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * ---
 * **Trade Phase:**
 * * Reveal Economic Events
-* * Resolve Transport
 * * Conduct Banking
 * * Conduct Trading
 * * Conduct Purchases
 * * Set Wages
 * * Set Action Markers
-* ---
-* **Production Phase:**
+* * Resolve Transport
 * * Reveal Production Events
 * * Resolve Worker Movement
 * * Resolve Worker Actions
@@ -109,6 +107,8 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * * Set Transport
 * * Set Social Tokens
 * ---
+* ---
+* **Production Phase:**
 
 If one of the Endgame Scenarios is completed at any time, the game ends, and players begin final scoring to determine the winners.
 
