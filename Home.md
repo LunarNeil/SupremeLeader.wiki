@@ -84,8 +84,6 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * * Set Influence
 * * Set Schemes
 * * Set Agents
-* * Set Wages
-* * Set Production
 * * End Timer
 * ---
 * **Parliament Phase:**
@@ -96,20 +94,20 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * ---
 * **Trade Phase:**
 * * Reveal Economic Events
+* * Resolve Transport
 * * Conduct Banking
 * * Conduct Trading
 * * Conduct Purchases
-* * Set Transport Orders
+* * Set Wages
 * * Set Action Markers
 * ---
 * **Production Phase:**
 * * Reveal Production Events
-* * Resolve Transport Orders
 * * Resolve Worker Movement
-* * Set Misery Tokens
-* * Resolve Actions
-* * Resolve Production
-* * Set Events
+* * Resolve Worker Actions
+* * Set Outputs
+* * Set Transport
+* * Set Social Tokens
 * ---
 
 If one of the Endgame Scenarios is completed at any time, the game ends, and players begin final scoring to determine the winners.
@@ -119,11 +117,15 @@ Each phase is explained in detail in the following sections.
 [[Pause]]
 
 ## NEGOTIATION PHASE
-When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations, share strategies, spread disinformation, and issue secret orders to their agents. 
+When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations, share information, coordinate actions, and issue secret orders to their agents. 
 
-Negotiations between players may be made public or kept private. Typically the players will get up from the table and meet privately or in small groups. During these conversations, players may discuss strategies, share information, and make agreements to coordinate actions for mutually beneficial results. Players are not bound to anything they say or promise during these Negotiations. Disinformation, denunciations, rumors, and lies are common in Negotiations and deciding when you to trust someone is of great strategic importance.
+Negotiations between players may be made public or kept private. Typically the players will get up from the table and meet privately or in small groups. Players may discuss or say anything they wish. Players may show their cards or tokens to other players or the whole table. This includes secret mission orders they have issued and any unrevealed event cards they have the privilege to view early.
 
-Players may also issue secret mission orders to their agents. Players may cancel or modify a secret order any time before the end of the Negotiation Phase. However, once the Negotiation Phase ends, all orders are final.
+Players who have the privilege to view unrevealed event cards may also reveal the event card instead. The entire table may now view and act on the card, but the card does not go into effect until the appropriate phase.
+
+Players may also issue secret mission orders to their agents. To issue a secret mission, place your agent face-down on the table with the associated tokens and such. Players may cancel or modify a secret order any time before the end of the Negotiation Phase. However, once the Negotiation Phase ends, all orders are final.
+
+Some players may try to rally others to support some plan of action or national policy. Players are not bound to anything they say or promise during these Negotiations. Disinformation, denunciations, rumors, and lies are common in Negotiations and deciding when you to trust someone is of great strategic importance.
 
 Leaders may also exchange paper currency during this time but may not trade resources outside of the Trading Phase.
 
@@ -132,33 +134,33 @@ When the timer runs out, or all players call an end to negotiations, play contin
 ## PARLIAMENT PHASE
 Reveal all Parliament Phase Events now if they have not already been revealed.
 
-The Speaker now calls the Parliament to order and selects National Policies put up for debate. 
+The Speaker now calls the Parliament to order. The order of business may change, but commonly the first action is to select proposed National Policies for debate and passage. 
 
-After a short period of debate the Speaker can call for a vote. Players announce their support before resolving Leader support. Influence operations to effect Policy decisions are resolved now as well.
+Following a short period of debate, the Speaker can call for a vote. Players announce their vote before resolving Leader votes. Influence operations to effect Policy choices are resolved now as well.
 
-Once all votes are completed the players should work together to determine the Royal approval of each new Policy.
+Once all votes are completed the players should work together to determine the Royal approval of each new Policy. Typically a policy will be automatically approved by the Keeper of the Royal Seal, but changes to the Law may require this step to check for Royal approval.
 
-Move all approved Policies to the Law area of the board. Leaders may immediately exercise the abilities or appropriations of the Policy. 
+As the final act of the policy task, move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from. Discard all influence tokens from the Policy cards, if any. Leaders may immediately exercise the abilities or appropriations of the Policy. 
 
-Return any rejected Policies to the faction area it originated from, discarding all tokens from the Policy card.
+There may be a number of other Parliamentary tasks, such as ruling on legal matters or issuing orders to Ministry agents. These powers of the Parliament may change throughout the game as the law changes. 
 
-Following the Policy vote may be a number of other Parliamentary tasks, such as ruling on legal matters or issuing orders to Ministry agents. These powers of the Parliament may change throughout the game as the law changes. 
-
-When all Parlimentary tasks have been completed, stop the Negotiation Timer and begin the Trade Phase.
+When all Parlimentary tasks have been completed, or the Speaker calls the session to an end, begin the Trade Phase.
 
 ## TRADE PHASE
 Reveal all Trade Phase Events now if they have not already been revealed.
 
-Players may now conduct trading, banking, and purchasing action tokens.
+Players should resolve national transport at the beginning of the Trade Phase. These major transport systems, such as trains and ships, are the major way goods get to market. Transport systems are not the only way to transport goods from place to place, however. Players may move resources between regions by hiring a caravan. Resolve caravan movement at the same time as national transport. Players may also move resources between spaces within a region without restriction at any time during the trade phase.
 
-Resources may be loaded or unloaded during this phase, but transporting resources between action spaces is done only during the Production Phase. 
+Resources may be exchanged between players at Marketplaces as well, but players must move these resources to a location for storage before the Trade Phase ends, or they may be subject to wastage.
+
+Leaders may now begin trading, banking, buying, and selling. Leaders may update the disposition of their business holdings now as well. This includes setting or changing wages, opening or shuttering work locations, and modifying production quotas and work conditions.
+
+When all trading business has been finished, play moves on to the Production Phase.
 
 ## PRODUCTION PHASE
 Reveal all Production Phase Events now if they have not already been revealed.
 
-Players then work together to move population to action spaces. 
-
-When all workers have been moved, resolve production and actions. Reveal any hidden actions now.
+Players should work together to move the population to action spaces now. When all workers have been moved, resolve production and actions. Reveal any hidden actions now.
 
 Most production will consume resources to create new products. Discard all consumption now. 
 
