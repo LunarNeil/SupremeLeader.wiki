@@ -89,29 +89,34 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * **Parliament Phase:**
 * * Reveal Political Events
 * * Conduct Parliament
+* * Set Political Leadership
 * * Resolve Policies
 * * Resolve Appropriations  
 * ---
-* **Trade Phase:**
-* * Reveal Economic Events
-* * Reveal Production Events
-*
+* **Market Phase:**
+* * Reveal Market Events
 * * Conduct Banking
 * * Conduct Trading
 * * Conduct Purchases
-*
-* * Set Action Orders 
-* * Set Production Orders
-* * Set Transport Orders 
-*
-* * Resolve Transport Orders 
-* * Resolve Worker Movements
-* * Resolve Worker Actions
-* * Set Outputs
-* * Set Social Tokens
-* ---
+* * Conduct Hiring
+* * Set Business Leadership
+* * Set Production Goals
+* * Set Wages
+* * Set Transport Orders
+* * Set Action Orders
 * ---
 * **Production Phase:**
+* * Reveal Production Events
+* * Resolve Worker Consumption (wages to food)
+* * Resolve Worker Movements (fed workers to work)
+* * Resolve Worker Actions (workers moving between locations may require serf emancipation)
+* * Resolve Transport Actions 
+* * Resolve Production Actions
+* * Resolve Worker Payment
+* * Set Collected Wages
+* * Set Output Tokens
+* * Set Social Tokens
+* ---
 
 If one of the Endgame Scenarios is completed at any time, the game ends, and players begin final scoring to determine the winners.
 
@@ -137,7 +142,7 @@ When the timer runs out, or all players call an end to negotiations, play contin
 ## PARLIAMENT PHASE
 Reveal all Parliament Phase Events now if they have not already been revealed.
 
-The Speaker now calls the Parliament to order. The order of business may change, but commonly the first action is to select proposed National Policies for debate and passage. 
+The Speaker now calls the Parliament to order. The order of business may change, but commonly the first action is to select proposed National Policies for debate and passage. If a new member of Parliament has been appointed then that may be the first order of business.
 
 Following a short period of debate, the Speaker can call for a vote. Players announce their vote before resolving Leader votes. Influence operations to effect Policy choices are resolved now as well.
 
