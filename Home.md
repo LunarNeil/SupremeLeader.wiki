@@ -152,16 +152,23 @@ As the final act of the policy task, move all approved Policies to the Law area 
 
 There may be a number of other Parliamentary tasks, such as ruling on legal matters or issuing orders to Ministry agents. These powers of the Parliament may change throughout the game as the law changes. 
 
-When all Parlimentary tasks have been completed, or the Speaker calls the session to an end, begin the Trade Phase.
+When all Parlimentary tasks have been completed, or the Speaker calls the session to an end, begin the Market Phase.
 
-## TRADE PHASE
-Reveal all Trade Phase Events now if they have not already been revealed.
+## MARKET PHASE
+Reveal all Market Phase Events now if they have not already been revealed.
 
-Players should resolve national transport at the beginning of the Trade Phase. These major transport systems, such as trains and ships, are the major way goods get to market. Transport systems are not the only way to transport goods from place to place, however. Players may move resources between regions by hiring a caravan. Resolve caravan movement at the same time as national transport. Players may also move resources between spaces within a region without restriction at any time during the trade phase.
+Leaders may now begin trading, banking, hiring, buying, and selling. Leaders may update the disposition of their business holdings now as well. This includes setting wages, making staffing changes, opening or shuttering work locations, and modifying production quotas and work conditions.
 
-Resources may be exchanged between players at Marketplaces as well, but players must move these resources to a location for storage before the Trade Phase ends, or they may be subject to wastage.
 
-Leaders may now begin trading, banking, buying, and selling. Leaders may update the disposition of their business holdings now as well. This includes setting or changing wages, opening or shuttering work locations, and modifying production quotas and work conditions.
+Players can offer to trade anything they control for anything someone is willing to offer. Players may even make trade offers for things they do not control if they are willing to risk legal punishments. Unlike the negotiation phase, things said or promised during the Market Phase may be binding.
+
+Among the things which can be purchased are special meeples, action tokens, and transport orders.
+
+Special meeples give players the opportunity to place units with special skills on strategic locations of the board. Special meeples are only purchased for one round. If two players wish to purchase the same special meeple, and there is only one available, the player who is willing to pay highest price gets to place them.
+
+Action tokens allow players to place a special action on the map. Once placed, these operate similarly to other action spaces. This allows players to do things with the labor force, like construct new buildings.
+
+Transport orders are just paying for the transport of large resource cubes. Generally, these transport orders pertain to rail freight using the national rail infrastructure, but could also apply to sea or air transport if available. Freight trains carry good from region to region quickly and efficently, but players must pay for their use. Players may also hire trade caravans or freight trucks, if available, from the special meeples. These allow resource cubes to be transported over roads.
 
 When all trading business has been finished, play moves on to the Production Phase.
 
