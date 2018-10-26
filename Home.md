@@ -94,17 +94,20 @@ SUPREME LEADER is played over a number of game rounds. During each game round, p
 * ---
 * **Trade Phase:**
 * * Reveal Economic Events
+* * Reveal Production Events
+*
 * * Conduct Banking
 * * Conduct Trading
 * * Conduct Purchases
-* * Set Wages
-* * Set Action Markers
-* * Resolve Transport
-* * Reveal Production Events
-* * Resolve Worker Movement
+*
+* * Set Action Orders 
+* * Set Production Orders
+* * Set Transport Orders 
+*
+* * Resolve Transport Orders 
+* * Resolve Worker Movements
 * * Resolve Worker Actions
 * * Set Outputs
-* * Set Transport
 * * Set Social Tokens
 * ---
 * ---
