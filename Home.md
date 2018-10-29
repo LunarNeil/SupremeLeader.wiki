@@ -159,7 +159,7 @@ When all Parlimentary tasks have been completed, or the Speaker calls the sessio
 ## MARKET PHASE
 Reveal all Market Phase Events now if they have not already been revealed.
 
-Leaders may now begin trading, banking, hiring, buying, and selling. Leaders may update the disposition of their business holdings now as well. This includes setting wages, making staffing changes, opening or shuttering work locations, and modifying production quotas and work conditions.
+Leaders may now begin the market actions of trading, banking, hiring, buying, and selling. Leaders may update the disposition of their business holdings now as well. This includes setting wages, making staffing changes, opening or shuttering work locations, and modifying production quotas and work conditions.
 
 Resources are the primary trade good during the Market Phase. Each resource is represented by a cube, which itself represents a large volume of material, such as cement or grain or coal. Players may sell their resources to the market, or they may trade them to other players directly. Resources on the market may be purchased by the players and other leaders, or they may be purchased by small businesses for supplies to fuel the local economy. There are usually enough resources to satisfy all essential needs, but not always, and market prices change according to supply and demand. Players may get better deals trading to other players, but they may make more profit selling to the market.
 
@@ -169,11 +169,11 @@ During the Market Phase, aside from resources and market goods, Players can offe
 
 Among the things which can be purchased are special meeples, action tokens, and transport orders.
 
-Special meeples give players the opportunity to place units with special skills on strategic locations of the board. Special meeples are only purchased for one round. If two players wish to purchase the same special meeple, and there is only one available, the player who is willing to pay highest price gets to place them.
+Special meeples give players the opportunity to place units with special skills on strategic locations of the board. Special meeples are only purchased for one round. If two players wish to purchase the same special meeple, and there is only one available, the player who is willing to pay the highest price gets to place them.
 
 Action tokens allow players to place a special action on the map. Once placed, these operate similarly to other action spaces. This allows players to do things with the labor force, like construct new buildings.
 
-Transport orders are just paying for the transport of large resource cubes. Generally, these transport orders pertain to rail freight using the national rail infrastructure, but could also apply to sea or air transport if available. Freight trains carry good from region to region quickly and efficently, but players must pay for their use. Players may also hire trade caravans or freight trucks, if available, from the special meeples. These allow resource cubes to be transported over roads.
+Transport orders are just paying for the transport of large resource cubes. Generally, these transport orders pertain to rail freight using the national rail infrastructure, but could also apply to sea or air transport if available. Freight trains carry good from region to region quickly and efficiently, but players must pay for their use. Players may also hire trade caravans or freight trucks, if available, from the special meeples. These allow resource cubes to be transported over roads.
 
 Transport orders can be purchased at any time during the Market Phase, but they must be purchased before the Phase ends or else the goods will not be transported.
 
@@ -184,15 +184,15 @@ Reveal all Production Phase Events now if they have not already been revealed.
 
 When the Production Phase begins, no more orders, wages, transports, influence operations, or actions of any kind may be taken that does not specifically say that it may be performed during production.
 
-The objective of the Production Phase is to simulate the national economy. Players will be asked to perform several tasks to determine the actions of the general population, and the results of those actions, labor, and consumption. The order of these tasks is important.
+The objective of the Production Phase is to simulate the actions of the population. Players will be asked to perform several tasks to determine the actions of the general population, and the results of those actions, labor, and consumption. The order of these tasks is important.
 
-First, determine how much of the population joins the workforce. Each region has a community of working class units. These population units must be fed before they will work. One unit of food is required per population. Workers that are not fed will protest instead of working.
+First, determine how many population units move to actions. The population units of each region must be fed before they will work. One unit of food is required per population. Workers that are not fed will take a protest action instead of working.
 
 Workers eat food from the public supply, and when the public supply is exhausted, will purchase grain on the open market at the going rate. Trade money from the working class wealth pile until sufficient food is provided. If there is insufficient food, or insufficient wealth, the unfed remainder is moved to a protest activity space.
 
-Second, determine where the workforce goes to labor that turn. Population units always travel toward the action spaces with the highest value. The value of a space is determined by the base value plus wages. Wages are bids for labor. Many action spaces have a limited number of slots to accommodate workers. These slots may have different values. This means that a business with many workers already may be unattractive to an undecided worker. Distribute the workers according to value as best you can. When all workers have been distributed and the table is satisfied, make no further changes.
+Second, determine where the workforce goes to labor that turn. Population units always prefer the action spaces with the highest value. The value of a space is determined by the base value plus wages. Wages are bids for labor. Many action spaces have a limited number of slots to accommodate workers. These slots may have different values. This means that a business with many workers already may be unattractive to an undecided worker. Distribute the workers according to value as best you can. When all workers have been distributed and the table is satisfied, make no further changes.
 
-Third, resolve population actions. Workers generally count as a single unit of labor. Some action spaces will transform labor and resources into products. Some action spaces transform labor into progress on a single large project. Tally up the amount of labor and determine how much benefit the workforce has provided.
+Third, resolve population actions. Some action spaces will transform labor and resources into products. Some action spaces transform labor into progress on a single large project. Tally up the amount of labor and determine how much benefit the workforce has provided. Each population unit generally counts as a single unit of labor. 
 
 If resources or products have been created as a result of labor, place those on that action space now. Resources or products consumed during labor are removed now as well.
 
@@ -206,9 +206,9 @@ Players may resolve any of these effects in any order they wish, as they should 
 
 Players who had a special action of some sort may be required to reveal the results of that action now as well.
 
-Fourth, move the workforce back to their communities. Players must pay out the wages for the workers they hired when they return the workers to the working class community. Collect all the wages into one large wealth pile on the community center.
+Fourth, return the population units back to their communities. Players must pay out the wages for the workers they hired when they return the workers to the working class community. Collect all the wages into one large wealth pile on the community center.
 
-When the Players are finished all the working class units should have returned to their population centers with their wages and with any social effect tokens that were generated that day. Sometimes the number of social effect tokens will require players to update a national morale tracker. This may then require that players put a card draw token on one of the card decks. If so, do that now.
+When the Players are finished, all the working class units should have returned to their population centers with their wages and any social effect tokens that were generated that day. Sometimes the number of social effect tokens will require players to update a national morale tracker. This may then require that players put a card draw token on one of the card decks. If so, do that now.
 
 When completed, begin a new Negotiation Phase.
 
