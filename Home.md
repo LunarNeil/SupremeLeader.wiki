@@ -86,8 +86,6 @@ If one of the Endgame Scenarios is completed at any time, the game ends, and pla
 
 Each phase is explained in detail in the following sections.
 
-[[Pause]]
-
 [[Turn Summary]]
 
 ## NEGOTIATION PHASE
