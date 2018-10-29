@@ -77,47 +77,6 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
-* **Negotiation Phase:**
-* * Start Timer
-* * Optional: Share Events
-* * Conduct Negotiations
-* * Set Influence
-* * Set Schemes
-* * Set Agents
-* * End Timer
-* ---
-* **Parliament Phase:**
-* * Reveal Political Events
-* * Conduct Parliament
-* * Set Political Leadership
-* * Resolve Policies
-* * Resolve Appropriations  
-* ---
-* **Market Phase:**
-* * Reveal Market Events
-* * Conduct Banking
-* * Conduct Trading
-* * Conduct Purchases
-* * Conduct Hiring
-* * Set Business Leadership
-* * Set Production Goals
-* * Set Wages
-* * Set Transport Orders
-* * Set Action Orders
-* ---
-* **Production Phase:**
-* * Reveal Production Events
-* * Resolve Worker Consumption (wages to food)
-* * Resolve Worker Movements (fed workers to work)
-* * Resolve Worker Actions (workers moving between locations may require serf emancipation)
-* * Resolve Transport Actions 
-* * Resolve Production Actions
-* * Resolve Worker Payment
-* * Set Collected Wages
-* * Set Output Tokens
-* * Set Social Tokens
-* ---
-
 If one of the Endgame Scenarios is completed at any time, the game ends, and players begin final scoring to determine the winners.
 
 Each phase is explained in detail in the following sections.
