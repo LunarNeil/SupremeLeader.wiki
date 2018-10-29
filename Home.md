@@ -32,7 +32,7 @@ The goal is to be the most powerful Leader when the game ends. Power is determin
 * Favor
 * Wealth
 
-Leaders earn additional Power for influence with the winning coalition. Leaders earn less Power if they are exiled, imprisoned, or dead. This is explained in detail later.
+Leaders earn additional Power for having influence with the winning coalition. Leaders earn less Power if they are exiled, imprisoned, or dead. This is explained in detail later.
 
 ## PLAYERS AND LEADERS
 In SUPREME LEADER, each player must choose a character to represent them in game.
@@ -75,14 +75,16 @@ The following are important concepts and their definitions as used within the ga
 * Third
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players will several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
+SUPREME LEADER is played over a number of game rounds. During each game round, players will alternate between personal actions and working together to simulate vast national forces unfolding around them.
+
+These tasks are broken down into four phases as follows:
 
 * Negotiation Phase
 * Parliamentary Phase
 * Market Phase
 * Production Phase
 
-If one of the Endgame Scenarios is completed at any time, the game ends, and players begin final scoring to determine the winners.
+Players continue resolving rounds in order until one of the Endgame Goals is completed. When an Endgame Goal has been achieved the game ends and players begin final scoring to determine the winners.
 
 Each phase is explained in detail in the following sections.
 
