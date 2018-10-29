@@ -124,6 +124,8 @@ Each phase is explained in detail in the following sections.
 
 [[Pause]]
 
+[[Turn Summary]]
+
 ## NEGOTIATION PHASE
 When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations, share information, coordinate actions, and issue secret orders to their agents. 
 
