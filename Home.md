@@ -77,6 +77,11 @@ The following are important concepts and their definitions as used within the ga
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will several tasks, alternating between choosing personal actions and working together to simulate vast national forces unfolding around them. Resolve these six tasks in the following order:
 
+* Negotiation Phase
+* Parliamentary Phase
+* Market Phase
+* Production Phase
+
 If one of the Endgame Scenarios is completed at any time, the game ends, and players begin final scoring to determine the winners.
 
 Each phase is explained in detail in the following sections.
