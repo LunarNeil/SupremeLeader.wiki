@@ -2,14 +2,13 @@
 * * Start Timer
 * * Optional: Share Events
 * * Conduct Negotiations
-* * Set Influence
-* * Set Schemes
-* * Set Agents
+* * Set Secret Orders
 * * End Timer
 * ---
 * **Parliament Phase:**
 * * Reveal Political Events
 * * Conduct Parliament
+* * Set Influence
 * * Set Political Leadership
 * * Resolve Policies
 * * Resolve Appropriations  
