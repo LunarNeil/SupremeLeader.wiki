@@ -91,29 +91,23 @@ Each phase is explained in detail in the following sections.
 [[Turn Summary]]
 
 ## NEGOTIATION PHASE
-When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations, share information, coordinate actions, and issue secret orders to their agents.
+When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations and issue secret orders to their agents.
 
-### Negotiation Phase required tasks
-The Negotiation Phase is the best time to plan actions with potential allies, but it is the only opportunity for players to issue secret orders to their agents. 
+### Negotiation Phase Tasks
+During the Negotiation Phase, leaders may issue Secret Orders to their agents and other leaders.
 
-### Schemes and Secret Missions
-Issuing a secret order during the Negotiation Phase will allow players to take special actions during the following phases without alerting other players beforehand. Several actions may be conducted by secret order, the most important of which are Schemes. Schemes are special missions carried out by agents and can have a tremendous effect on the game.
+### Secret Orders
+Secret Orders allow a leader to prepare an action card without alerting other players beforehand. To issue a Secret Order, take the action card you wish to perform and turn it face-down on the table. Place one of your Message tokens on the face-down action card and place the matching Message token on a leader card. Reveal and resolve the action on the appropriate Phase, using the leader with the matching Message token as the assigned leader.
 
-Players are never required to issue a secret order on their turn if none are desirable. Most of the actions which may be conducted by secret order are also able to be conducted openly as well. Simply reveal the scheme or action card as you place it and await the appropriate phase to resolve it. However, some actions can be countered by other players if they know what you are doing, and some actions carry a risk of legal penalty if they are revealed before they are resolved. Be careful not to perform an action openly if it is safer to perform secretly!
+Use the normal rules for compelled actions to determine if a leader will perform an action or not.
 
-### Secret Orders for normal actions
-Not sure how this is done.
+If you wish to obfuscate who is performing what missions, players may place several cards at once and then place the associated Message tokens in any order. Be careful not to send your messages to the wrong agents!
 
-### Starting a Scheme
-To play a Scheme card covertly, place the Scheme card face-down on the table. You must now assign that Scheme to an agent or other leader. Place one Message token on the mission card and the matching color Message token on the desired leader. If you wish to obfuscate who is performing what missions, players may place several Scheme cards at once and then place the associated Message tokens in any order. Be careful not to send your messages to the wrong agents!
-
-Do not place money or special meeples on the unrevealed mission. If the mission requires meeples, money, or other resources, players must make sure to have those resources in hand when the mission is revealed. Failure to do this will cause mission failure.
+You do not need to place money or special meeples on the unrevealed action card, even if these actions require the allocation of those assets to be successful. If the mission requires meeples, money, or other resources, players merely make sure to have those resources in hand. Allocation is done when the mission is revealed.
 
 Players may cancel or modify a secret order any time before the end of the Negotiation Phase. However, once the Negotiation Phase ends, all orders are final.
 
-Secret missions already in play, but not yet resolved, may be maintained by paying the secrecy fee. Players may modify Secret missions already in play during the Negotiation Phase.
-
-Secret missions cards can be obtained from the Schemes deck. You must pay a secrecy cost to view and draw a card from the deck. Once the price of secrecy is discarded or paid, search for up to three schemes to draw from the deck. Players may hold up to three schemes in their hand at a time.
+Secret orders already in play, but not yet resolved, may be maintained by paying the secrecy fee. Players may modify Secret orders already in play during the Negotiation Phase.
 
 ### Special Negotiation Phase abilities
 Leaders in positions of special importance, or with access to special resources, are able to conduct additional special mission actions during the Negotiation Phase. Notably, these include the ability to peek at an upcoming event card. These players may keep this information secret, may privately share it, or may misrepresent the card for their benefit.
@@ -127,7 +121,7 @@ Negotiations between players may be made public or kept private. Typically the p
 
 Some players may try to rally others to support some plan of action or national policy. Players are not bound to anything they say or promise during these Negotiations. Disinformation, denunciations, rumors, and lies are common in Negotiations and deciding when you to trust someone is of great strategic importance.
 
-Leaders may also exchange paper currency, action cards, and other 'paper assets' during this time but may not trade resource cubes outside of the Trading Phase.
+Leaders may also exchange paper currency, social tokens, action cards, and other 'paper assets' during this time but may not trade resource cubes outside of the Trading Phase.
 
 When the timer runs out, or all players call an end to negotiations, play continues to the Parliament Phase.
 
