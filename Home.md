@@ -58,6 +58,7 @@ Exceptions to this will be identified by name or instance, such as "The King sha
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
+* Scheme/Mission/Action Cards (and special faction Objective Cards which operate the same way)
 * Policies
 * Control
 * Political Capital/Prestige/Favor?
@@ -91,10 +92,10 @@ Each phase is explained in detail in the following sections.
 [[Turn Summary]]
 
 ## NEGOTIATION PHASE
-When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations and issue secret orders to their agents.
+When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations, peek at event cards, and issue secret orders to their agents.
 
 ### Negotiation Phase Tasks
-During the Negotiation Phase, leaders may issue Secret Orders to their agents and other leaders.
+During the Negotiation Phase, leaders may issue Secret Orders to their agents and other leaders. This is the only phase when secret orders may be issued.
 
 ### Secret Orders
 Secret Orders allow a leader to prepare an action card without alerting other players beforehand. To issue a Secret Order, take the action card you wish to perform and turn it face-down on the table. Place one of your Message tokens on the face-down action card and place the matching Message token on a leader card. Reveal and resolve the action on the appropriate Phase, using the leader with the matching Message token as the assigned leader.
@@ -109,10 +110,10 @@ Players may cancel or modify a secret order any time before the end of the Negot
 
 Secret orders already in play, but not yet resolved, may be maintained by paying the secrecy fee. Players may modify Secret orders already in play during the Negotiation Phase.
 
-### Special Negotiation Phase abilities
-Leaders in positions of special importance, or with access to special resources, are able to conduct additional special mission actions during the Negotiation Phase. Notably, these include the ability to peek at an upcoming event card. These players may keep this information secret, may privately share it, or may misrepresent the card for their benefit.
+### Reveal Event Cards
+Leaders in some positions of special importance, or those with access to special resources, may be able to peek at event cards before they are revealed. These players may keep this information secret, may privately share it, or may misrepresent the card for their benefit.
 
-Players who have the privilege to view unrevealed event cards may also immediately reveal the event card instead. The entire table may now view and act on the card, but the card does not resolve any effect until the appropriate phase.
+Alternately, any player with the ability to view a card and share the information may immediately reveal the event card instead. The entire table may now view and act on the card, but the card does not resolve any effect until the appropriate phase.
 
 ### Negotiations
 In addition to secret orders, players are encouraged to use this time to negotiate deals and coordinate their actions.
