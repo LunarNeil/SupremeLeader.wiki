@@ -134,6 +134,8 @@ This list may be found below.
 
 Over the course of the game, there are likely to be laws passed which modify the Order of Business task-list order or composition. Speakers are obliged to follow current laws regarding Parliament business.
 
+When all Parliamentary business is concluded, and motion to adjourn is passed, play continues to the Market Phase.
+
 ### Parliamentary Order of Business
 Below is the normal Order of Business used by the Parliament:
 
@@ -147,12 +149,25 @@ Below is the normal Order of Business used by the Parliament:
 * **Announcements** - the Speaker should announce all policies approved by the Royal seal, and the Keeper of the Royal Seal should move these policies to the Laws area of the board. If there are any other announcements or actions to resolve that do not fit into the normal order of business, resolve those now too
 * **Adjournment** - a motion to adjourn and end the Parliment phase is automatically entered when all the business on the approved Agenda is finished. This requires a simple majority for approval, but in it should be clear to all players when the phase is over
 
+### Leaders in Parliament
+It will be common for leaders to hold important positions within Parliament while actually not being controlled by a player. In these circumstances, like in all other similar circumstances, players should work together to determine how that leader acts according to their own motivations and the influences on them.
+
 ### Votes
 The Parliamentary Charter requires that all legislative actions taken by the Parliment first receive a vote of approval by a majority of members present.
 
 When conducting a vote, players should first resolve their own votes, and then work together to determine the votes of all other leaders present.
 
 Complete information for determining how Leaders make choices can be found in the "Influence" section.
+
+### Agenda
+The Agenda is the selection of tasks and National Policies the Speaker has chosen to put before the Parliament for consideration. In addition, other members may items to include on the Agenda. These additional items require a majority vote to add to the agenda.
+
+Once all additions are finished, a simple majority vote approves the Agenda and play continues.
+
+Parliamentary procedure dictates that only items on the agenda may be discussed in a session of Parliament. Members who violate this procedure may be subject to penalty.
+
+### Reports
+Certain important members of Parliament are required to give reports on issues of national concern. These reports typically take the form of special upkeep tasks, such as adjusting the national morale trackers and announcing the new morale levels.
 
 ### Policy
 The most important business of the Parliament is passing and approving National Policy proposals.
@@ -165,14 +180,8 @@ When the game begins, an unwritten tradition holds that the King will put his se
 
 National Policies are discussed in full detail in the "National Policy" section.
 
-
-
-
-As the final act of the policy task, move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from. Discard all influence tokens from the Policy cards, if any. Leaders may immediately exercise the abilities or appropriations of the Policy. 
-
-There may be a number of other Parliamentary tasks, such as ruling on legal matters or issuing orders to Ministry agents. These powers of the Parliament may change throughout the game as the law changes. 
-
-When all Parlimentary tasks have been completed, or the Speaker calls the session to an end, begin the Market Phase.
+### Other Business
+There are various other powers which Parliament exercises infrequently, or may be granted to the authority of Parliament over the course of the game. These powers should be conducted in the normal order of business unless they specify when they must be exercised.
 
 ## MARKET PHASE
 Reveal all Market Phase Events now if they have not already been revealed.
