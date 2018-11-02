@@ -98,6 +98,11 @@ Players have until the end of this time to conduct negotiations, peek at event c
 
 When the timer runs out, or all players end negotiations, stop the timer and continue to the Parliament Phase.
 
+### Reveal Event Cards
+Leaders in some positions of special importance, or those with access to special resources, may be able to peek at event cards before they are revealed. This may be done at any time. These players may keep this information secret, may privately share it, or may misrepresent the card to others for personal benefit.
+
+Alternately, any player with the ability to view a card and share that information publically may immediately reveal the event card instead. The entire table may now view and act on the card, but the card does not resolve any effects until the appropriate phase.
+
 ### Secret Orders
 Secret Orders allow a leader to prepare an action card without alerting other players beforehand. To issue a Secret Order, take the action card you wish to perform and turn it face-down on the table. Place one of your Message tokens on the face-down action card and place the matching Message token on a leader card. Reveal and resolve the action on the appropriate Phase, using the leader with the matching Message token as the assigned leader.
 
@@ -110,11 +115,6 @@ You do not need to place money or special meeples on the unrevealed action card,
 Players may cancel or modify a secret order any time before the end of the Negotiation Phase. However, once the Negotiation Phase ends, all orders are final.
 
 Secret orders already in play, but not yet resolved, may be maintained by paying the secrecy fee. Players may modify Secret orders already in play during the Negotiation Phase.
-
-### Reveal Event Cards
-Leaders in some positions of special importance, or those with access to special resources, may be able to peek at event cards before they are revealed. These players may keep this information secret, may privately share it, or may misrepresent the card for their benefit.
-
-Alternately, any player with the ability to view a card and share the information may immediately reveal the event card instead. The entire table may now view and act on the card, but the card does not resolve any effect until the appropriate phase.
 
 ### Negotiations
 In addition to secret orders, players are encouraged to use this time to negotiate deals and coordinate their actions.
@@ -149,15 +149,15 @@ Below is the normal Order of Business used by the Parliament:
 * **Announcements** - the Speaker should announce all policies approved by the Royal seal, and the Keeper of the Royal Seal should move these policies to the Laws area of the board. If there are any other announcements or actions to resolve that do not fit into the normal order of business, resolve those now too
 * **Adjournment** - a motion to adjourn and end the Parliment phase is automatically entered when all the business on the approved Agenda is finished. This requires a simple majority for approval, but in it should be clear to all players when the phase is over
 
-### Leaders in Parliament
-It will be common for leaders to hold important positions within Parliament while actually not being controlled by a player. In these circumstances, like in all other similar circumstances, players should work together to determine how that leader acts according to their own motivations and the influences on them.
-
 ### Votes
 The Parliamentary Charter requires that all legislative actions taken by the Parliment first receive a vote of approval by a majority of members present.
 
 When conducting a vote, players should first resolve their own votes, and then work together to determine the votes of all other leaders present.
 
 Complete information for determining how Leaders make choices can be found in the "Influence" section.
+
+### Leaders in Parliament
+It will be common for leaders to hold important positions within Parliament while actually not being controlled by a player. In these circumstances, like in all other similar circumstances, players should work together to determine how that leader acts according to their own motivations and the influences on them.
 
 ### Agenda
 The Agenda is the selection of tasks and National Policies the Speaker has chosen to put before the Parliament for consideration. In addition, other members may items to include on the Agenda. These additional items require a majority vote to add to the agenda.
@@ -168,6 +168,8 @@ Parliamentary procedure dictates that only items on the agenda may be discussed 
 
 ### Reports
 Certain important members of Parliament are required to give reports on issues of national concern. These reports typically take the form of special upkeep tasks, such as adjusting the national morale trackers and announcing the new morale levels.
+
+If these adjustments require that the leader resolve an Event card, do so now.
 
 ### Policy
 The most important business of the Parliament is passing and approving National Policy proposals.
@@ -186,13 +188,24 @@ There are various other powers which Parliament exercises infrequently, or may b
 ## MARKET PHASE
 Reveal all Market Phase Events now if they have not already been revealed.
 
-Leaders may now begin the market actions of trading, banking, hiring, buying, and selling. Leaders may update the disposition of their business holdings now as well. This includes setting wages, making staffing changes, opening or shuttering work locations, and modifying production quotas and work conditions.
+When the Market Phase begins, the leader who holds the Treasurer token must ensure all government appropriations are distributed properly.
 
-Resources are the primary trade good during the Market Phase. Each resource is represented by a cube, which itself represents a large volume of material, such as cement or grain or coal. Players may sell their resources to the market, or they may trade them to other players directly. Resources on the market may be purchased by the players and other leaders, or they may be purchased by small businesses for supplies to fuel the local economy. There are usually enough resources to satisfy all essential needs, but not always, and market prices change according to supply and demand. Players may get better deals trading to other players, but they may make more profit selling to the market.
+The Market Phase is a period of open trading, banking, hiring, contracting, investing, and business management. Leaders can buy and sell resources at local markets, and players may make whatever deals they wish between each other. All exchanges are final and all contracts are binding and may be enforced under penalty of law.
 
-Resources must also be housed or used once purchased or they will begin to suffer wastage. This can happen when goods in transit must end their turn in an area without adequate storage. Cities tend to have large warehouses but smaller townships do not. Warehouses are also businesses and can become expensive when space runs out. Players should take care not to over-produce their goods and let it go to waste awaiting transport or purchase.
+It is of the utmost importance that players finish all essential trading, shipping, and management tasks before the end of the Market Phase.
 
-During the Market Phase, aside from resources and market goods, Players can offer to trade anything they control for anything someone is willing to offer. Players may even make trade offers for things they do not control if they are willing to risk legal punishments. Unlike the negotiation phase, things said or promised during the Market Phase may be binding.
+When all leaders have finished making trades, managing businesses, and scheduling transport, play moves to the Production phase.
+
+### Resources
+Resources are represented by a cube, which in turn represents a large shipment of infrastructure material, such as coal or cement, or a valuable trade good, such as wheat or alcohol.
+
+Resources are frequently consumed by projects or the population. People require food to survive. Businesses require raw materials to create refined products. Infrastructure, such as railways, may require resources, such as coal, to continue operating. As industrialization expands and the population grows and shifts toward the cities, careful planning will be required to ensure the national economy and populace is adequately supplied.
+
+Resources can be bought and sold local markets, as well as in private deals between players. Local businesses and governments will make their purchases from markets. The cost of goods at a market is subject to local supply and demand, as well as national economic trends.
+
+Resources which are not warehoused may be subject to wastage. Leaders should properly secure resources in warehouses, or sell excess resources to the market, to prevent them from being wasted.
+
+### Transport
 
 Among the things which can be purchased are special meeples, action tokens, and transport orders.
 
@@ -204,7 +217,10 @@ Transport orders are just paying for the transport of large resource cubes. Gene
 
 Transport orders can be purchased at any time during the Market Phase, but they must be purchased before the Phase ends or else the goods will not be transported.
 
-When all trading business has been finished, play moves on to the Production Phase.
+### Contracts
+Contracts are formal agreements. Contracts are binding on players and may be enforced under penalty of law. Labor contracts, to provide a given amount of work over a given time at a set price, is one such form of contract.
+
+Players may enter into agreements with one another as well, either with a handshake or a verbal agreement or a written contract. Enforcing a contract without a record of the agreement is difficult, so players should be careful not to accept a contract offer from a player they do not trust without some way to document it.
 
 ## PRODUCTION PHASE
 Reveal all Production Phase Events now if they have not already been revealed.
