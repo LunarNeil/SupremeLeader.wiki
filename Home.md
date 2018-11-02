@@ -92,10 +92,11 @@ Each phase is explained in detail in the following sections.
 [[Turn Summary]]
 
 ## NEGOTIATION PHASE
-When the Negotiation Phase begins, players start the Negotiation Timer. Players have until the end of this time to conduct negotiations, peek at event cards, and issue secret orders to their agents.
+When the Negotiation Phase begins, start the Negotiation Timer.
 
-### Negotiation Phase Tasks
-During the Negotiation Phase, leaders may issue Secret Orders to their agents and other leaders. This is the only phase when secret orders may be issued.
+Players have until the end of this time to conduct negotiations, peek at event cards, and issue secret orders to their agents. This is the only phase when secret orders may be issued.
+
+When the timer runs out, or all players end negotiations, stop the timer and continue to the Parliament Phase.
 
 ### Secret Orders
 Secret Orders allow a leader to prepare an action card without alerting other players beforehand. To issue a Secret Order, take the action card you wish to perform and turn it face-down on the table. Place one of your Message tokens on the face-down action card and place the matching Message token on a leader card. Reveal and resolve the action on the appropriate Phase, using the leader with the matching Message token as the assigned leader.
@@ -124,18 +125,48 @@ Some players may try to rally others to support some plan of action or national 
 
 Leaders may also exchange paper currency, social tokens, action cards, and other 'paper assets' during this time but may not trade resource cubes outside of the Trading Phase.
 
-When the timer runs out, or all players call an end to negotiations, play continues to the Parliament Phase.
-
 ## PARLIAMENT PHASE
 Reveal all Parliament Phase Events now if they have not already been revealed.
 
-The Speaker now calls the Parliament to order. The order of business may change, but commonly the first action is to address the Health of the Nation with an update. If a new member of Parliament has been appointed then that may be the first order of business.
+When the Parliament Phase begins, the leader who holds the Speaker token must call the Parliament to order and begin completing the Order of Business task-list.
 
-Once done, the Speaker may select proposed National Policies for debate and passage. 
+This list may be found below.
 
-Following a short period of debate, the Speaker can call for a vote. Players announce their vote before resolving Leader votes. Influence operations to effect Policy choices are resolved now as well.
+Over the course of the game, there are likely to be laws passed which modify the Order of Business task-list order or composition. Speakers are obliged to follow current laws regarding Parliament business.
 
-Once all votes are completed the players should work together to determine the Royal approval of each new Policy. Typically a policy will be automatically approved by the Keeper of the Royal Seal, but changes to the Law may require this step to check for Royal approval.
+### Parliamentary Order of Business
+Below is the normal Order of Business used by the Parliament:
+
+* **Call to Order** - the Speaker begins the Parliament Phase by announcing the Parliament is called to order
+* **Roll Call** - players should determine which leaders may sit for the Parliament session
+* **Adoption of the Agenda** - the Speaker announces what the Parliament will attempt to do this phase, such as passing policies or ruling on an important legal matter, allows others to add tasks, and asks for a simple majority vote for approval
+* **Reports of Officers** - the officers of the Parliament, if there are any, may perform their special actions now
+* **Reports of Committees** - the chairs of Parliament committees, if there are any, may perform their special actions now. This is typically when a 'health of the nation' morale check is performed.
+* **Unfinished Business** - if there is pending business from a previous round, it may be continued now
+* **New Business** - if there is new business to begin, such as passing important policy, it may be done now
+* **Announcements** - the Speaker should announce all policies approved by the Royal seal, and the Keeper of the Royal Seal should move these policies to the Laws area of the board. If there are any other announcements or actions to resolve that do not fit into the normal order of business, resolve those now too
+* **Adjournment** - a motion to adjourn and end the Parliment phase is automatically entered when all the business on the approved Agenda is finished. This requires a simple majority for approval, but in it should be clear to all players when the phase is over
+
+### Votes
+The Parliamentary Charter requires that all legislative actions taken by the Parliment first receive a vote of approval by a majority of members present.
+
+When conducting a vote, players should first resolve their own votes, and then work together to determine the votes of all other leaders present.
+
+Complete information for determining how Leaders make choices can be found in the "Influence" section.
+
+### Policy
+The most important business of the Parliament is passing and approving National Policy proposals.
+
+National Policies are laws which grant a specific individual or entity a special privilege. Policy passage is how most government action is accomplished. Some policies can change the basic rules of the game. The most common policies are appropriation bills which grant an entity the use of a pool of treasury funds, national resources, or state assets.
+
+Policies must receive the Royal seal before they become law. Policies that move into Law take immediate effect.
+
+When the game begins, an unwritten tradition holds that the King will put his seal to any policy which has passed through the Parliment. It is likely that this arrangement will be complicated by the events of the game.
+
+National Policies are discussed in full detail in the "National Policy" section.
+
+
+
 
 As the final act of the policy task, move all approved Policies to the Law area of the board. Return any rejected Policies to the faction area it originated from. Discard all influence tokens from the Policy cards, if any. Leaders may immediately exercise the abilities or appropriations of the Policy. 
 
