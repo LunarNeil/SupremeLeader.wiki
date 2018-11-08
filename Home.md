@@ -197,16 +197,15 @@ It is of the utmost importance that players finish all essential trading, shippi
 When all leaders have finished making trades, managing businesses, and scheduling transport, play moves to the Production phase.
 
 ### Resources
-Resources are represented by a cube, which in turn represents a large shipment of infrastructure material, such as coal or cement, or a valuable trade good, such as wheat or alcohol.
+Resources are represented by a cube, which in turn represents a shipment of materials, such as coal or cement, or of valuable trade goods, such as wheat or alcohol.
 
-Resources are frequently consumed by projects or the population. People require food to survive. Businesses require raw materials to create refined products. Infrastructure, such as railways, may require resources, such as coal, to continue operating. As industrialization expands and the population grows and shifts toward the cities, careful planning will be required to ensure the national economy and populace is adequately supplied.
+As industrialization spreads and a growing population moves into the cities, careful planning will be required to ensure the national economy and populace is adequately supplied. Populations require food to survive. Businesses require raw materials to create refined products. National infrastructure, such as the railways, may require resources, such as coal, to continue operating.
 
-Resources can be bought and sold local markets, as well as in private deals between players. Local businesses and governments will make their purchases from markets. The cost of goods at a market is subject to local supply and demand, as well as national economic trends.
+Local businesses and governments use local markets to exchange resources. The cost of goods at a market is subject to local supply and demand, as well as national economic trends. Players may also strike deals directly with other players.
 
 Resources which are not warehoused may be subject to wastage. Leaders should properly secure resources in warehouses, or sell excess resources to the market, to prevent them from being wasted.
 
 ### Transport
-
 Among the things which can be purchased are special meeples, action tokens, and transport orders.
 
 Special meeples give players the opportunity to place units with special skills on strategic locations of the board. Special meeples are only purchased for one round. If two players wish to purchase the same special meeple, and there is only one available, the player who is willing to pay the highest price gets to place them.
@@ -218,23 +217,39 @@ Transport orders are just paying for the transport of large resource cubes. Gene
 Transport orders can be purchased at any time during the Market Phase, but they must be purchased before the Phase ends or else the goods will not be transported.
 
 ### Contracts
-Contracts are formal agreements. Contracts are binding on players and may be enforced under penalty of law. Labor contracts, to provide a given amount of work over a given time at a set price, is one such form of contract.
+Contracts are formal agreements. Contracts are binding on players and may be enforced under penalty of law. Many common contracts are represented by cards.
 
-Players may enter into agreements with one another as well, either with a handshake or a verbal agreement or a written contract. Enforcing a contract without a record of the agreement is difficult, so players should be careful not to accept a contract offer from a player they do not trust without some way to document it.
+Contracts typically bind two parties to a fixed rate of exchange for a number of rounds. Labor contracts, to provide a given amount of work over a given time at a set price, is one such form of contract. Procurement contracts, to buy a fixed number of resources for a set price, is another common contract.
+
+Players may enter into contracts with one another as well, either with a handshake or a verbal agreement or a written contract. Enforcing a contract without a record of the agreement is difficult, so players should be careful not to accept a contract offer from a player they do not trust without some way to document it.
 
 ## PRODUCTION PHASE
 Reveal all Production Phase Events now if they have not already been revealed.
 
-When the Production Phase begins, no more orders, wages, transports, influence operations, or actions of any kind may be taken that does not specifically say that it may be performed during production.
-
 The objective of the Production Phase is to simulate the actions of the population. Players will be asked to perform several tasks to determine the actions of the general population, and the results of those actions, labor, and consumption. The order of these tasks is important.
 
-First, determine how many population units move to actions. The population units of each region must be fed before they will work. One unit of food is required per population. Workers that are not fed will take a protest action instead of working.
+When all tasks are completed play continues with a new Negotiation Phase.
 
+### Production Phase Assembly Line
+Below is the Production Phase task-list in the order they must be resolved:
+
+* **Divide Workforce** - each population unit consumes one food during activation. Population units that go hungry may not enter the workforce and automatically move to the protest pool.
+* **Allocate Workers** - workers are moved one at a time to claim action spaces in order of value. When all workers are moved the population units in the protest pool are allocated to protest action spaces in order of value.
+* **Resolve Action Spaces* - the effect of each action space is resolved according to the units on them. When resolving action spaces first tally the number of workers or other labor sources, then determine effects and production for that space, and then return the workers to the population center along with all the wages earned. Resolve each type of action space according to type, in this order:
+* * **Resolve Transport Actions** - transportation action spaces are resolved first.
+* * **Resolve Production Actions** - agriculture and industry production action spaces are resolved second.
+* * **Resolve Construction Actions** - new construction and national project action spaces are resolved third.
+* * **Resolve Social Actions** - protest and social action spaces are resolved last.
+
+When all workers have been returned to the population centers, all effects and products allocated to the board, and all action spaces are resolved, the round is over and a new Negotiation Phase begins.
+
+### Eatin'
 Workers eat food from the public supply, and when the public supply is exhausted, will purchase grain on the open market at the going rate. Trade money from the working class wealth pile until sufficient food is provided. If there is insufficient food, or insufficient wealth, the unfed remainder is moved to a protest activity space.
 
+### Workin'
 Second, determine where the workforce goes to labor that turn. Population units always prefer the action spaces with the highest value. The value of a space is determined by the base value plus wages. Wages are bids for labor. Many action spaces have a limited number of slots to accommodate workers. These slots may have different values. This means that a business with many workers already may be unattractive to an undecided worker. Distribute the workers according to value as best you can. When all workers have been distributed and the table is satisfied, make no further changes.
 
+### Actin'
 Third, resolve population actions. Some action spaces will transform labor and resources into products. Some action spaces transform labor into progress on a single large project. Tally up the amount of labor and determine how much benefit the workforce has provided. Each population unit generally counts as a single unit of labor. 
 
 If resources or products have been created as a result of labor, place those on that action space now. Resources or products consumed during labor are removed now as well.
