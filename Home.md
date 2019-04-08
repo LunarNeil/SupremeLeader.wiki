@@ -35,7 +35,7 @@ The goal is to be the "most powerful" Leader when the game ends. Power is from s
 * Influence (social currency to buy/force concessions from others)
 * Wealth (concentrated financial power)
 * --- Intellectual Resources ---
-* Theory (maybe change this to Ideas?)
+* Theory (maybe change this to Ideas, and use it to generate Theory, aka, culture policies?)
 * --- Materialism Scores ---
 * Income
 * Comfort
