@@ -50,3 +50,23 @@ Managing the various motivators of the Leader cards in order to sway their suppo
 Action Icons signify what actions the Leader card performs or can perform during card interactions. Some of these are special rules, such as exceptions to normal card logic, and some of these are skill icons, which mean that leader has the ability to staff certain positions.
 
 It is also possible that these icons will be keywords.
+
+-----------
+
+### Leaders
+Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
+
+#### _[Leader Card Sidebar]_
+* Name
+* Portrait
+* Title
+* Action Icons
+* Colored Ideology Frame
+* Demands
+* * Ideology
+* * Wealth
+* * Threat
+* * Prestige
+* * * Reputation?
+* * * Loyalty?
+* * * Rank?
