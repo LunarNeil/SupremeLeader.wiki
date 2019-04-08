@@ -92,7 +92,7 @@ _How do you setup the game for each playing? Does the game setup differently for
 ## PLAYING THE GAME
 SUPREME LEADER is played over a number of game rounds. During each game round, players will alternate between taking individual actions and cooperating to simulate national events.
 
-These tasks are broken down into four phases as follows:
+Play is simultaneous but each round is broken down into four phases as follows:
 
 * Negotiation Phase
 * Parliamentary Phase
@@ -285,7 +285,7 @@ When the Players are finished, all the working class units should have returned 
 When completed, begin a new Negotiation Phase.
 
 ## WINNING THE GAME
-If one of the Endgame Scenarios is reached at any point during a Scoring Phase, the game ends, and players move to final scoring to determine the winner.
+If one of the Endgame Scenarios is reached at any point during a Scoring Phase the game ends and players move to final scoring to determine the winner.
 
 The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
 
@@ -308,6 +308,11 @@ This section contains all remaining game rules needed to play the game.
 
 ## GOVERNMENT RULES
 [[Government Rules -- clean this up]]
+
+## COUPS
+In practical terms, this means that all successful coups will require a few basic strategic considerations: First, the coup must be able to avoid or resist a response from the state security apparatus. Second, the coup must avoid triggering open rebellion of the citizenry. Third, the coup leaders must survive assassination long enough for their rule to be secure and stable. Fourth, the coup leaders must be able to gain decisive influence over a majority of the Districts through controlling their populace or their leadership.
+
+However, players are also in a race against the clock, as the Heir to the Throne will come of age after ten years of game time. This will make a legitimate succession all but assured, ending the hope of any ambitious leader of declaring themselves "Supreme Leader" in the turmoil following the demise of the King.
 
 ## NATIONAL POLICY
 National Policies allow players to change game rules or direct the collection of resources for state programs. Policies typically provide all the funds used to address national concerns.
