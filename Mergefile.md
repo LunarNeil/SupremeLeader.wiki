@@ -1,98 +1,23 @@
+## Magic Keywords to Inspire Card Mechanics
+* Landfall - activates when a land enters the game, which allows you to turn a super duper basic action (dropping a land) into something interesting.
+* Cycle - pay a cost and dump the card from your hand to search for a card of a certain type, especially nice because the rule is always printed on the card (because it should not be used from the board OR require asking the table what it means)
+* Suspend - instead of the full price, put the card off to the side, put some counters on it. When all the counters are removed (from whatever source) the card enters play with no additional cost. "Suspend introduced time (in the form of turns) as a new resource, by allowing a player to remove a card with suspend from his or her hand and put a number of time counters on it."
+* Affinity - get a benefit (less cost usually) for all artifacts of that color that you have played/control
+* Crew - tap any number of untapped creatures you control with total power N or greater: This permanent becomes an artifact creature until end of turn.
+
 Who are the people, including religious leaders, local and national political elites, important civil servants, key military officers, and the government's goon squads.
 
-## (Game Assembly)
-How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?
-
-## (Game Setup)
-How do you setup the game for each playing? Does the game setup differently for different numbers of players?
-
-## (Playing the Game) _SUPREME LEADER_ Game Overview
-Players have the freedom to design their own strategy for seizing power, as the only requirement for winning is that the Leader establishes a new government, by declaring a base of operations and controlling a majority of the Districts, and to maintain power for one full in-game year.
-
-The success or failure of a coup strategy depends upon the power of influence the player has developed with key leaders in a small number of essential positions across the nation. This is the core mechanic of the game: building or breaking down alliances, patronage networks, and webs of influence between player controlled Leaders and Leaders that exist as non-player characters ruled by simple decision trees.
-
-Players must also attend to the dull matters of state that keep the nation from descending into chaos. Not only does rioting and rebellion destroy the riches that leaders use to keep their backers loyal, but an excessive amount of misery and mismanagement will force an populist peasant revolution to rise up and wipe the board of the elites, ending the game with a loss to every player. Skillful players will seek ways to enrich themselves and advance their station, using their influential positions to build the base of power they will eventually use to make a bid for supremacy.
-
+## Game Winning Conditional Ideas
 In practical terms, this means that all successful coups will require a few basic strategic considerations: First, the coup must be able to avoid or resist a response from the state security apparatus. Second, the coup must avoid triggering open rebellion of the citizenry. Third, the coup leaders must survive assassination long enough for their rule to be secure and stable. Fourth, the coup leaders must be able to gain decisive influence over a majority of the Districts through controlling their populace or their leadership.
-
-Players can satisfy these concerns in many different ways. For example, the coup leaders could have spent the game working to undermine the military and police, leaving them incapable of responding to a popular political leader. Or the coup leaders could emerge as a conspiracy of military officers, leading to a military dictatorship that the state cannot defeat. Or the coup leaders could have a legitimate claim to the throne, making it impossible for rivals to bribe or coerce the loyal military officers to intercede.
 
 However, players are also in a race against the clock, as the Heir to the Throne will come of age after ten years of game time. This will make a legitimate succession all but assured, ending the hope of any ambitious leader of declaring themselves "Supreme Leader" in the turmoil following the untimely demise of the King.
 
+
+* ----------
+# RULES TO MERGE OR ELIMINATE BELOW ---------------------
+* ----------
+
 * [[Winning the Game]]
-
-## (Playing the Game) _SUPREME LEADER_ Leaders
-Leaders refer to the many characters that represent important people in the nation. Leaders are necessary to trigger most actions and events, and all positions, jobs, and appointments require a leader to be assigned to them. Each active leader is represented by a Leader Card played face up on the table.
-
-Leader Cards list the basic motivations and political affiliations of the leader, some key abilities, and sometimes special relationships. These determine how the leader behaves normally, but also define how they respond to outside influence. There are always multiple ways to influence any leader, and each leader has their own particular weaknesses. Leaders can even be removed from office, or promoted, or killed off for good. The player must develop their own strategy, based on their long term goals and the resources they have on hand, as to how to maintain firm control over the leaders that are essential to their plans.
-
-## (Playing the Game) _SUPREME LEADER_ Influence
-Some action cards and game events will contain instructions that they allow a player to place a Power Cube from that player onto the leader, giving them lasting influence equal to the number of cubes placed.
-
-Unspent cubes may be used to generate additional resources, increase the effectiveness of some actions, or bid for certain events. Cubes that have been placed on a leader cannot be used in any way by the player. Players may collect cubes from a Leader using their Agents.
-
-Influence comes from three sources: dependence, loyalty, and coercion. Dependence, in financial terms, is the simplest form of influence, and most leaders can be influenced for a sizable enough bribe or a lucrative enough position. Loyalty resists outside influence, and thus loyalties are an impediment to ambitious outsiders, and Coercion comes in many flavors, but always depends upon a threat of some sort.
-
-Players should seek to broker alliances between leaders with complimentary desires, as well as supporting the ambitions of the political faction are a part of. Ascending the ranks of power will allow you to appoint supporters to valuable positions of influence, keeping them in your control and expanding your reach. Build loyalty within your coalition by rewarding and protecting them, and weaken the coalition of rivals by undermining the efforts of their members. Do all this, and survive long enough, and you may find yourself in command of a conspiracy powerful enough to seize supreme power and win the game.
-
-## (Game Play)
-Who starts? Does youngest player go first? If not, how is this determined? Who plays next? Does play pass to the left? If not, what is the turn order? Define terms (if necessary).
-
-## (Turn Sequence) _SUPREME LEADER_ How to Play
-The game of SUPREME LEADER is played out over a series of turns, each with Four Phases:
-
-#### Event Phase
-The Event Phase deals with the fallout of the previous turn and sets up new headaches for the players to deal with this time around. It proceeds in order of of size from Season Effects down to the mood of the King, and ends with the players claiming labor forces and council seats as they head into the player action phase.
-* _1. Update and Resolve Seasons Effects (food consumption, fuel consumption)_
-* _2. Update and Resolve Citizen Outrage (update outrage scores and tokens, draw new cards if necessary)_
-* _3. Resolve all active Event Card effects_
-* - _Resolve the King and Royal Edict Cards_
-* _4. Score all Labor Bids, Deploy Government Assets, and create Private Labor Pools_
-
-#### Movement Phase
-The Movement Phase is a worker placement period combined with a bit of free-form negotiation. Each player takes turns moving one or two Agents. Agents are essentially "time units" and must be sent to activate any card, leader, or square. This means Agents are required to collect assets, perform actions, commit intrigues, hire labor, or meet with other leaders. When all Agents have been deployed, play proceeds to the Action phase where the day's events are resolved and scored. 
-* _1. Move or Deploy Agents_
-
-#### Action Phase
-The Action Phase handles the output of actions taken and labor allocated this turn. It starts with Action Cards and proceeds through the production checklist until all resources have been created, materials and maintenance consumed, and workers returned to the map for bidding next turn.
-* _1. Resolve Action Card Queue_
-* _2. Resolve Production Queue_
-* - _Resolve Work Conditions and Maintenance (if we include a 'work safety' or 'work conditions' aspect)_
-* - _Resolve Material Consumption_
-* - _Generate Resources_
-* - _Generate Outrage_
-* - _Resolve Payroll_
-* - _Empty Labor Pool_
-* - _Set Labor Bids for next round_
-
-#### Politics Phase
-The Politics Phase is when players reveal their votes and legislation passes or fails in the Parliament. In addition, all changes to faction standing, loyalty, personal influence, and royal favor are resolved and updated at this time.
-* _1. Reveal Parliamentary Votes_
-* _2. Resolve and Update Faction Standing (update faction ranks)_
-* - _Update Leader Loyalty (update loyalty scores and tokens)_
-* - _Resolve Royal Edicts and Update Royal Favor (update favor and tokens)_
-
-## (Special Conditions)
-For instance, what happens when you land on another player?
-
-## (Board Spaces)
-What happens on special spaces?
-
-## (Special Cards)
-What do they do?
-
-## (Scoring)
-How is the winner determined? Do you have to win by exact count? What if there is a tie?
-
-## (Game Play Variations) if any
-List any advanced and optional rules for a harder or easier game
-
-## (Troubleshooting and/or strategy tips)
-
-## (Restorage Consideration)
-
-## (Credits)
-
 
 ## Mechanics To-Do Box
 * [[Vertical Slices]]
