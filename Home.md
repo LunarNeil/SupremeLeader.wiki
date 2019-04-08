@@ -7,7 +7,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 
 * [[Principles of Concentration of Wealth and Power]]
 * [[DDBG original file notes]]
-* [[Delve Deeper setting Legacy Content]]
+* [[lifted original notes]]
 * [[
 
 ## BOX DESCRIPTION
