@@ -19,6 +19,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[map of the court]]
 * [[map of the parliament]]
 * [[map of the military]]
+* [[map of the boardroom]]
 
 ## BOX DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
