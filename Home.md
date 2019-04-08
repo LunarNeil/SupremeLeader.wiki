@@ -8,7 +8,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[Principles of Concentration of Wealth and Power]]
 * [[lifted original notes]]
 * [[MTG Keywords that Stonemeier liked]]
-* [[title1]]
+* [[Mechanics To-Do Box]]
 * [[title1]]
 * [[title1]]
 * [[title1]]
