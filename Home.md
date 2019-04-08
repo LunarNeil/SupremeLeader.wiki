@@ -5,7 +5,10 @@ _"No one rules alone."_
 ## IDEAS
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
-[[Principles of Concentration of Wealth and Power]]
+* [[Principles of Concentration of Wealth and Power]]
+* [[DDBG original file notes]]
+* [[Delve Deeper setting Legacy Content]]
+* [[
 
 ## BOX DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
