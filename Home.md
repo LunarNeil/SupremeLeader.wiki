@@ -8,7 +8,6 @@ SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambiti
 [[Mergefile]]
 
 [[CLEAN-UP]]
-[[Legacy]]
 
 ## STORY
 _It is winter and The War is over. The Prince is slain and the Western province signed away to purchase peace by treaty. The aging King, driven by these losses, is showing signs of madness._
