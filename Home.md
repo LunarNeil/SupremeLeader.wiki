@@ -6,9 +6,15 @@ _"No one rules alone."_
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
 * [[Principles of Concentration of Wealth and Power]]
-* [[DDBG original file notes]]
 * [[lifted original notes]]
-* [[
+* [[MTG Keywords that Stonemeier liked]]
+* [[title1]]
+* [[title1]]
+* [[title1]]
+* [[title1]]
+* [[title1]]
+* [[DDBG original file notes]]
+
 
 ## BOX DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
