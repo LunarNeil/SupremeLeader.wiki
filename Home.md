@@ -9,10 +9,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[lifted original notes]]
 * [[MTG Keywords that Stonemeier liked]]
 * [[Mechanics To-Do Box]]
-* [[title1]]
-* [[title1]]
-* [[title1]]
-* [[title1]]
+* [[Overview Files]]
 * [[DDBG original file notes]]
 
 
