@@ -14,6 +14,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[Event Decks and 'discard hands down' play]]
 * [[DDBG original file notes]]
 * [[economic resource bits]]
+* [[infrastructure bits]]
 
 ## BOX DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
