@@ -1,8 +1,6 @@
 Welcome to the SupremeLeader wiki!
 people, including religious leaders, local and national political elites, important civil servants, key military officers, and the government's goon squads.
 
-[[Conversion]]
-
 _"No one rules alone."_
 
 ## (Game Object and Fluff) _SUPREME LEADER_ Game Concept
