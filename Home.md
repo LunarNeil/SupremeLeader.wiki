@@ -2,6 +2,11 @@ Welcome to the SupremeLeader wiki!
 
 _"No one rules alone."_
 
+## IDEAS
+Below are some of the ideas that haven't been finished or fleshed out yet.
+
+[[Principles of Concentration of Wealth and Power]]
+
 ## BOX DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
 
