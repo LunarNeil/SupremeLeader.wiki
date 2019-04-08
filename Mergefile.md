@@ -12,9 +12,10 @@ In practical terms, this means that all successful coups will require a few basi
 
 However, players are also in a race against the clock, as the Heir to the Throne will come of age after ten years of game time. This will make a legitimate succession all but assured, ending the hope of any ambitious leader of declaring themselves "Supreme Leader" in the turmoil following the untimely demise of the King.
 
-
 * ----------
+
 # RULES TO MERGE OR ELIMINATE BELOW ---------------------
+
 * ----------
 
 * [[Winning the Game]]
