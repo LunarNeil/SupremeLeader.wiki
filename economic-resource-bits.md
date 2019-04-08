@@ -7,3 +7,13 @@
 * [[Bits: Resource - Wood]]
 * [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Tea]]
+
+* [[Resources: Grain]]
+* [[Resources: Coal]]
+* [[Resources: Iron]]
+* [[Resources: Steel]]
+* [[Resources: Cement]]
+* [[Resources: Goods]]
+* [[Resources: Wood]]
+* [[Resources: Textiles]]
+* [[Resources: Tea]]
