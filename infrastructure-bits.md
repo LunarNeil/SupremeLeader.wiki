@@ -1,0 +1,6 @@
+* [[Infrastructures: Offices]]
+* [[Infrastructures: Factories]]
+* [[Infrastructures: Universities]]
+* [[Infrastructures: Hospitals]]
+* [[Infrastructures: Roads]]
+* [[Infrastructures: Railways]]
