@@ -12,11 +12,8 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[Overview Files]]
 * [[DDBG original file notes]]
 
-
 ## BOX DESCRIPTION
 SUPREME LEADER is a Semi-Cooperative Social Strategy Game of Negotiation, Ambition, Politics, and Mis-Management for 3 to 10 players.
-
-[[Mergefile]]
 
 ## STORY
 _It is winter and The War is over. The Prince is slain and the Western province signed away to purchase peace by treaty. The aging King, driven by these losses, is showing signs of madness._
