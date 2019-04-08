@@ -9,7 +9,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[lifted original notes]]
 * [[MTG Keywords that Stonemeier liked]]
 * [[Mechanics To-Do Box]]
-* [[Overview Files]]
 * [[Leader Card designs]]
 * [[Event Decks and 'discard hands down' play]]
 * [[DDBG original file notes]]
