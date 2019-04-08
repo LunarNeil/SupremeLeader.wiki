@@ -1,0 +1,5 @@
+* Landfall - activates when a land enters the game, which allows you to turn a super duper basic action (dropping a land) into something interesting.
+* Cycle - pay a cost and dump the card from your hand to search for a card of a certain type, especially nice because the rule is always printed on the card (because it should not be used from the board OR require asking the table what it means)
+* Suspend - instead of the full price, put the card off to the side, put some counters on it. When all the counters are removed (from whatever source) the card enters play with no additional cost. "Suspend introduced time (in the form of turns) as a new resource, by allowing a player to remove a card with suspend from his or her hand and put a number of time counters on it."
+* Affinity - get a benefit (less cost usually) for all artifacts of that color that you have played/control
+* Crew - tap any number of untapped creatures you control with total power N or greater: This permanent becomes an artifact creature until end of turn.
