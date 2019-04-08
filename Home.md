@@ -17,20 +17,34 @@ _The dysfunctional royal court schemes to save the nation without pushing it ove
 _This frantic struggle for power combines palace intrigue with poor impulse control as these leaders of the land stumble, scheme, and steal their way into becoming the next SUPREME LEADER._
 
 ## OVERVIEW
-In SUPREME LEADER, you and your friends play leaders competing for power in a war-torn nation amid the rumors of a succession crisis. Players address national emergencies, build infrastructure, rise through the ranks, trade influence, and scheme to undermine rivals... even if it means plunging the nation into chaos, ruin, and revolution.
+In SUPREME LEADER, you and your friends play leaders competing for power in a war-torn nation amid the rumors of a succession crisis. Players must address emergencies, build infrastructure, trade influence, forge alliances, plan coups, and scheme to undermine their rivals... even if it means plunging the nation into chaos, ruin, and revolution.
 
-SUPREME LEADER typically begins with players attempting to earn favor with the aging King, covertly building up the infrastructure for a coup, then openly engaging in an all-out war for power and supremacy.
+SUPREME LEADER typically begins with players competing to indulge every whim of the aging King as he grows ever more unpredictable, then using that favor to gain positions of power during his Royal decline, and finally mourning the King's passing with a frenzy of backstabbing and court intrigue to control the crown and seize supreme power.
 
 ## GOAL OF THE GAME
-The goal is to be the most powerful Leader when the game ends. Power is determined at the end of the game by rating accomplishments in the following categories:
+The goal is to be the "most powerful" Leader when the game ends. Power is from scored from in the following categories:
 
-* Titles
-* Rank
+* --- Victory Points ---
+* Power
+* --- Winning Coalitions ---
+* Titles (positions in a hierarchy)
+* Coalition Affiliation (political party, side of a coup? Maybe a historical 'flag' or two to 'rally around')
+* --- Legacy Political Resources ---
 * Prestige
 * Favor
-* Wealth
+* --- Key Political Resources ---
+* Rank (social rank according to the old world social hierarchy)
+* Influence (social currency to buy/force concessions from others)
+* Wealth (concentrated financial power)
+* --- Intellectual Resources ---
+* Theory (maybe change this to Ideas?)
+* --- Materialism Scores ---
+* Income
+* Comfort
+* Popularity
+* Group Status (rank in your group)
 
-Leaders earn additional Power for having influence with the winning coalition. Leaders earn less Power if they are exiled, imprisoned, or dead. This is explained in detail later.
+Leaders will score less Power if they are exiled, imprisoned, or dead at the end of the game. This is explained in detail later.
 
 ## PLAYERS AND LEADERS
 In SUPREME LEADER, each player must choose a character to represent them in game.
@@ -53,6 +67,9 @@ Exceptions to this will be identified by name or instance, such as "The King sha
 * Item
 * Item
 
+## ASSEMBLY
+_How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?_
+
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
@@ -69,12 +86,13 @@ The following are important concepts and their definitions as used within the ga
 * That One
 
 ## SETUP
+_How do you setup the game for each playing? Does the game setup differently for different numbers of players?_
 * First
 * Second
 * Third
 
 ## PLAYING THE GAME
-SUPREME LEADER is played over a number of game rounds. During each game round, players will alternate between personal actions and working together to simulate vast national forces unfolding around them.
+SUPREME LEADER is played over a number of game rounds. During each game round, players will alternate between taking individual actions and cooperating to simulate national events.
 
 These tasks are broken down into four phases as follows:
 
