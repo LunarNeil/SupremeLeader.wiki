@@ -308,6 +308,9 @@ Power is the national influence held by a group or individual. The Leader with t
 ## ADDITIONAL RULES
 This section contains all remaining game rules needed to play the game.
 
+## GOVERNMENT RULES
+[[Government Rules -- clean this up]]
+
 ## NATIONAL POLICY
 National Policies allow players to change game rules or direct the collection of resources for state programs. Policies typically provide all the funds used to address national concerns.
 
