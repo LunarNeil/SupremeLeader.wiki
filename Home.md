@@ -5,6 +5,7 @@ _"No one rules alone."_
 ## IDEAS
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
+* [[Turn Summary]]
 * [[Event Decks and 'discard hands down' play]]
 * [[Principles of Concentration of Wealth and Power]]
 * [[lifted original notes]]
@@ -118,8 +119,6 @@ Play is simultaneous but each round is broken down into four phases as follows:
 Players continue resolving rounds in order until one of the Endgame Goals is completed. When an Endgame Goal has been achieved the game ends and players begin final scoring to determine the winners.
 
 Each phase is explained in detail in the following sections.
-
-[[Turn Summary]]
 
 ## NEGOTIATION PHASE
 When the Negotiation Phase begins, start the Negotiation Timer.
