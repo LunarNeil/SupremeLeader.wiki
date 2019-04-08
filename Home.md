@@ -412,23 +412,3 @@ If a meeple is presented with two equal value assignments the players decide whe
 Leaders may also command assets which need assignments. When they have assigned all their own agents, players should work together to determine how those Leaders issue orders.
 
 Assets not assigned a command may not receive orders.
-
--------
-
-### Leaders
-Leaders are the notable individuals who can exert influence or have influence exerted upon them. Most actions require an assigned Leader to perform it. Leaders are represented by their Leader Card as shown in the "Leader Card" sidebar.
-
-#### _[Leader Card Sidebar]_
-* Name
-* Portrait
-* Title
-* Action Icons
-* Colored Ideology Frame
-* Demands
-* * Ideology
-* * Wealth
-* * Threat
-* * Prestige
-* * * Reputation?
-* * * Loyalty?
-* * * Rank?
