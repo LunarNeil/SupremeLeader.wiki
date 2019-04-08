@@ -7,7 +7,7 @@
 * [[Bits: Resource - Wood]]
 * [[Bits: Resource - Textiles]]
 * [[Bits: Resource - Tea]]
-
+---------
 * [[Resources: Grain]]
 * [[Resources: Coal]]
 * [[Resources: Iron]]
@@ -17,3 +17,9 @@
 * [[Resources: Wood]]
 * [[Resources: Textiles]]
 * [[Resources: Tea]]
+---------
+* [[Bits: Corporate Shares]]
+* [[Bits: Intelligence Report Tokens]]
+* [[Bits: Money - International Gold Coins]]
+* [[Bits: Money - Domestic Paper Currency]]
+* [[Bits: Money - Debt Tokens]]
