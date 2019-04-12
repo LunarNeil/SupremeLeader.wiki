@@ -10,6 +10,8 @@
 
 * **Morals** are cultural policies you want to see adopted. Morals = Civic Justice (rightness of laws) and Values (rightness of the distribution of power and status in society).
 
+Happiness scores go up when Leaders have what they want. Happiness score assigns a value to the 'Status Quo' when a Leader is assessing 'social gambles' such as corruption or is evaluating which award they prefer in a situation, such as a point of Group Status versus several points of Wealth. High Happiness scores reduce risk acceptance and make leaders less corrupt and more productive. Low Happiness does the opposite.
+
 ## Power Scoring Logic
 Power is the ability to make other people do what you want even when they don't want to. When the game ends each Leader ranks and scores their 'Power Resources' as bonus Power to be added to their held Power and the Leader with the most total Power is the winner.
 
