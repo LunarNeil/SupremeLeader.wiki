@@ -20,7 +20,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[map of the parliament]]
 * [[map of the military]]
 * [[map of the boardroom]]
-* [[Power Scoring]]
 * [[Happiness]]
 
 ## BOX DESCRIPTION
