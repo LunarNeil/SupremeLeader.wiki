@@ -43,7 +43,7 @@ The goal is to be the "most powerful" Leader when the game ends. Power is earned
 * **Power:** Power from loyal enforcers is added directly to your score.
 * **Status:** Rank and Status earn you Power according to the "Balance of Power" between factions.
 * **Influence:** Influence networks may earn you Power or reduce the Power of your rivals.
-* **Wealth:** Debts and Wealth can be used to exert Influence and may grant a Power bonus.
+* **Wealth:** Debts and Wealth can be used as Influence and may also grant a Power bonus.
 
 Leaders earn a Power bonus for certain special objectives. Leaders lose Power if they are exiled, imprisoned, or dead when the game ends.
 
