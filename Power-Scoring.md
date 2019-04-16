@@ -25,6 +25,7 @@ The value of leveraged Influence is entirely based on context and this makes Inf
 * Influence held against leaders may allow the holders to claim (aka, steal or intercept) end-of-game awards that would have otherwise fallen to the influenced leaders.
 * Influence held over leaders may allow leaders to force 'winner votes' if any such distribution of 'winner votes' exists.
 * Influence may also allow leaders to trigger 'actions' or 'Reveals' during the final scoring phase and unleash some form of scoring gambit.
+* Influence may be scored as a penalty at the end of the game. This is a bit dull.
 * Debt may allow lenders to place Influence tokens on debt-holders, or tap Debt to act as influence.
 * Scandals or other "leverage" cards that have been played but not revealed may score as influence.
 * Elites may score unallocated Influence tokens for a bonus, or they may not.
