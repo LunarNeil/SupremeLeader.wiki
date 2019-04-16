@@ -288,7 +288,7 @@ If one of the Endgame Scenarios is reached at any point during a Scoring Phase t
 
 The game ends at the next Scoring phase if any of the endgame policies are implemented or a majority of the nation's districts are under martial law by one coalition or faction.
 
-If any such endgame conditions are met and a scoring phase occurs, the game ends immediately and players score their Power. The player with the highest Power score is the winner.
+If any such endgame conditions are met and a scoring phase occurs, the game ends immediately and players score their Power aka Victory Points. Determine the winning coalition (if any) and finalize the balance of power. Make all Influence adjustments. Perform any final gambits. The player with the most Victory Points is the winner.
 
 ### Endgame Scenarios
 Knowing how to force the game to end when your Power score will be higher than your rivals is a key element of strategy. There are several ways to end the game:
@@ -351,7 +351,7 @@ This section contains all remaining game rules needed to play the game.
 [[Government Rules -- clean this up]]
 
 ## COUPS
-In practical terms, this means that all successful coups will require a few basic strategic considerations: First, the coup must be able to avoid or resist a response from the state security apparatus. Second, the coup must avoid triggering open rebellion of the citizenry. Third, the coup leaders must survive assassination long enough for their rule to be secure and stable. Fourth, the coup leaders must be able to gain decisive influence over a majority of the Districts through controlling their populace or their leadership.
+In practical terms, all successful coups will require a few basic strategic considerations: First, the coup must be able to avoid or resist a response from the state security apparatus. Second, the coup must avoid triggering open rebellion of the citizenry. Third, the coup leaders must survive assassination long enough for their rule to be secure and stable. Fourth, the coup leaders must be able to gain decisive influence over a majority of the Districts through controlling their populace or their leadership.
 
 However, players are also in a race against the clock, as the Heir to the Throne will come of age after ten years of game time. This will make a legitimate succession all but assured, ending the hope of any ambitious leader of declaring themselves "Supreme Leader" in the turmoil following the demise of the King.
 
@@ -404,7 +404,7 @@ Whenever a Leader must choose between actions, policies, or alliances that Leade
 
 Events and Actions which require a leader to make such choices are indicated by the "!? Mark" icon on the card. 
 
-Players can alter Influence total of potential choices by using Influence Actions.
+Players can alter the Influence total of potential choices by using Influence Actions.
 
 ### Influence Actions
 Influence resources offered in negotiation count toward the Influence score during action selection for that Leader but do not increase the actual Influence score of the action for other purposes.
@@ -412,17 +412,6 @@ Influence resources offered in negotiation count toward the Influence score duri
 Influence is applied to actions can be applied to an action for an OPPORTUNITY bonus or offered to a Leader as part of a negotiation. 
 
 When presented with multiple choices of equal OPPORTUNITY score the Leader will always prefer actions that match their favored Ideology.
-
-### Influence Types
-There are four types of Influence:
-
-* **Wealth**: Money is used to fund actions or sent directly to Leaders to increase their support.
-
-* **Fear**: Risk of harm or personal ruin lowers the appeal of performing an action.
-
-* **Prestige**: Opportunity to gain favor and social status raises the appeal of an action.
-
-* **Ideology**: Policies are more appealing when they advance the personal beliefs of a Leader.
 
 ## ASSIGNMENT
 The Nation Map is divided into Districts, marked by borders, each with a population center, like a town or city. Each of these Population Centers has a number of generic population units, referred to as meeples. Unlike government work crews, meeples choose their own assignments.
