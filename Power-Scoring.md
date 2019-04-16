@@ -30,3 +30,15 @@ Influence must be leveraged to be of value. The value of leveraged Influence is 
 * Debt may allow lenders to place Influence tokens on debt-holders, or tap Debt to act as influence.
 * Scandals or other "leverage" cards that have been played but not revealed may score as influence.
 * Elites may score unallocated Influence tokens for a bonus, or they may not.
+
+### Balance of Power
+Status is the primary way of scoring Victory Points and winning the game. Status is valued depending on the power of the group that is giving the status. The distribution of power between the groups is called 'The Balance of Power.'
+
+The Balance of Power shifts when groups clash over important ideological issues (Cultures, Laws, Policies) or national events. There is also an element of leadership involved: the Elites of each group are responsible for making good strategic use of group power and not discrediting the group, or themselves, in the wider society. This can be difficult to avoid in a dysfunctional government.
+
+### Balance of Power Case Study: The Monarchy
+The Balance of Power at the beginning of the game gives nearly all power and social status to the Monarchist factions of the Royal Family and upper Aristocracy.
+
+The challenge of the Royal Heir is maintaining that power and respect, despite the discrediting actions of the Mad King, so that the Heir can take the throne when they come of age. The challenge of the Aristocrats is maintaining _most_ of that power while finding some way to de-legitimize the Heir and allow one of the other upper-class Leaders (themselves, for example) to take the throne instead. This requires shifting the balance of power.
+
+Once the balance of power begins to shift, the challenge for every other faction is to accelerate that change (in the ways that favor them) and open the field for anyone to seize the throne. Power is most stable when it is most distributed. Leaders that fracture the balance of power into factions will find it difficult to prevent others from taking their own piece of the pie.
