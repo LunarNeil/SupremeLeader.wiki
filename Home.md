@@ -38,11 +38,27 @@ In SUPREME LEADER, you and your friends play leaders competing for power in a wa
 SUPREME LEADER typically begins with players competing to indulge every whim of the aging King as he grows ever more unpredictable, then using that favor to gain positions of power during his Royal decline, and finally mourning the King's passing with a frenzy of backstabbing and court intrigue to control the crown and seize supreme power.
 
 ## GOAL OF THE GAME
-The goal is to be the "most powerful" Leader when the game ends. Power is from scored from in the following categories:
+The goal is to be the "most powerful" Leader when the game ends. Power is earned in these ways:
 
-INSERT POWER SCORING MECHANIC HERE
+* **Power:** Power from loyal enforcers is added directly to your score.
+* **Status:** Rank and Status earn you Power according to the "Balance of Power" between factions.
+* **Influence:** Influence networks may earn you Power or reduce the Power of your rivals.
+* **Wealth:** Debts and Wealth can be used to exert Influence and may grant a Power bonus.
 
-Leaders will score less Power if they are exiled, imprisoned, or dead at the end of the game. This is explained in detail later.
+Leaders earn a Power bonus for certain special objectives. Leaders lose Power if they are exiled, imprisoned, or dead when the game ends.
+
+This is explained in detail later.
+
+### The Balance of Power
+The Balance of Power is the distribution of power between the national factions. Leaders earn more Power for their faction Status when their factions are more powerful. Factions without any power earn their Leaders nothing.
+
+The Balance of Power is tracked on the board here:
+
+_Insert Picture of the Balance of Power tracker_
+
+The Balance of Power shifts when national Culture, Laws, or Policy change. Faction Elites, the highest status Leaders in a faction, can also impact the Balance of Power through personal successes or failures. 
+
+Lastly, the way in which the game ends, such as through legitimate succession or by peasant uprising, will impact the Balance of Power.
 
 ## PLAYERS AND LEADERS
 In SUPREME LEADER, each player must choose a character to represent them in game.
