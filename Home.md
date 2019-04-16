@@ -71,6 +71,14 @@ _How do you assemble the game the first time? Is consumer assembly required? If 
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
+* Scheme/Mission/Action Cards (and special faction Objective Cards which operate the same way)
+* Policies
+* Control
+* Political Capital/Prestige/Favor?
+* Assignments
+* Influence
+* Chaos
+
 ### Power aka Victory Points
 The 'Most Powerful Leader' victory criteria refer to the Leader with the most 'Scored Power' when all end-of-game power scoring is completed.
 
@@ -103,14 +111,6 @@ Influence must be leveraged to be of value. The value of leveraged Influence is 
 * Debt may allow lenders to place Influence tokens on debt-holders, or tap Debt to act as influence.
 * Scandals or other "leverage" cards that have been played but not revealed may score as influence.
 * Elites may score unallocated Influence tokens for a bonus, or they may not.
-
-* Scheme/Mission/Action Cards (and special faction Objective Cards which operate the same way)
-* Policies
-* Control
-* Political Capital/Prestige/Favor?
-* Assignments
-* Influence
-* Chaos
 
 ## TYPES OF MEEPLES
 * This One
