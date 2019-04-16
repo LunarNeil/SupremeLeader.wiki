@@ -71,6 +71,39 @@ _How do you assemble the game the first time? Is consumer assembly required? If 
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
+### Power aka Victory Points
+The 'Most Powerful Leader' victory criteria refer to the Leader with the most 'Scored Power' when all end-of-game power scoring is completed.
+
+For the avoidance of doubt, the 'scored power' used to determine 'Most Powerful Leader' will be referred to as 'Victory Points' by this document.
+
+* **Victory Points:** Victory Points are the 'total power' of the Leader at the end of the game. The Leader with the most Victory Points is the winner. Leaders may exchange victory point resources to claim Victory Points during the final scoring phase at the rate set by the State of Play, aka the state of the board. Leaders may also exchange any 'Achievements' for the number of victory point resources or Victory Points specified.
+* **Achievements:** Achievements are rewards given to Leaders who satisfy certain criteria at the end of the game. Ranks (updated each round) and Awards (claimed by the first to accomplish something) and Special Objectives (cards that grant a bonus if held to the end of the game) are examples. Achievements can grant victory point resources or provide an interesting end-of-game 'Reveal' effect.
+* **Coalitions:** Coalitions are semi-formal power-sharing alliances between Leaders. Coalition terms modify the way end-of-game victory point scoring is conducted and can lead to a 'coalition victory' scenario rather than a 'supreme leader' victory scenario. These are referred to as 'winning coalitions' and the outsiders are 'losing coalitions' in the game text. Parliamentary Governments are one form of a coalition (and the endgame goals of the liberal parliamentarian ideology is a coalition victory for a democratic republican government).
+* **Leverage:** Leveraging in this game is placing an asset 'in check' for an advantage. Commonly it is Wealth (or Debt) leveraged to place Influence on a target leader, which allows the influencer to affect the actions of the target leader. Such targetted Leaders may be said to be 'vulnerable to Influence' because of the assets held in check. Leverage is how wealth and influence are 'used' to gain power. Wealth and Influence assets not leveraged are 'inactive' or 'in reserve' and are valuable but may not be able to impact end-of-game Victory Point scoring. In many cases, both Leaders will have a stake (such as shared ownership or mutual interest) in the asset being leveraged, but only one will value it, which creates the power imbalance. Think of this as a 'shoot the hostage' scenario with the hostage being 'the continued non-existence of a scandalous news story' and the demands of the hostage-taker being the parameters for the extorted victim to free (that is, receive and dispose of) the scandal card.
+* **Victory Point Resources:** Victory Point Resources are resources that can be exchanged for Victory Points, aka power, at the end of the game. The exchange rate for Victory Point Resources is set by the State of Play at the end of the game, so the Victory Point value of a category of power resources will differ from game to game. Victory Point Resources have various other utilities during the game.
+
+### The Victory Point Resources
+Victory Points can be scored from these three resources:
+
+* **Power:** Power the ability to direct (and enforce) threats of abuse on a target, or 'hard power' in other words. Power always scores as one Victory Point. Power is not (usually) claimed directly by any leader, but may be held (and scored) by Leaders who personally command 'combat meeples' such as gangs, armies, and the secret police. Military Leaders do not 'personally command' their armies in this way (when the military is functioning properly) so this should be understood as referring to Leaders who have unchecked authority to command coercive meeples.
+* **Wealth:** Wealth is vast sums of money held in a bank account. Wealth does not score Victory Points directly unless certain Culture criteria have been established. Wealth assets (such as businesses or estates) held at the end of the game may score you additional Victory Points at the end-of-game. Wealth may also be claimed from an equal value in cash. Cash never scores Victory Points directly. Debts are not counted against Wealth but may provide Influence to others.
+* **Status:** Status is social capital assigned by a group. Status scores Victory Points according to the power of the group. Status Symbols (ranks, titles, estates, mistresses, etc) held at the end of the game may score you additional Status during the final tally. Status can be claimed from an equal value in influence. Leaders in Exile may be prevented from scoring Victory Points from Status. Revolutions and Military Coups may also prevent 'losing coalitions' from scoring Victory Points from Status.
+
+In addition to these three, there is a fourth resource that directly impacts your Victory Point total:
+
+* **Influence:** Influence is a social currency that represents many forms of leverage. Influence does not score Victory Points directly but can be used to modify events and end-of-game scoring to the benefit of the influencer. Status can be claimed from an equal value in influence.
+
+Influence must be leveraged to be of value. The value of leveraged Influence is entirely based on context and this makes Influence a difficult resource to score. The solution may be to provide Influence a static scoring effect when leveraged against a Power Resource and to provide a 'verbose' scoring effect for generic Influence. The following are some ideas:
+
+* Influence does not score Victory Points unless it is effectively leveraged. Influential Leaders should be incentivized to 'set off' their web of influence/intrigue to secure Victory Point resources, assets, or Achievements in an exciting way a turn or two before the end of the game, rather than encouraged to 'sit on it' until the end and score based off of their investments.
+* Influence held against leaders may allow the holders to claim (aka, steal or intercept) end-of-game awards that would have otherwise fallen to the influenced leaders.
+* Influence held over leaders may allow leaders to force 'winner votes' if any such distribution of 'winner votes' exists.
+* Influence may also allow leaders to trigger 'actions' or 'Reveals' during the final scoring phase and unleash some form of scoring gambit.
+* Influence may be scored as a penalty at the end of the game. This is a bit dull.
+* Debt may allow lenders to place Influence tokens on debt-holders, or tap Debt to act as influence.
+* Scandals or other "leverage" cards that have been played but not revealed may score as influence.
+* Elites may score unallocated Influence tokens for a bonus, or they may not.
+
 * Scheme/Mission/Action Cards (and special faction Objective Cards which operate the same way)
 * Policies
 * Control
@@ -159,10 +192,10 @@ Below is the normal Order of Business used by the Parliament:
 * **Unfinished Business** - if there is pending business from a previous round, it may be continued now
 * **New Business** - if there is new business to begin, such as passing important policy, it may be done now
 * **Announcements** - the Speaker should announce all policies approved by the Royal seal, and the Keeper of the Royal Seal should move these policies to the Laws area of the board. If there are any other announcements or actions to resolve that do not fit into the normal order of business, resolve those now too
-* **Adjournment** - a motion to adjourn and end the Parliment phase is automatically entered when all the business on the approved Agenda is finished. This requires a simple majority for approval, but in it should be clear to all players when the phase is over
+* **Adjournment** - a motion to adjourn and end the Parliament phase is automatically entered when all the business on the approved Agenda is finished. This requires a simple majority for approval, but in it should be clear to all players when the phase is over
 
 ### Votes
-The Parliamentary Charter requires that all legislative actions taken by the Parliment first receive a vote of approval by a majority of members present.
+The Parliamentary Charter requires that all legislative actions taken by the Parliament first receive a vote of approval by a majority of members present.
 
 When conducting a vote, players should first resolve their own votes, and then work together to determine the votes of all other leaders present.
 
@@ -190,7 +223,7 @@ National Policies are laws which grant a specific individual or entity a special
 
 Policies must receive the Royal seal before they become law. Policies that move into Law take immediate effect.
 
-When the game begins, an unwritten tradition holds that the King will put his seal to any policy which has passed through the Parliment. It is likely that this arrangement will be complicated by the events of the game.
+When the game begins, an unwritten tradition holds that the King will put his seal to any policy which has passed through the Parliament. It is likely that this arrangement will be complicated by the events of the game.
 
 National Policies are discussed in full detail in the "National Policy" section.
 
@@ -297,39 +330,6 @@ Knowing how to force the game to end when your Power score will be higher than y
 * **The Act of Supremacy:** Absolute Power under one Supreme Leader. Instead of Scoring power, the new Supreme Leader may claim sole victory, and all other players are encouraged to stand and applaud.
 
 * **Revolution:** The game ends if a majority of the Districts are placed under martial law by armies of any faction. Enact either the Act of Supremacy or Succession immediately, according to the preferences of the faction, and continue Scoring as appropriate.
-
-### Power aka Victory Points
-The 'Most Powerful Leader' victory criteria refer to the Leader with the most 'Scored Power' when all end-of-game power scoring is completed.
-
-For the avoidance of doubt, the 'scored power' used to determine 'Most Powerful Leader' will be referred to as 'Victory Points' by this document.
-
-* **Victory Points:** Victory Points are the 'total power' of the Leader at the end of the game. The Leader with the most Victory Points is the winner. Leaders may exchange victory point resources to claim Victory Points during the final scoring phase at the rate set by the State of Play, aka the state of the board. Leaders may also exchange any 'Achievements' for the number of victory point resources or Victory Points specified.
-* **Achievements:** Achievements are rewards given to Leaders who satisfy certain criteria at the end of the game. Ranks (updated each round) and Awards (claimed by the first to accomplish something) and Special Objectives (cards that grant a bonus if held to the end of the game) are examples. Achievements can grant victory point resources or provide an interesting end-of-game 'Reveal' effect.
-* **Coalitions:** Coalitions are semi-formal power-sharing alliances between Leaders. Coalition terms modify the way end-of-game victory point scoring is conducted and can lead to a 'coalition victory' scenario rather than a 'supreme leader' victory scenario. These are referred to as 'winning coalitions' and the outsiders are 'losing coalitions' in the game text. Parliamentary Governments are one form of a coalition (and the endgame goals of the liberal parliamentarian ideology is a coalition victory for a democratic republican government).
-* **Leverage:** Leveraging in this game is placing an asset 'in check' for an advantage. Commonly it is Wealth (or Debt) leveraged to place Influence on a target leader, which allows the influencer to affect the actions of the target leader. Such targetted Leaders may be said to be 'vulnerable to Influence' because of the assets held in check. Leverage is how wealth and influence are 'used' to gain power. Wealth and Influence assets not leveraged are 'inactive' or 'in reserve' and are valuable but may not be able to impact end-of-game Victory Point scoring. In many cases, both Leaders will have a stake (such as shared ownership or mutual interest) in the asset being leveraged, but only one will value it, which creates the power imbalance. Think of this as a 'shoot the hostage' scenario with the hostage being 'the continued non-existence of a scandalous news story' and the demands of the hostage-taker being the parameters for the extorted victim to free (that is, receive and dispose of) the scandal card.
-* **Victory Point Resources:** Victory Point Resources are resources that can be exchanged for Victory Points, aka power, at the end of the game. The exchange rate for Victory Point Resources is set by the State of Play at the end of the game, so the Victory Point value of a category of power resources will differ from game to game. Victory Point Resources have various other utilities during the game.
-
-### The Victory Point Resources
-Victory Points can be scored from these three resources:
-
-* **Power:** Power the ability to direct (and enforce) threats of abuse on a target, or 'hard power' in other words. Power always scores as one Victory Point. Power is not (usually) claimed directly by any leader, but may be held (and scored) by Leaders who personally command 'combat meeples' such as gangs, armies, and the secret police. Military Leaders do not 'personally command' their armies in this way (when the military is functioning properly) so this should be understood as referring to Leaders who have unchecked authority to command coercive meeples.
-* **Wealth:** Wealth is vast sums of money held in a bank account. Wealth does not score Victory Points directly unless certain Culture criteria have been established. Wealth assets (such as businesses or estates) held at the end of the game may score you additional Victory Points at the end-of-game. Wealth may also be claimed from an equal value in cash. Cash never scores Victory Points directly. Debts are not counted against Wealth but may provide Influence to others.
-* **Status:** Status is social capital assigned by a group. Status scores Victory Points according to the power of the group. Status Symbols (ranks, titles, estates, mistresses, etc) held at the end of the game may score you additional Status during the final tally. Status can be claimed from an equal value in influence. Leaders in Exile may be prevented from scoring Victory Points from Status. Revolutions and Military Coups may also prevent 'losing coalitions' from scoring Victory Points from Status.
-
-In addition to these three, there is a fourth resource that directly impacts your Victory Point total:
-
-* **Influence:** Influence is a social currency that represents many forms of leverage. Influence does not score Victory Points directly but can be used to modify events and end-of-game scoring to the benefit of the influencer. Status can be claimed from an equal value in influence.
-
-Influence must be leveraged to be of value. The value of leveraged Influence is entirely based on context and this makes Influence a difficult resource to score. The solution may be to provide Influence a static scoring effect when leveraged against a Power Resource and to provide a 'verbose' scoring effect for generic Influence. The following are some ideas:
-
-* Influence does not score Victory Points unless it is effectively leveraged. Influential Leaders should be incentivized to 'set off' their web of influence/intrigue to secure Victory Point resources, assets, or Achievements in an exciting way a turn or two before the end of the game, rather than encouraged to 'sit on it' until the end and score based off of their investments.
-* Influence held against leaders may allow the holders to claim (aka, steal or intercept) end-of-game awards that would have otherwise fallen to the influenced leaders.
-* Influence held over leaders may allow leaders to force 'winner votes' if any such distribution of 'winner votes' exists.
-* Influence may also allow leaders to trigger 'actions' or 'Reveals' during the final scoring phase and unleash some form of scoring gambit.
-* Influence may be scored as a penalty at the end of the game. This is a bit dull.
-* Debt may allow lenders to place Influence tokens on debt-holders, or tap Debt to act as influence.
-* Scandals or other "leverage" cards that have been played but not revealed may score as influence.
-* Elites may score unallocated Influence tokens for a bonus, or they may not.
 
 ### Balance of Power
 Status is the primary way of scoring Victory Points and winning the game. Status is valued depending on the power of the group that is giving the status. The distribution of power between the groups is called 'The Balance of Power.'
