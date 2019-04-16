@@ -90,9 +90,7 @@ The following are important concepts and their definitions as used within the ga
 * Scheme/Mission/Action Cards (and special faction Objective Cards which operate the same way)
 * Policies
 * Control
-* Political Capital/Prestige/Favor?
 * Assignments
-* Influence
 * Chaos
 
 ### Power aka Victory Points
