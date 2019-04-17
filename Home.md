@@ -6,6 +6,9 @@ _"No one rules alone."_
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
 * [[main idea list]]
+* [[influence cleanup]]
+* [[leaders cleanup]]
+* [[policy/culture cleanup]]
 * [[Turn Summary]]
 * [[MTG Keywords that Stonemeier liked]]
 * [[Vertical Slices]]
