@@ -24,7 +24,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[map of the boardroom]]
 * [[Happiness]]
 * [[Victory Points]]
-* [[bottom text]]
 * [[parliament phase text]]
 * [[influence text]]
 * [[assignment text]]
