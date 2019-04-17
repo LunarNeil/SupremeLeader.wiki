@@ -16,14 +16,11 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[cleanup: endgame]]
 * [[cleanup: turn summary]]
 * [[cleanup: assignments]]
+* [[cleanup: orgchart]]
 * --
 * [[Vertical Slices]]
 * [[Resource Management]]
 * [[DDBG original file notes]]
-* [[map of the court]]
-* [[map of the parliament]]
-* [[map of the military]]
-* [[map of the boardroom]]
 * [[parliament phase text]]
 
 ## BOX DESCRIPTION
