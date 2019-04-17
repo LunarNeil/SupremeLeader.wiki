@@ -19,7 +19,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[cleanup: orgchart]]
 * --
 * [[Vertical Slices]]
-* [[Resource Management]]
 * [[DDBG original file notes]]
 * [[parliament phase text]]
 
