@@ -12,6 +12,7 @@ Leaders may also command assets which need assignments. When they have assigned 
 
 Assets not assigned a command may not receive orders.
 
+### Titles
 Characters in SUPREME LEADER can be appointed to government positions or earn titles of social importance. These distinctions typically grant that character a bonus to their honor, social rank, and may entitle them to exercise special authority. 
 
 The benefits of a Title or Appointment are listed on an accompany Title Card. When a title or appointment is transferred to another character the Title Card is given to that player by the previous owner. Title Cards may be granted to both leaders and non-player characters. Non-Player Characters that posses a Title Card will not exercise their authority independently, but can be compelled to by Leaders.
