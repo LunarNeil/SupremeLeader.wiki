@@ -5,6 +5,7 @@ _"No one rules alone."_
 ## IDEAS
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
+* [[main idea list]]
 * merge the government phases and negotiation phases and create either an 'action' phase or 'event' phase or just have it all happen in the production phase, which may then be the action phase.
 * [[cropped 'important concepts' list]]
 * [[Turn Summary]]
@@ -94,6 +95,13 @@ _How do you assemble the game the first time? Is consumer assembly required? If 
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
 > INSERT CONCEPTS HERE AS NEEDED
+
+Card Types (Intrigue/Scheme/Mission/Action/Faction/Objective)
+National Factions/The Balance of Power
+Policies (Policies/Laws/Culture)
+Jobs/Roles/Assignments/Missions
+Income/Happiness/Conditions
+
 
 ## TYPES OF MEEPLES
 * This One
