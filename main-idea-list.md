@@ -1,18 +1,24 @@
-## Ideas
+### Gameplay
+* players start with lots of 'event cards' and 'options' and 'discard your hand down' as they narrow their range of options toward the end of the game (like that relationship game?)
+* votes are objects that can be traded around during policy debates?
+* expansion pack for Bigotry and additional internal strife
 
+### Phases
 * merge the government phases and negotiation phases and create either an 'action' phase or 'event' phase or just have it all happen in the production phase, which may then be the action phase
-* event decks and 'discard your hand down' style of play
-* vote Trading during policy discussions
-* chorus of Ministers to fill in the non-charismatic leader positions
-* create a bureaucratic state during play
-* resources to create 'positive outcomes' are limited (time, popularity, people, money)
-* financialization of the Economy.
-* workers are paid in Gold and Toil.
-* divide the workday?
-* meeple division: Hammer Meeples and Pickaxe Meeples identify 'same kind of meeples' as different
-* expansion allows 'visual differences' to matter to bad people
+* allow 'work' to happen across multiple phases?
 
-## Principles of the Concentration of Wealth and Power
+### Worker Mechanics
+* workers are paid in profits (money) and toil (some kind of negative resource)
+* multiple middle-class (special effect) meeple types
+* worker meeple differentiation?
+
+### Bureaucracy 
+* establish 'chorus of ministers' to fill in the court leadership positions
+* nation tends toward the creation of a bureaucratic state (establish separate ministries/government offices)
+* the resources to create 'positive outcomes' are limited (time, popularity, people, money)
+* financialization of the economy
+
+### Principles of the Concentration of Wealth and Power
 * Reduce Democracy
 * Shape Ideology
 * Redesign the Economy
@@ -24,6 +30,8 @@
 * Manufacture Consent
 * Marginalize the Population
 * Increase Military Spending
+
+---
 
 ### In-Game: Reduce Democracy
 The game begins under a Monarch, but at a player-to-player level, it functions as a semi-democratic system where all players who 'opt-in' for Cabinet positions are required to debate, vote, budget, and implement policies that affect each of them 'equally' in relative terms. Leaders are 'all equal' under the King and the serfs are simply non-people. But as the King grows more erratic the even balance of powers between His Royal Cabinet and Parliament will shift according to whomever best caters to the King's demands. Refusal to cater to the King will accelerate the redistribution of power because the King may not be able to strip individual Lords of their hereditary offices. Dismissing the entirety of Parliament is the only option to 'clean house' but it will upset almost everyone and torpedo the economy instantly. The King will not care too much if the economy goes into the toilet, so long as he still gets his money, but all the Leaders will care and they are more likely to support the King on efforts to eliminate offices, imprison fellow Lords, or even execute 'traitors' to Sovereign authority.
