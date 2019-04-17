@@ -5,6 +5,7 @@ _"No one rules alone."_
 ## IDEAS
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
+* [[cropped 'important concepts' list]]
 * [[Turn Summary]]
 * [[Event Decks and 'discard hands down' play]]
 * [[Principles of Concentration of Wealth and Power]]
