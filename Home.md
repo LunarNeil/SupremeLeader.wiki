@@ -79,9 +79,10 @@ Exceptions to this will be identified by name or instance, such as "The King sha
 * 3
 
 ## COMPONENT LIST
-* Item
-* Item
-* Item
+* [[x number of Player Character Leader cards]]
+* [[x number of economic resource bits]]
+* [[x number of national infrastructure bits]]
+* [[x number of meeples]]
 
 ## ASSEMBLY
 _How do you assemble the game the first time? Is consumer assembly required? If so, what? Are drawings required? If so, what parts? Are there consumer-applied stickers or labels? If yes, how many?_
