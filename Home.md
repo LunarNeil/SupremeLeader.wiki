@@ -11,8 +11,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[Mechanics To-Do Box]]
 * [[Leader Card designs]]
 * [[DDBG original file notes]]
-* [[economic resource bits]]
-* [[infrastructure bits]]
 * [[legacy characters]]
 * [[map of the court]]
 * [[map of the parliament]]
