@@ -13,6 +13,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[cleanup: happiness]]
 * [[cleanup: endgame]]
 * [[cleanup: turn summary]]
+* [[cleanup: assignments]]
 * [[influence cleanup]]
 * [[leaders cleanup]]
 * [[policy/culture cleanup]]
