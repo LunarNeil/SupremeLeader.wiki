@@ -1,5 +1,7 @@
 ## Ideas
 
+* merge the government phases and negotiation phases and create either an 'action' phase or 'event' phase or just have it all happen in the production phase, which may then be the action phase.
+* Event Decks and 'discard hands down' play
 * Vote Trading to help advance policies and agendas
 * Chorus of Ministers to fill in the non-charismatic leader positions.
 * Powerful central authority (King) has all the portfolios and vast powers.
