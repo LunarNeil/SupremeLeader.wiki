@@ -7,7 +7,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 
 * [[main idea list]]
 * merge the government phases and negotiation phases and create either an 'action' phase or 'event' phase or just have it all happen in the production phase, which may then be the action phase.
-* [[cropped 'important concepts' list]]
 * [[Turn Summary]]
 * [[Event Decks and 'discard hands down' play]]
 * [[Principles of Concentration of Wealth and Power]]
