@@ -30,3 +30,11 @@ Influence must be leveraged to be of value. The value of leveraged Influence is 
 * Debt may allow lenders to place Influence tokens on debt-holders, or tap Debt to act as influence.
 * Scandals or other "leverage" cards that have been played but not revealed may score as influence.
 * Elites may score unallocated Influence tokens for a bonus, or they may not.
+
+## COUPS
+In practical terms, all successful coups will require a few basic strategic considerations:
+
+* First, the coup must be able to avoid or resist a response from the state security apparatus.
+* Second, the coup must avoid triggering open rebellion of the citizenry.
+* Third, the coup leaders must survive assassination long enough for their rule to be secure and stable.
+* Fourth, the coup leaders must be able to gain decisive influence over a majority of the Districts through controlling their populace or their leadership.
