@@ -6,6 +6,13 @@ _"No one rules alone."_
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
 * [[main idea list]]
+* [[cleanup: influence]]
+* [[cleanup: leaders]]
+* [[cleanup: policy/culture]]
+* [[cleanup: economy]]
+* [[cleanup: happiness]]
+* [[cleanup: endgame]]
+* [[cleanup: turn summary]]
 * [[influence cleanup]]
 * [[leaders cleanup]]
 * [[policy/culture cleanup]]
@@ -13,6 +20,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[worker/social happiness]]
 * [[endgame cleanup]]
 * [[worker/social happiness cleanup]]
+* [[turn summary cleanup]]
 * [[Turn Summary]]
 * [[MTG Keywords that Stonemeier liked]]
 * [[Vertical Slices]]
