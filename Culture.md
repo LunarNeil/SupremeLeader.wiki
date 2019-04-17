@@ -1,7 +1,0 @@
-SUPREME LEADER limits game rules, and instead establishes a set of laws and traditions of The Nation to permit or restrict character activity. These rules of the Nation are collectively referred to as culture.
-
-Culture is divided into three categories: traditions, which are the fundamental rules of society, laws, which are the broad rules established and enforced by government, and policies, which are like temporary laws targeted at specific actions or situations.
-
-Over the course of a game, players will be able to shift the Culture using legislation, the authority of high office, and even the powers of propaganda. Laws and Policies must also be enforced by government, and players can legally cheat the system if they have enough influence, money, or a tricky enough argument to avoid paying the penalty, which can be a fine, an official sanction, or even the imprisonment, exile, or execution of one of their characters.
-
-Traditions are so deeply ingrained in the society of The Nation that they cannot be changed by the officials in power. The cost for betraying tradition as a member of high office is public outrage and condemnation, possibly nudging the populace closer to revolution. Tradition is a powerful force that even holds the mighty to account.
