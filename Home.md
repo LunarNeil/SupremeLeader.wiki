@@ -41,12 +41,12 @@ SUPREME LEADER typically begins with players competing to indulge every whim of 
 ## GOAL OF THE GAME
 The goal is to be the "most powerful" Leader when the game ends. Power is scored from these sources:
 
-* **Power:** Power from loyal enforcers is added directly to your score.
-* **Status:** Rank and Status may earn Power in proportion to the **Balance of Power** between factions.
-* **Influence:** Influence networks may earn you Power or reduce the Power of your rivals.
-* **Wealth:** Debts and Wealth can be used as Influence or spent to purchase Power and Status.
+* **POWER:** Power from loyal enforcers is added directly to your score.
+* **STATUS:** Rank and Status earn Power in proportion to the **Balance of Power** between factions.
+* **INFLUENCE:** Influence networks may earn you Power or reduce the Power of your rivals.
+* **WEALTH:** Debts and Wealth may be used as Influence or spent to purchase Power and Status.
 
-End-of-Game Power Scoring is explained in detail later.
+How to conduct End-of-Game Power Scoring is explained in detail later.
 
 ### The Balance of Power
 The Balance of Power is the distribution of power between the national factions. Leaders may gain Status with many national factions and earn more Power from that Status when those factions are themselves powerful and influential.
@@ -86,12 +86,7 @@ _How do you assemble the game the first time? Is consumer assembly required? If 
 ## IMPORTANT CONCEPTS
 The following are important concepts and their definitions as used within the game of SUPREME LEADER.
 
-* Scheme/Mission/Action Cards (and special faction Objective Cards which operate the same way)
-* Factions
-* Policies
-* Control
-* Assignments
-* Chaos
+> INSERT CONCEPTS HERE AS NEEDED
 
 ## TYPES OF MEEPLES
 * This One
