@@ -19,8 +19,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * --
 * [[Vertical Slices]]
 * [[Resource Management]]
-* [[Titles and Appointments]]
-* [[Leader Card designs]]
 * [[DDBG original file notes]]
 * [[map of the court]]
 * [[map of the parliament]]
