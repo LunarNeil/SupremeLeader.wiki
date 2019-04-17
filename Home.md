@@ -10,6 +10,7 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[leaders cleanup]]
 * [[policy/culture cleanup]]
 * [[economy cleanup]]
+* [[worker/social happiness]] 
 * [[Turn Summary]]
 * [[MTG Keywords that Stonemeier liked]]
 * [[Vertical Slices]]
