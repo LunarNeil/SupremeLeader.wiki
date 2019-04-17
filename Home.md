@@ -97,8 +97,8 @@ The following are important concepts and their definitions as used within the ga
 * Card Types (Leaders/Titles/Jobs/Action/Intrigue/Scheme/Mission/Faction/Objective/Items/Resources)
 * National Factions (Popularity/Factions/Houses/Parties/The Balance of Power)
 * National Policies (Policies/Laws/Culture)
-* Leader Assignments (Jobs/Roles/Assignments/Missions)
-* Worker/Social Happiness (Income/Toil/Happiness/Conditions)
+* Leader Assignments (Jobs/Roles/Assignments/Titles/Missions)
+* Worker/Social Happiness (Income/Toil/Happiness/Conditions/Outrage/Protests/Riots/Radicalization)
 
 
 ## TYPES OF MEEPLES
