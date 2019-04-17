@@ -5,6 +5,7 @@ _"No one rules alone."_
 ## IDEAS
 Below are some of the ideas that haven't been finished or fleshed out yet.
 
+* [[DDBG original file notes]]
 * [[MTG Keywords that Stonemeier liked]]
 * --
 * [[main idea list]]
@@ -18,8 +19,6 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * [[cleanup: assignments]]
 * [[cleanup: orgchart]]
 * --
-* [[Vertical Slices]]
-* [[DDBG original file notes]]
 * [[parliament phase text]]
 
 ## BOX DESCRIPTION
