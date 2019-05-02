@@ -12,21 +12,18 @@ The idea here is to break down all the 'national-scale simulation' stuff into as
 * Removing static simulations by 'baking' them into game components, and...
 * Exporting the 'junk drawer' simulation mini-components to the resolution phase of some other similar-topic phase of the game.
 
-Here's what we have so far:
+## Creating a Daily Simulation
+Here's my changelog:
 
-## Systems of Material Necessity
-**1 - Systems of Necessity** cover all the life-and-death demands of the meeples. The system tallies regional populations each turn, assesses the demand for resources, and then converts an appropriate quantity of available 'life and death' resources (such as food) into social currencies and labor points, as exports to other systems. The system is then complete.
-
-Notes:
-
-* ---- The region may not have enough available resources. If the resource supply was inadequate to demand the system should export a different output set.
-* ---- Population Count Changes (growth or loss) might be better done as a function of the labor system. If this is true, then any 'starving population' units could instead be treated as an 'export' to the labor cycle 'starvation' industry for the purposes of generating social currency and determining how many population units are discarded. Ick.
-* ---- We need to determine the minimal "sustainable operating cycle" of a given population. What fails first? Does resource scarcity above the level of starvation (population loss) notably increase social unrest? Is that the level when labor output drops? Do populations require more than 'minimum rationing' in order to be socially stable and productive, or can starving populations be seen a sustainable?
-* ---- We also must determine what important 'threshold levels' of necessity exist. IE, what levels of necessity input result in what output sets (social currency and labor points). If there are only two thresholds (enough food vs not enough food) then there are only two output sets.
-* ---- Lastly we must determine how a "non-minimal" population size resolves their needs. Do larger population pools resolve necessities and outputs as individual units, as a bloc with a multiplicative demand, or in some other way? Do larger populations need extra food, create extra unrest, provide reduced labor? Etc.
+* 1.0 - necessities, labor, social, power
+* 1.2 - changed social system to focus on national ideology
+* 1.5 - changed power to local government
+* 2.0 - changed order to labor, necessities, ideology, government -- this should provide an unobstructed flow of action for the meeples to flow toward jobs, have reactions, and interact with systems
 
 ## Systems of Labor Concentration
-**2 - Systems of Labor** cover all conventional labor markets. The basic labor market model is a 'machine' that converts some resources into other resources, and the machine uses labor as fuel. Owners purchase the input resources and the labor needed to run the machine. Owners receive the output resources. On subsequent turns, the owner may sell outputs to cover operating costs (materials, upkeep, labor, employment, extras) and keep the remainder as profit. This cycle can continue as long as the owner provides input resources and covers operating costs.
+**1 - Systems of Labor** cover all opportunity spaces which consume a day of labor. These spaces are called labor markets. The basic labor market model is a 'machine' that converts some resources into other resources, and the machine uses labor as fuel. Owners purchase the input resources and allocate funds to attract the labor needed to run the machine. This is the end of the cycle. Movement of labor and production of goods happens subsequently.
+
+Owners receive the output resources when the day is done. On subsequent turns, the owner may sell outputs to cover operating costs (materials, upkeep, labor, employment, extras) and keep the remainder as profit. This cycle can continue as long as the owner provides input resources and covers operating costs.
 
 What this model does not capture are the market dynamics which affect material prices, the social complexity of acquiring labor, and the risk variables that affect operating cost assessments.
 
@@ -36,10 +33,20 @@ Unlike other resources, **Labor** cannot be stockpiled or transported. Labor can
 
 **Risk** complicates the paying of operating costs. Markets will almost certainly be able to continue operations despite sub-maximal upkeep. If the maximal upkeep level is required for a safe, clean, well-compensated labor market, then some degree of cost saving will be available if labor shortfalls and dangerous conditions are acceptable risks. It must be assumed that few labor markets will perform at their maximum capability at all times. This requires owners to determine what level of risk (of disaster, labor shortfall, or misery generation) they deem acceptable. This is one of the few discretionary 'fund sinks' for the market, so there will always be a temptation to accept more risk to increase profit.
 
-**1 - Systems of Necessity** cover all the life-and-death demands of the meeples. The system tallies regional populations each turn, assesses the demand for resources, and then converts an appropriate quantity of available 'life and death' resources (such as food) into social currencies and labor points, as exports to other systems. The system is then complete.
+Notes:
 
+## Systems of Material Necessity
+*2 - Systems of Necessity** cover all the life-and-death demands of the meeples. Meeples begin the cycle in a population hub and end the cycle in one of the adjacent 'daily activity' labor markets. Each labor market requires discarding a number of life-and-death resources. Meeples move to labor markets in order of value. All meeples must be moved to labor markets. If the supply life-and-death resources runs out with meeples left to allocate, those meeples must move to one of the 'free' squares. This continues until all population units have been moved.
+
+When all meeples are moved the players may resolve the production of the day. Discard used materials, place outputs, and return meeples to the population hub. The system is then complete.
 
 Notes:
+
+* ---- The region may not have enough available resources. If the resource supply was inadequate to demand the system should export a different output set.
+* ---- Population Count Changes (growth or loss) might be better done as a function of the labor system. If this is true, then any 'starving population' units could instead be treated as an 'export' to the labor cycle 'starvation' industry for the purposes of generating social currency and determining how many population units are discarded. Ick.
+* ---- We need to determine the minimal "sustainable operating cycle" of a given population. What fails first? Does resource scarcity above the level of starvation (population loss) notably increase social unrest? Is that the level when labor output drops? Do populations require more than 'minimum rationing' in order to be socially stable and productive, or can starving populations be seen a sustainable?
+* ---- We also must determine what important 'threshold levels' of necessity exist. IE, what levels of necessity input result in what output sets (social currency and labor points). If there are only two thresholds (enough food vs not enough food) then there are only two output sets.
+* ---- Lastly we must determine how a "non-minimal" population size resolves their needs. Do larger population pools resolve necessities and outputs as individual units, as a bloc with a multiplicative demand, or in some other way? Do larger populations need extra food, create extra unrest, provide reduced labor? Etc.
 
 ## Systems of Social Aspiration 
 **3 - Systems of Aspiration** cover all the social currency markets. The system will perform the following for each social marketplace: check for changes (gain or loss) of social currency in each social market, potentially adjust 'market values' based on such changes, and then compare each stack of social capital against the social market thresholds for special actions. If any thresholds are met, resolve the special actions now. The system is then complete.
