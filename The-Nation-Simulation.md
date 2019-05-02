@@ -26,7 +26,18 @@ Notes:
 * ---- Lastly we must determine how a "non-minimal" population size resolves their needs. Do larger population pools resolve necessities and outputs as individual units, as a bloc with a multiplicative demand, or in some other way? Do larger populations need extra food, create extra unrest, provide reduced labor? Etc.
 
 ## Systems of Labor Concentration
-**2 - Systems of Labor** cover
+**2 - Systems of Labor** cover all conventional labor markets. The basic labor market model is a 'machine' that converts some resources into other resources, and the machine uses labor as fuel. Owners purchase the input resources and the labor needed to run the machine. Owners receive the output resources. On subsequent turns, the owner may sell outputs to cover operating costs (materials, upkeep, labor, employment, extras) and keep the remainder as profit. This cycle can continue as long as the owner provides input resources and covers operating costs.
+
+What this model does not capture are the market dynamics which affect material prices, the social complexity of acquiring labor, and the risk variables that affect operating cost assessments.
+
+**Materials **must be acquired and moved to the labor market's location before they can be used in the labor market. Materials can be purchased on the 'open market' or traded between private owners. Materials are represented on the board as tokens and must be transported from their location to the location of the labor market before they can be used. These dynamics will add additional costs and planning to every churn of production.
+
+Unlike other resources, **Labor** cannot be stockpiled or transported. Labor can only be acquired from the pool of labor on (or adjacent to) the labor market's location. In most situations, meeples will only provide labor if they are healthy and promised a level of compensation that exceeds the value of whatever they are already doing. Meeples make these determinations by comparing the baseline value of non-productive labor (such as loafing or protesting) versus the value of the compensation (financial or otherwise) offered by the labor market. Labor Markets may also impose certain costs on meeples (such as misery, from poor working conditions, or risk of death) which must be offset by the value of compensation offered. This method of labor distribution forces owners to set prices adequately to capture the labor force necessary to operate the 'machine' of their labor market. There may be other factors which affect the distribution of labor (sex discrimination, skill requirements, incentives for staying within a single labor market)  but this is the fundamental dynamic. Laborers are not strictly 'rational' in this way, but it helps sum up important aspects of the labor system.
+
+**Risk** complicates the paying of operating costs. Markets will almost certainly be able to continue operations despite sub-maximal upkeep. If the maximal upkeep level is required for a safe, clean, well-compensated labor market, then some degree of cost saving will be available if labor shortfalls and dangerous conditions are acceptable risks. It must be assumed that few labor markets will perform at their maximum capability at all times. This requires owners to determine what level of risk (of disaster, labor shortfall, or misery generation) they deem acceptable. This is one of the few discretionary 'fund sinks' for the market, so there will always be a temptation to accept more risk to increase profit.
+
+**1 - Systems of Necessity** cover all the life-and-death demands of the meeples. The system tallies regional populations each turn, assesses the demand for resources, and then converts an appropriate quantity of available 'life and death' resources (such as food) into social currencies and labor points, as exports to other systems. The system is then complete.
+
 
 Notes:
 
