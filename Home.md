@@ -21,7 +21,9 @@ Below are some of the ideas that haven't been finished or fleshed out yet.
 * --
 * [[parliament phase text]]
 * --
-* [[The Supremacy Game]]
+* [[The Nation Simulation]]
+* --
+* The Supremacy Game
 * [[Elite Political Coalitions: Power, Legitimacy, Hierarchy, Elites, Followers, Status, and Influence]]
 * [[The Coalition of the General Populace: National Status, Stability, Security, Uniformity, Anxiety, Freedoms, Zeitgeist, and the Will of the People]]
 * [[Ideologies: Fears, Ideas, Theories, Power, Normalization, and Meeple Radicalization]]
