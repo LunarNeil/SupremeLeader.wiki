@@ -20,6 +20,25 @@ Here's my changelog:
 * 1.5 - changed power to local government
 * 2.0 - changed order to labor, necessities, ideology, government -- this should provide an unobstructed flow of action for the meeples to flow toward jobs, have reactions, and interact with systems
 
+## Order of Activity
+* **Labor Cycle**
+* Labor Markets are established and funded
+* Labor Markets exchange funds (money) for necessary labor (from Work Hubs)
+* Labor Markets consume raw materials (labor, fuel, and resources) and then generate products (outputs)
+* Labor Products move to the control of Market Owners
+* **Populace Phase** 
+* People move to populate funded Labor Markets
+* People exchange funds (money) for necessary goods (from Work Hubs)
+* People consume necessary goods and then generate social products (outrage, stability, social currencies)
+* **Social Cycle**
+* Social Products (from Events or any previous cycles) are moved to Social Markets
+* Social Markets are scored and trackers are updated (outrage counters, stability counters, ideology counters)
+* Social Market trackers generate secondary events as necessary
+* Social Markets should probably cover the Government stuff
+* -- (The Government Stuff measures what effect public sentiment has on the 'low level' structures of leadership and control, ie, local and territorial government activities. These systems provide the functions of policing, judging, and taxing the populace at a local level.)
+* -- (Public Sentiment can impact local government as slowly building unhappiness over living conditions, or as an acute response to outrages or events. In addition to these, the system checks for public 'national events' that make changes in the 'balance of power' metrics and applies the effect of those events to the specified power structures. The system then conducts the territorial simulations. When all simulations have been completed the system requires players to update the 'balance of power' scoreboard to reflect the current balance of power)
+* -- (Gov Stuff could also cover the automatic Power Balance adjustments to national organizations, hierarchies, and political coalitions (aka, the structures of power) caused by public issues not explicitly handled by a different system.)
+
 ## Systems of Labor Concentration
 **1 - Systems of Labor** cover all opportunity spaces which consume a day of labor. These spaces are called labor markets. The basic labor market model is a 'machine' that converts some resources into other resources, and the machine uses labor as fuel. Owners purchase the input resources and allocate funds to attract the labor needed to run the machine. This is the end of the cycle. Movement of labor and production of goods happens subsequently.
 
