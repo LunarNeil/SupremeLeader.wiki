@@ -19,25 +19,57 @@ Here's my changelog:
 * 1.2 - changed social system to focus on national ideology
 * 1.5 - changed power to local government
 * 2.0 - changed order to labor, necessities, ideology, government -- this should provide an unobstructed flow of action for the meeples to flow toward jobs, have reactions, and interact with systems
+* 2.5 - merged ideology/social cycle into the government cycle -- working on a clean version
 
-## Order of Activity
+## Simulation Cycles (Independent) 
 * **Labor Cycle**
 * Labor Markets are established and funded
-* Labor Markets exchange funds (money) for necessary labor (from Work Hubs)
+* Labor Markets exchange funds (money) for necessary labor (from Workers)
 * Labor Markets consume raw materials (labor, fuel, and resources) and then generate products (outputs)
-* Labor Products move to the control of Market Owners
+* Labor Markets perform Upkeep (mini-cycle: tally machine wear, mulch funds, move products around)
 * **Populace Phase** 
 * People move to populate funded Labor Markets
-* People exchange funds (money) for necessary goods (from Work Hubs)
-* People consume necessary goods and then generate social products (outrage, stability, social currencies)
-* **Social Cycle**
-* Social Products (from Events or any previous cycles) are moved to Social Markets
-* Social Markets are scored and trackers are updated (outrage counters, stability counters, ideology counters)
-* Social Market trackers generate secondary events as necessary
-* Social Markets should probably cover the Government stuff
-* -- (The Government Stuff measures what effect public sentiment has on the 'low level' structures of leadership and control, ie, local and territorial government activities. These systems provide the functions of policing, judging, and taxing the populace at a local level.)
-* -- (Public Sentiment can impact local government as slowly building unhappiness over living conditions, or as an acute response to outrages or events. In addition to these, the system checks for public 'national events' that make changes in the 'balance of power' metrics and applies the effect of those events to the specified power structures. The system then conducts the territorial simulations. When all simulations have been completed the system requires players to update the 'balance of power' scoreboard to reflect the current balance of power)
-* -- (Gov Stuff could also cover the automatic Power Balance adjustments to national organizations, hierarchies, and political coalitions (aka, the structures of power) caused by public issues not explicitly handled by a different system.)
+* People exchange their labor for necessary funds (at Labor Markets)
+* People exchange funds (money) for necessary goods (from Trade Hubs)
+* People perform Upkeep (mini-cycle: tally worker wear, mulch funds, mulch goods, and generate event tokens)
+* **Government Cycle**
+* Governments perform Event Check (mini-cycle: check for events, then draw, reveal, resolve cards, and generate event tokens)
+* Governments perform Legal Check (mini-cycle: resolve legislation, resolve law enforcement, generate event tokens)
+* Governments perform Tax Check (mini-cycle: resolve local taxes, resolve crown taxes, resolve corruption)
+* Governments perform Government Check (mini-cycle: resolve all other government business)
+* Governments move all unclaimed tax funds (from any miscellaneous sources) to Government Treasures
+* Governments move all unclaimed event tokens (from events, workers, or other sources) to Government Social Trackers
+* Governments perform Tracker Check (outrage, stability, ideology counters, etc) and place Event Markers
+* Governments perform Upkeep (mini-cycle: tally government wear, mulch funds, move goods or products as needed)
+
+### Government Social Trackers Summary
+Government Social Trackers monitor the 'balance of _social_ power' between government and populace on a variety of topics. Trackers score 'social power' on a scale of 0 to 10, with higher scores representing _more social power_ in whatever topic is being tracked.
+
+Social Trackers monitor the following categories:
+
+* Public Unhappiness
+* * Public Unhappiness
+* * Public Outrage
+* Government Control
+* * Social Stability
+* * Social Trustworthiness
+* * Social Confidence
+* Local Conditions
+* * Local Demand for Rights (freedom from abuses or hassles)
+* * Local Demand for Better Conditions
+* * Local Poverty
+* * Local Hunger
+* * Local Disease
+* Public Politics
+* * Public Radicalization
+* * Public Loyalty
+* * Public Demand for Rights
+
+
+## Old Government Cycle Summary
+* The Government Stuff measures what effect public sentiment has on the 'low level' structures of leadership and control, ie, local and territorial government activities. These systems provide the functions of policing, judging, and taxing the populace at a local level.
+* Public Sentiment can impact local government as slowly building unhappiness over living conditions, or as an acute response to outrages or events. In addition to these, the system checks for public 'national events' that make changes in the 'balance of power' metrics and applies the effect of those events to the specified power structures. The system then conducts the territorial simulations. When all simulations have been completed the system requires players to update the 'balance of power' scoreboard to reflect the current balance of power.
+* Gov Stuff could also cover the automatic Power Balance adjustments to national organizations, hierarchies, and political coalitions (aka, the structures of power) caused by public issues not explicitly handled by a different system.
 
 ## Systems of Labor Concentration
 **1 - Systems of Labor** cover all opportunity spaces which consume a day of labor. These spaces are called labor markets. The basic labor market model is a 'machine' that converts some resources into other resources, and the machine uses labor as fuel. Owners purchase the input resources and allocate funds to attract the labor needed to run the machine. This is the end of the cycle. Movement of labor and production of goods happens subsequently.
