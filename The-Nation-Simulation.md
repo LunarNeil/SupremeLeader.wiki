@@ -79,6 +79,10 @@ Social Trackers monitor the following categories:
 * Goals of Radicals = Provoke police into an escalation, demonstrate state lawlessness, generate a wave of public sympathy for an issue, agitate the public into further escalation
 * Goals of the State = Make a statement to the public, demonstrate radical lawlessness, prevent the public from organizing on issues, fragment social movements, remove opposite leaders, demonstrate elite power and control
 
+## Social Tracker Mixdown
+[[Government Social Trackers: Other]]
+[[Government Social Trackers: Riot Factors]]
+
 ## Old Government Cycle Summary
 * The Government Stuff measures what effect public sentiment has on the 'low level' structures of leadership and control, ie, local and territorial government activities. These systems provide the functions of policing, judging, and taxing the populace at a local level.
 * Public Sentiment can impact local government as slowly building unhappiness over living conditions, or as an acute response to outrages or events. In addition to these, the system checks for public 'national events' that make changes in the 'balance of power' metrics and applies the effect of those events to the specified power structures. The system then conducts the territorial simulations. When all simulations have been completed the system requires players to update the 'balance of power' scoreboard to reflect the current balance of power.
