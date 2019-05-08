@@ -80,8 +80,8 @@ Social Trackers monitor the following categories:
 * Goals of the State = Make a statement to the public, demonstrate radical lawlessness, prevent the public from organizing on issues, fragment social movements, remove opposite leaders, demonstrate elite power and control
 
 ## Social Tracker Mixdown
-[[Government Social Trackers: Other]]
-[[Government Social Trackers: Riot Factors]]
+* [[Government Social Trackers: Other]]
+* [[Government Social Trackers: Riot Factors]]
 
 ## Old Government Cycle Summary
 * The Government Stuff measures what effect public sentiment has on the 'low level' structures of leadership and control, ie, local and territorial government activities. These systems provide the functions of policing, judging, and taxing the populace at a local level.
