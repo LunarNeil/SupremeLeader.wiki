@@ -23,24 +23,24 @@ Here's my changelog:
 
 ## Simulation Cycles (Independent) 
 * **Labor Cycle**
-* Labor Markets are established and funded
-* Labor Markets exchange funds (money) for necessary labor (from Workers)
-* Labor Markets consume raw materials (labor, fuel, and resources) and then generate products (outputs)
-* Labor Markets perform Upkeep (mini-cycle: tally machine wear, mulch funds, move products around)
+* * Labor Markets are established and funded
+* * Labor Markets exchange funds (money) for necessary labor (from Workers)
+* * Labor Markets consume raw materials (labor, fuel, and resources) and then generate products (outputs)
+* * Labor Markets perform Upkeep (mini-cycle: tally machine wear, mulch funds, move products around)
 * **Populace Phase** 
-* People move to populate funded Labor Markets
-* People exchange their labor for necessary funds (at Labor Markets)
-* People exchange funds (money) for necessary goods (from Trade Hubs)
-* People perform Upkeep (mini-cycle: tally worker wear, mulch funds, mulch goods, and generate event tokens)
+* * People move to populate funded Labor Markets
+* * People exchange their labor for necessary funds (at Labor Markets)
+* * People exchange funds (money) for necessary goods (from Trade Hubs)
+* * People perform Upkeep (mini-cycle: tally worker wear, mulch funds, mulch goods, and generate event tokens)
 * **Government Cycle**
-* Governments perform Event Check (mini-cycle: check for events, then draw, reveal, resolve cards, and generate event tokens)
-* Governments perform Legal Check (mini-cycle: resolve legislation, resolve law enforcement, generate event tokens)
-* Governments perform Tax Check (mini-cycle: resolve local taxes, resolve crown taxes, resolve corruption)
-* Governments perform Government Check (mini-cycle: resolve all other government business)
-* Governments move all unclaimed tax funds (from any miscellaneous sources) to Government Treasures
-* Governments move all unclaimed event tokens (from events, workers, or other sources) to Government Social Trackers
-* Governments perform Tracker Check (outrage, stability, ideology counters, etc) and place Event Markers
-* Governments perform Upkeep (mini-cycle: tally government wear, mulch funds, move goods or products as needed)
+* * Governments perform Event Check (mini-cycle: check for events, then draw, reveal, resolve cards, and generate event tokens)
+* * Governments perform Legal Check (mini-cycle: resolve legislation, resolve law enforcement, generate event tokens)
+* * Governments perform Tax Check (mini-cycle: resolve local taxes, resolve crown taxes, resolve corruption)
+* * Governments perform Government Check (mini-cycle: resolve all other government business)
+* * Governments move all unclaimed tax funds (from any miscellaneous sources) to Government Treasures
+* * Governments move all unclaimed event tokens (from events, workers, or other sources) to Government Social Trackers
+* * Governments perform Tracker Check (outrage, stability, ideology counters, etc) and place Event Markers
+* * Governments perform Upkeep (mini-cycle: tally government wear, mulch funds, move goods or products as needed)
 
 ### Government Social Trackers Summary
 Government Social Trackers monitor the 'balance of _social_ power' between government and populace on a variety of topics. Trackers score 'social power' on a scale of 0 to 10, with higher scores representing _more social power_ in whatever topic is being tracked.
