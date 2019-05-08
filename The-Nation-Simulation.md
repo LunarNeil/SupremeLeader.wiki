@@ -47,6 +47,29 @@ Government Social Trackers monitor the 'balance of _social_ power' between gover
 
 Social Trackers monitor the following categories:
 
+* Riots: Underlying State Factors
+* * - State Factors:
+* * State Instability (a history of riots or coups or failed states)
+* * State Indifference (lack of communication or response between public and authorities)
+* * State Incitement (a shock to faith in government, commonly a brutal police action)
+
+* Riots: Contributing Public Factors
+* * Low Police Approval (history of bad experiences with control services)
+* * Low State Stability (slow or weak police response, or police overreaction)
+* * Low Social Stakes (marginalized status)
+* * Low Economic Stakes (poverty or relative deprivation)
+* * Low Government Stakes (lack of faith or trust in state legitimacy, responsibility, and accountability)
+* * High Population (large crowds increase chances of disorder)
+* * High Social Expectations (feeling that things should be better, but are not)
+* * High Inequality (not a leading cause, but helps a group prove their marginal status to fence-sitters)
+* * High Protest Organization (or lack of counter-organization along with strong sense of identity)
+
+* Riots: Goals and Effects
+* * Goals of Protesters = Make a statement to the state, consolidate public power to heighten the importance of an issue, check public support, find allies and leaders
+* * Goals of Radicals = Provoke police into an escalation, demonstrate state lawlessness, generate a wave of public sympathy for an issue, agitate the public into further escalation
+* * Goals of the State = Make a statement to the public, demonstrate radical lawlessness, prevent the public from organizing on issues, fragment social movements, remove opposite leaders, demonstrate elite power and control
+
+* - -
 * Public Unhappiness
 * * Public Unhappiness
 * * Public Outrage
