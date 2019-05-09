@@ -2,6 +2,14 @@
 
 ## Social Tracker Systems
 
+
+## Tracker: Misery
+### Popular Workplace Misery
+_Tracker Type: Hitpoints_
+
+Popular reaction to bad working conditions may feed directly back into generic local unhappiness. This is especially true for most labor underclasses living in 'company towns' or 'skid row' communities alongside capitalist winners. Bad working conditions can encompass anything from 'below market rate' compensation, to overworking laborers, to conditions that are actually dangerous and lead to worker deaths.
+
+These kinds of terrible working conditions might generate 'Misery' points which are counted independently or feed into the local pool of generic public unhappiness.
 ### Popular Economic Hardship
 _Tracker Type: Hitpoints_
 
@@ -11,22 +19,15 @@ In an unsettling sort of way, food is such a major part of the economy that it i
 
 Tracking the economic hardships of the people can be done via the market model, with the 'funds' available to the public acting as a kind of hitpoint tracker. If the populace is too poor, or food costs too much, or sufficient food cannot be purchased, then the model will need to generate an appropriate hardship response.
 
-One such response would be to generate 'Outrage' points for every unmet need. This may be counted independently or feed into the local pool of generic public unhappiness.
+One such response would be to generate 'Misery' points for every unmet need. This may be counted independently or feed into the local pool of generic public unhappiness.
 
 Another factor which may contribute to feelings of 'Economic Hardship' would be states of 'relative deprivation' such austerity measures or massive 'inequality' of wealth, freedom, and opportunity between the working classes and the middle-to-upper classes, aka the professional classes, especially if there is poor class mobility.
 
-### Popular Workplace Misery
-_Tracker Type: Hitpoints_
-
-Popular reaction to bad working conditions may feed directly back into generic local unhappiness. This is especially true for most labor underclasses living in 'company towns' or 'skid row' communities alongside capitalist winners. Bad working conditions can encompass anything from 'below market rate' compensation, to overworking laborers, to conditions that are actually dangerous and lead to worker deaths.
-
-These kinds of terrible working conditions might generate 'Misery' points (or simply generic 'Outrage' points) which are counted independently or feed into the local pool of generic public unhappiness.
-
+## Tracker: Stability
 ### General National Loyalty
 _Tracker Type: Hitpoints_
 
 Loyalty would be a hitpoint pool of 'State Legitimacy' that measures how low the public approval of the state is. This is probably unnecessary, but it is such a clean way to track the feeling of legitimacy that any replacement will probably do it a similar way.
-
 ### National Stability
 _Tracker Type: Low to High_
 
@@ -39,7 +40,6 @@ This is also a good time to note that Stability is a morally neutral characteris
 Lack of Accountability events also invokes Social Norms. The public expects an 'adequate response' to any unusual public event. This includes feelings of acute unfairness regarding police violence, violations of public rights, breaking of social norms, government corruption, and lawlessness among elites.
 
 Some events, such as police violence, essentially require the State to choose between two bad outcomes. First, siding against their supporters (the police) in favor of the people, which is a loss of power. Second, siding with their supporters and enduring a loss of stability (public outrage) which raises the costs of maintaining power. In these situations, the State may assess that a powerful, loyal, and brutal police force is more valuable than giving a concession to already agitated peasants.
-
 ### General Local Unhappiness
 _Tracker Type: Low to High (or Hitpoints aka Outrage Points)_
 
