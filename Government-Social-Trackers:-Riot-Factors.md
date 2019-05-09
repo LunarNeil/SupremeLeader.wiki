@@ -1,3 +1,5 @@
+[[Government Social Trackers: Riot Factors - Full Archived List]]
+
 ## National Government Factors
 
 ### General National Loyalty
