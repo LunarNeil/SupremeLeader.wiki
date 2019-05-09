@@ -1,12 +1,8 @@
 [[Government Social Trackers: Riot Factors - Full Archived List]]
 
-## Social Tracker Systems
-
-
-## Tracker: Misery
+## Tracker: Misery Points
+_Tracker Type: Tokens_
 ### General Local Unhappiness
-_Tracker Type: Low to High (or Hitpoints aka Outrage Points)_
-
 Unhappiness would track how happy the local population is. The primary drivers of 'unhappiness' would be quality of life concerns, but might also track other generic forms of public discontent. Populations can be unhappy but loyal, stable, and secure. Happiness would most likely be a contributing factor for other 'government upkeep' costs. Unhappy populations are not automatically rebellious, but surely a generic 'unhappiness' of the people makes protesting, criminality, and emigration more likely. Unhappiness would probably also lower productivity and other 'positive engagement' metrics.
 ### Popular Workplace Misery
 _Tracker Type: Hitpoints_
@@ -15,8 +11,6 @@ Popular reaction to bad working conditions may feed directly back into generic l
 
 These kinds of terrible working conditions might generate 'Misery' points which are counted independently or feed into the local pool of generic public unhappiness.
 ### Popular Economic Hardship
-_Tracker Type: Hitpoints_
-
 The Populace requires food to survive, and food is usually one of the major financial expenditures of the lower classes. Without enough food and enough money to buy it, the populace will starve and food riots and uprisings follow soon after.
 
 In an unsettling sort of way, food is such a major part of the economy that it is difficult to treat food supply as anything but an economic model variable. This means that poverty, hunger, famine, food shortage, and economic collapse are all related factors of economic hardship.
@@ -27,15 +21,12 @@ One such response would be to generate 'Misery' points for every unmet need. Thi
 
 Another factor which may contribute to feelings of 'Economic Hardship' would be states of 'relative deprivation' such austerity measures or massive 'inequality' of wealth, freedom, and opportunity between the working classes and the middle-to-upper classes, aka the professional classes, especially if there is poor class mobility.
 
-## Tracker: Stability
-### General National Loyalty
-_Tracker Type: Hitpoints_
-
-Loyalty would be a hitpoint pool of 'State Legitimacy' that measures how low the public approval of the state is. This is probably unnecessary, but it is such a clean way to track the feeling of legitimacy that any replacement will probably do it a similar way.
-### National Stability
+## Tracker: Stability Rating
 _Tracker Type: Low to High_
-
-National Stability refers to the public perception of state power and the subjective experience of security and orderliness in society at large. Stability always regresses to the national baseline. Stability also responds to events which demonstrate a 'Return to Normalcy' by the public or a 'Lack of Accountability' by authorities.
+### General National Loyalty
+Loyalty would be a hitpoint pool of 'State Legitimacy' that measures how low the public approval of the state is. This is probably unnecessary, but it is such a clean way to track the feeling of legitimacy that any replacement will probably do it a similar way.
+### Stability
+Stability refers to the public perception of state power and the subjective experience of security and orderliness in society at large. Stability always regresses to the national baseline. Stability also responds to events which demonstrate a 'Return to Normalcy' by the public or a 'Lack of Accountability' by authorities.
 
 Return to Normalcy is the name given to the Stability Bonus of ending some unusual public event. This is rarely a real 'Event' but just a developer note on how to understand the rebound effect of removing a riot token.
 
@@ -46,9 +37,8 @@ Lack of Accountability events also invokes Social Norms. The public expects an '
 Some events, such as police violence, essentially require the State to choose between two bad outcomes. First, siding against their supporters (the police) in favor of the people, which is a loss of power. Second, siding with their supporters and enduring a loss of stability (public outrage) which raises the costs of maintaining power. In these situations, the State may assess that a powerful, loyal, and brutal police force is more valuable than giving a concession to already agitated peasants.
 
 ## Tracker: Anger
+_Tracker Type: Tokens_
 ### Local Police Approval
-_Tracker Type: Hitpoints_
-
 Local Police Approval is one of the most important and predictive public sentiments to measure when assessing the risk of mass protest actions. Regardless, it may be better to evaluate Police approval within various communities of peoples (aka, ideologies) except in the rare case of an indiscriminately brutal police regime.
 
 Even if the Police Approval metric is shifted from Local Government to Ideology it is reasonable to make police violence upsetting to the general public, and for incidents of state violence to strongly impact some metric of public contentment (and not to be directly offset by an otherwise comfortable standard of living).
@@ -56,24 +46,19 @@ Even if the Police Approval metric is shifted from Local Government to Ideology 
 Furthermore, low police approval is a major factor in the severity of mass actions. Communities that have poor interactions with the police are more likely to expect unfair police treatment in response to protests. This adversarial footing predisposes such communities to confrontations with police, disorderly conduct, resistance to police control techniques, and violent forms of protest.
 
 The idea that an oppressed population would approve of authoritarian police squads seems absurd, but it is often the case that police mistreatment is reserved for those communities that do not support the winning coalitions, and not handed out indiscriminately. Similarly, it is often the case that some segment of an oppressed people welcome authoritarian control, or at least accept it as natural.
-
-## Tracker: Anxiety
-### General National Anxiety
-_Tracker Type: None (Event Card)_
-
-Anxiety over a specific national concern or fear, such as looming war, would probably operate as a national social tracker. There may even be a national social tracker on the card itself. These are probably unusual, as conventional anxieties (security, stability, opportunity, etc) should be baked into the board.
-
-## Other System: Event Trigger
 ### Inciting Incident (aka, the start of a Mass Action)
-_Tracker Type: Event Marker_
-
 Riots, Strikes and other Mass Protest activity is represented on the board by a Mass Action Event Marker. These event markers can be placed on the board a following some kind of triggering action or event. Actions or Events which can cause Mass Actions are marked by an Incitement icon. These markers are removed when certain criteria are fulfilled. Removing the event marker represents an end to the mass action.
 
 In most situations, an Incitement will only trigger a Mass Action when the Social Trackers are registering high levels of public discontent. However, some 'Incitement' Event cards explicitly require the placing of a Mass Action event marker, regardless of the Social Tracker levels. Some may even raise the Social Tracker levels in addition to explicitly requiring the placement of a Mass Action marker.
 
 Mass Protests can also be organized by political organizations, guys. Why this gets ignored by most of these summaries is baffling to me. In any case, Mass Actions such as protests, rallies, and the like, organized by large scale political organizations, are possible.
 
-## Other System: State Responsiveness
+## Tracker: Anxiety
+_Tracker Type: Low to High (Event Card)_
+### General National Anxiety
+Anxiety over a specific national concern or fear, such as looming war, would probably operate as a national social tracker. There may even be a national social tracker on the card itself. These are probably unusual, as conventional anxieties (security, stability, opportunity, etc) should be baked into the board.
+
+## Other Factors: State Responsiveness to Popular Demands
 ### National Responsiveness
 _Tracker Type: None (Policy Card)_
 
