@@ -41,7 +41,7 @@ Outrages are acute events, unlike slowly building Misery pools, which challenge 
 
 Riots, Strikes and other Mass Protest activity is represented on the board by a Mass Action Event Marker. These event markers can be placed on the board a following some kind of triggering action or event. Actions or Events which can cause Mass Actions are marked by an Incitement icon. These markers are removed when certain criteria are fulfilled. Removing the event marker represents an end to the mass action.
 
-## Tracker: Anxiety
+## Tracker: Anxiety Rating
 _Tracker Type: Low to High (Event Card)_
 
 Anxiety over a specific national concern or fear, such as looming war, would probably operate as a national social tracker. There may even be a national social tracker on the card itself. These are probably unusual, as conventional anxieties (security, stability, opportunity, etc) should be baked into the board.
